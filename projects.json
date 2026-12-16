@@ -15,7 +15,8 @@
   "ignoredExports": [
     "04_Exports/Ad_Smartwatch_01_Preview.png",
     "04_Exports/Portfolio_Drink_12_v1_Preview.png",
-    "04_Exports/Portfolio_Fashion_10_v1_backup_Preview.png"
+    "04_Exports/Portfolio_Fashion_10_v1_backup_Preview.png",
+    "04_Exports/YT_Thumbnail_BeingWell_Repression_v1_Preview.png"
   ],
   "categories": [
     { "id": "all", "en": "All", "ar": "الكل" },
@@ -359,6 +360,21 @@
         "assets/images/carousel-brand-rules-20-en-s1.png": "04_Exports_EN/Carousel_BrandIdentity_01_EN_Slide_01.png",
         "assets/images/carousel-brand-rules-20-en-s2.png": "04_Exports_EN/Carousel_BrandIdentity_01_EN_Slide_02.png",
         "assets/images/carousel-brand-rules-20-en-s3.png": "04_Exports_EN/Carousel_BrandIdentity_01_EN_Slide_03.png"
+      }
+    },
+    {
+      "id": "yt-thumbnail-buried-21",
+      "category": "digital",
+      "year": 2026,
+      "format": "1280 × 720 · YouTube Thumbnail",
+      "title": { "en": "What You Buried — Podcast Thumbnail", "ar": "What You Buried — صورة مصغّرة لبودكاست" },
+      "desc": {
+        "en": "Type-led editorial collage for a psychology podcast episode on repression: a terracotta 'self' sunk under torn paper.",
+        "ar": "كولاج تحريري يعتمد على التايبوغرافي لحلقة بودكاست نفسي عن الكبت: «ذات» بلون التيراكوتا مدفونة تحت ورق ممزق."
+      },
+      "image": { "en": "assets/images/yt-thumbnail-buried-21.png", "ar": "assets/images/yt-thumbnail-buried-21.png" },
+      "source": {
+        "assets/images/yt-thumbnail-buried-21.png": "04_Exports/YT_Thumbnail_BeingWell_Repression_Preview.png"
       }
     }
   ]
