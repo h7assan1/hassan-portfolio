@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hassan Kurdi — Graphic &amp; Brand Designer</title>
+  <meta name="description" content="Portfolio of Hassan Kurdi: product ads, social media campaigns and brand identities. Minimalist, high-contrast design.">
+  <meta name="theme-color" content="#0A0A0C">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0A0C'/%3E%3Ctext x='10' y='44' font-family='Arial' font-weight='900' font-size='30' fill='%23F5F5F7'%3EHK%3C/text%3E%3Ccircle cx='52' cy='42' r='5' fill='%23D4FF3A'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Montserrat:wght@600;700;800&amp;family=Tajawal:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#work" data-i18n="skip">Skip to work</a>
+
+  <header class="topbar">
+    <div class="wrap topbar__in">
+      <a class="mark" href="#top" aria-label="Hassan Kurdi">HK<span class="mark__dot"></span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="#work" data-i18n="navWork">Work</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" class="lang__btn" data-lang="en">EN</button>
+        <button type="button" class="lang__btn" data-lang="ar">AR</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero wrap">
+      <p class="eyebrow"><span class="eyebrow__line"></span><span data-i18n="eyebrow">Portfolio · 2026</span></p>
+      <h1 class="hero__name">
+        <span class="hero__first" data-site="first">Hassan</span>
+        <span class="hero__last" data-site="last">Kurdi<span class="accent">.</span></span>
+      </h1>
+      <div class="hero__grid">
+        <p class="hero__role"><span class="dash">—</span> <span data-site="role">Graphic &amp; Brand Designer</span></p>
+        <p class="hero__bio" data-site="bio"></p>
+      </div>
+      <div class="hero__foot">
+        <div class="contact" data-contact></div>
+        <dl class="stats">
+          <div><dt data-i18n="statProjects">Projects</dt><dd data-stat="projects">—</dd></div>
+          <div><dt data-i18n="statFields">Disciplines</dt><dd data-stat="fields">—</dd></div>
+          <div><dt data-i18n="statLangs">Languages</dt><dd>AR / EN</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="work wrap" id="work" aria-labelledby="workTitle">
+      <div class="work__head">
+        <h2 id="workTitle" class="section-title"><span data-i18n="workTitle">Selected Work</span></h2>
+        <div class="filters" role="tablist" aria-label="Categories" data-filters></div>
+      </div>
+      <div class="grid" data-grid aria-live="polite"></div>
+      <p class="empty" data-empty hidden data-i18n="empty">No projects in this category yet.</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="cta wrap" id="contact">
+      <p class="eyebrow"><span class="eyebrow__line"></span><span data-i18n="ctaEyebrow">Contact</span></p>
+      <h2 class="cta__title" data-i18n="ctaTitle">Got a product to launch? Let’s make it impossible to scroll past.</h2>
+      <div class="contact contact--lg" data-contact></div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <span>© 2026 <span data-site="owner">Hassan Kurdi</span></span>
+    <span data-i18n="footerNote">Designed &amp; built in-house · Minimal &amp; High Contrast</span>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lb" data-lb hidden role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="lb__stage">
+      <button class="lb__nav lb__nav--prev" type="button" data-lb-prev aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <figure class="lb__figure">
+        <img class="lb__img" data-lb-img alt="">
+        <div class="lb__loader" data-lb-loader></div>
+      </figure>
+      <button class="lb__nav lb__nav--next" type="button" data-lb-next aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <aside class="lb__panel">
+      <div class="lb__top">
+        <span class="lb__count" data-lb-count></span>
+        <button class="lb__close" type="button" data-lb-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+      <span class="chip" data-lb-cat></span>
+      <h3 class="lb__title" id="lbTitle" data-lb-title></h3>
+      <p class="lb__desc" data-lb-desc></p>
+      <dl class="lb__meta">
+        <div><dt data-i18n="metaFormat">Format</dt><dd data-lb-format></dd></div>
+        <div><dt data-i18n="metaYear">Year</dt><dd data-lb-year></dd></div>
+      </dl>
+      <div class="lb__versions" data-lb-versions>
+        <span class="lb__label" data-i18n="version">Design version</span>
+        <div class="seg">
+          <button type="button" data-ver="ar">العربية</button>
+          <button type="button" data-ver="en">English</button>
+        </div>
+      </div>
+      <div class="lb__slides" data-lb-slides hidden>
+        <span class="lb__label" data-i18n="slides">Slides</span>
+        <div class="lb__thumbs" data-lb-thumbs></div>
+      </div>
+      <a class="btn btn--ghost lb__open" data-lb-open target="_blank" rel="noopener" data-i18n="openFull">Open full size ↗</a>
+    </aside>
+  </div>
+
+  <!-- projects.data.js = auto-generated copy of projects.json, used when the page is opened via file:// -->
+  <script src="projects.data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
