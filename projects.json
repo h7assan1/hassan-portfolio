@@ -376,6 +376,134 @@
       "source": {
         "assets/images/yt-thumbnail-buried-21.png": "04_Exports/YT_Thumbnail_BeingWell_Repression_Preview.png"
       }
+    },
+    {
+      "id": "canva-juice-22",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait · Canva",
+      "title": { "en": "Pure Summer Refresh — Juice Ad", "ar": "انتعاش الصيف الحقيقي — إعلان عصير" },
+      "desc": {
+        "en": "Warm red-to-orange gradient Canva ad with a framed product shot and a bold discount call to action.",
+        "ar": "إعلان كانفا بتدرّج دافئ من الأحمر إلى البرتقالي، صورة منتج داخل إطار ودعوة خصم واضحة."
+      },
+      "image": { "en": "assets/images/canva-juice-22-en.png", "ar": "assets/images/canva-juice-22-ar.png" },
+      "source": {
+        "assets/images/canva-juice-22-ar.png": "../Canva_Designs/AR/Canva_Juice_01_AR.png",
+        "assets/images/canva-juice-22-en.png": "../Canva_Designs/EN/Canva_Juice_01_EN.png"
+      }
+    },
+    {
+      "id": "canva-headphones-23",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait · Canva",
+      "title": { "en": "Pure Sound — Headphones Ad", "ar": "صوت نقي — إعلان سماعات" },
+      "desc": {
+        "en": "Dark-navy tech ad with a two-tone headline and glowing accents that keep the headphones centre stage.",
+        "ar": "إعلان تقني بخلفية كحلية وعنوان بلونين وإضاءات خفيفة تُبقي السماعات في مركز التصميم."
+      },
+      "image": { "en": "assets/images/canva-headphones-23-en.png", "ar": "assets/images/canva-headphones-23-ar.png" },
+      "source": {
+        "assets/images/canva-headphones-23-ar.png": "../Canva_Designs/AR/Canva_Headphones_02_AR.png",
+        "assets/images/canva-headphones-23-en.png": "../Canva_Designs/EN/Canva_Headphones_02_EN.png"
+      }
+    },
+    {
+      "id": "canva-podcast-24",
+      "category": "digital",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait · Canva",
+      "title": { "en": "How to Start from Zero — Podcast Cover", "ar": "كيف تبدأ من الصفر؟ — غلاف بودكاست" },
+      "desc": {
+        "en": "High-contrast black and yellow split layout for a podcast episode cover.",
+        "ar": "تصميم غلاف حلقة بودكاست بتقسيم أسود وأصفر عالي التباين."
+      },
+      "image": { "en": "assets/images/canva-podcast-24-en.png", "ar": "assets/images/canva-podcast-24-ar.png" },
+      "source": {
+        "assets/images/canva-podcast-24-ar.png": "../Canva_Designs/AR/Canva_Podcast_03_AR.png",
+        "assets/images/canva-podcast-24-en.png": "../Canva_Designs/EN/Canva_Podcast_03_EN.png"
+      }
+    },
+    {
+      "id": "canva-thumbnail-25",
+      "category": "digital",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait · Canva",
+      "title": { "en": "This Changed Everything — Video Thumbnail", "ar": "هذا غيّر كل شيء — صورة مصغّرة لفيديو" },
+      "desc": {
+        "en": "Bold headline, real photo and a neon arrow that pulls the eye to the full breakdown.",
+        "ar": "عنوان عريض وصورة حقيقية وسهم نيون يقود العين إلى التفاصيل."
+      },
+      "image": { "en": "assets/images/canva-thumbnail-25-en.png", "ar": "assets/images/canva-thumbnail-25-ar.png" },
+      "source": {
+        "assets/images/canva-thumbnail-25-ar.png": "../Canva_Designs/AR/Canva_Thumbnail_04_AR.png",
+        "assets/images/canva-thumbnail-25-en.png": "../Canva_Designs/EN/Canva_Thumbnail_04_EN.png"
+      }
+    },
+    {
+      "id": "canva-perfume-26",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait · Canva",
+      "title": { "en": "The Art of Detail — Winter Perfume Post", "ar": "فخامة التفاصيل — منشور عطر شتوي" },
+      "desc": {
+        "en": "Quiet luxury post in sand and gold tones with a framed bottle and a minimal button.",
+        "ar": "منشور فخم بهدوء بدرجات الرملي والذهبي، زجاجة داخل إطار وزر بسيط."
+      },
+      "image": { "en": "assets/images/canva-perfume-26-en.png", "ar": "assets/images/canva-perfume-26-ar.png" },
+      "source": {
+        "assets/images/canva-perfume-26-ar.png": "../Canva_Designs/AR/Canva_Perfume_05_AR.png",
+        "assets/images/canva-perfume-26-en.png": "../Canva_Designs/EN/Canva_Perfume_05_EN.png"
+      }
+    },
+    {
+      "id": "canva-flash-sale-27",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait · Canva",
+      "title": { "en": "Flash Sale — Fashion Promo", "ar": "تخفيضات خاطفة — إعلان أزياء" },
+      "desc": {
+        "en": "Loud black, white and orange sale poster built for fast scrolling feeds.",
+        "ar": "بوستر تخفيضات بالأسود والأبيض والبرتقالي مصمم ليلفت النظر أثناء التمرير السريع."
+      },
+      "image": { "en": "assets/images/canva-flash-sale-27-en.png", "ar": "assets/images/canva-flash-sale-27-ar.png" },
+      "source": {
+        "assets/images/canva-flash-sale-27-ar.png": "../Canva_Designs/AR/Canva_FlashSale_06_AR.png",
+        "assets/images/canva-flash-sale-27-en.png": "../Canva_Designs/EN/Canva_FlashSale_06_EN.png"
+      }
+    },
+    {
+      "id": "canva-workshop-28",
+      "category": "digital",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait · Canva",
+      "title": { "en": "Ad Design Essentials — Workshop Poster", "ar": "ورشة أساسيات التصميم الإعلاني — بوستر فعالية" },
+      "desc": {
+        "en": "Event poster in royal blue with info cards, a speaker photo and a clear booking button.",
+        "ar": "بوستر فعالية بالأزرق الملكي مع بطاقات معلومات وصورة المتحدث وزر حجز واضح."
+      },
+      "image": { "en": "assets/images/canva-workshop-28-en.png", "ar": "assets/images/canva-workshop-28-ar.png" },
+      "source": {
+        "assets/images/canva-workshop-28-ar.png": "../Canva_Designs/AR/Canva_Workshop_07_AR.png",
+        "assets/images/canva-workshop-28-en.png": "../Canva_Designs/EN/Canva_Workshop_07_EN.png"
+      }
+    },
+    {
+      "id": "canva-cafe-29",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait · Canva",
+      "title": { "en": "Morning Brew — Cafe Promo", "ar": "قهوة الصباح — إعلان مقهى" },
+      "desc": {
+        "en": "Warm café promo with a circular photo frame, a price badge and an order button.",
+        "ar": "إعلان مقهى دافئ بإطار صورة دائري وشارة سعر وزر طلب."
+      },
+      "image": { "en": "assets/images/canva-cafe-29-en.png", "ar": "assets/images/canva-cafe-29-ar.png" },
+      "source": {
+        "assets/images/canva-cafe-29-ar.png": "../Canva_Designs/AR/Canva_Cafe_08_AR.png",
+        "assets/images/canva-cafe-29-en.png": "../Canva_Designs/EN/Canva_Cafe_08_EN.png"
+      }
     }
   ]
 }
