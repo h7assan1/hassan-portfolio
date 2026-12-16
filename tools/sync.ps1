@@ -1,9 +1,13 @@
 # Portfolio sync — run after adding/editing a project in projects.json
-#   powershell -ExecutionPolicy Bypass -File tools\sync.ps1
+#   powershell -ExecutionPolicy Bypass -File tools\sync.ps1            (sync + publish)
+#   powershell -ExecutionPolicy Bypass -File tools\sync.ps1 -NoPush    (sync only, nothing published)
 # 1. Copies every "source" export (04_Exports / 04_Exports_EN) into assets/images (originals untouched)
 # 2. Builds fast JPG thumbnails in assets/images/thumbs (longest side 1000px)
 # 3. Regenerates projects.data.js (fallback so index.html works when opened directly via file://)
 # 4. Lists exports that are not yet in the portfolio (and not in "ignoredExports")
+# 5. Publishes: git add . ; git commit -m "Update portfolio" ; git push  (origin/main = live site)
+#    Skipped when nothing changed, or when projects.json is missing/broken files (MISSING list).
+param([switch]$NoPush, [string]$Message = 'Update portfolio')
 
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing
@@ -73,3 +77,19 @@ $new = foreach ($d in '04_Exports', '04_Exports_EN') {
 "Projects: $($data.projects.Count) | images copied: $copied | thumbs built: $thumbs"
 if ($missing) { "MISSING:"; $missing | ForEach-Object { "  $_" } }
 if ($new) { "EXPORTS NOT IN PORTFOLIO YET:"; $new | ForEach-Object { "  $_" } } else { "All exports are in the portfolio." }
+
+# ---------- 5. Publish to GitHub (live site) ----------
+if ($NoPush) { "Publish skipped (-NoPush)."; return }
+if ($missing) { "Publish skipped: fix the MISSING files first."; exit 1 }
+if (-not (Test-Path (Join-Path $site '.git'))) { "Publish skipped: no git repository in $site."; return }
+$ErrorActionPreference = 'Continue'
+Push-Location $site
+try {
+  git add .
+  if (-not (git status --porcelain)) { "Publish: nothing new to push (site already up to date)."; return }
+  git commit -q -m $Message
+  if ($LASTEXITCODE -ne 0) { "Publish FAILED: git commit error."; exit 1 }
+  git push -q
+  if ($LASTEXITCODE -ne 0) { "Publish FAILED: git push error (check internet / GitHub sign-in). The commit is saved locally; run 'git push' later."; exit 1 }
+  "Published: $(git log -1 --format='%h %s') -> $(git remote get-url origin)"
+} finally { Pop-Location }
