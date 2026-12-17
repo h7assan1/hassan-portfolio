@@ -516,9 +516,10 @@
         "en": "Diagonal velvet band with a macro close-up, a classic serif wordmark and a mirrored hero bottle.",
         "ar": "شريط قطري مخملي بلقطة مقرّبة وشعار Serif كلاسيكي ضخم وزجاجة بطلة بانعكاس واقعي."
       },
-      "image": { "en": "assets/images/perfume-velvet-30-ar.png", "ar": "assets/images/perfume-velvet-30-ar.png" },
+      "image": { "en": "assets/images/perfume-velvet-30-en.png", "ar": "assets/images/perfume-velvet-30-ar.png" },
       "source": {
-        "assets/images/perfume-velvet-30-ar.png": "04_Exports/Ad_Perfume_VELVET_2026-12-17_Preview.png"
+        "assets/images/perfume-velvet-30-ar.png": "04_Exports/Ad_Perfume_VELVET_2026-12-17_Preview.png",
+        "assets/images/perfume-velvet-30-en.png": "04_Exports_EN/Ad_Perfume_VELVET_2026-12-17_EN.png"
       }
     }
   ]
