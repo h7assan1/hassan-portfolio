@@ -15,7 +15,7 @@
       workTitle: 'Selected Work', empty: 'No projects in this category yet.',
       ctaEyebrow: 'Contact', ctaTitle: 'Got a product to launch? Let’s make it impossible to scroll past.',
       footerNote: 'Designed & built in-house · Minimal & High Contrast',
-      metaFormat: 'Format', metaYear: 'Year', version: 'Design version', slides: 'Slides',
+      metaFormat: 'Size', metaYear: 'Year', version: 'Design version', slides: 'Slides',
       openFull: 'Open full size ↗', whatsapp: 'WhatsApp', instagram: 'Instagram', email: 'Email',
       copied: 'Email Copied', copyFail: 'Email', view: 'View project', loadError: 'Could not load projects.json. Run tools/sync.ps1 or open the site through a local server.'
     },
@@ -43,6 +43,18 @@
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const thumbOf = (path) => path.replace(/^assets\/images\//, 'assets/images/thumbs/').replace(/\.(png|jpe?g|webp)$/i, '.jpg');
   const pad = (n) => String(n).padStart(2, '0');
+  // cache-busting: a project's "v" (bump it whenever its images are re-exported) is appended to every image URL
+  const vq = (p, path) => (p && p.v ? `${path}?v=${encodeURIComponent(p.v)}` : path);
+  // Arabic wording for the "format" line (data keeps one English string per project)
+  const FORMAT_AR = [[/Instagram Carousel/g, 'كاروسيل إنستغرام'], [/Instagram Portrait/g, 'منشور إنستغرام عمودي'],
+    [/App Launch Ad/g, 'إعلان إطلاق تطبيق'], [/Event Invitation/g, 'دعوة فعالية'], [/Menu Post/g, 'منشور قائمة طعام'],
+    [/Social Post/g, 'منشور سوشيال ميديا'], [/YouTube Thumbnail/g, 'صورة مصغّرة يوتيوب'], [/Brand Board/g, 'لوحة هوية بصرية'],
+    [/Logo Presentation/g, 'عرض شعار']];
+  const formatIn = (f, lang) => {
+    if (!f) return '—';
+    if (typeof f === 'object') return f[lang] || f.en || f.ar || '—';
+    return lang === 'ar' ? FORMAT_AR.reduce((s, [re, ar]) => s.replace(re, ar), f) : f;
+  };
 
   const state = {
     data: null,
@@ -123,7 +135,7 @@
       const title = L(p.title);
       return `<button type="button" class="card" data-open="${i}" style="animation-delay:${Math.min(i, 12) * 45}ms" aria-label="${esc(t('view'))}: ${esc(title)}">
         <span class="card__media">
-          <img src="${esc(thumbOf(img))}" alt="${esc(title)}" loading="${i < 6 ? 'eager' : 'lazy'}" decoding="async" onload="this.classList.add('is-loaded')" onerror="this.onerror=null;this.src='${esc(img)}'">
+          <img src="${esc(vq(p, thumbOf(img)))}" alt="${esc(title)}" loading="${i < 6 ? 'eager' : 'lazy'}" decoding="async" onload="this.classList.add('is-loaded')" onerror="this.onerror=null;this.src='${esc(vq(p, img))}'">
           <span class="card__zoom">${ZOOM}</span>
         </span>
         <span class="card__info">
@@ -164,21 +176,28 @@
   function currentSrc(p) {
     const v = state.lb.ver;
     const slides = p.slides && p.slides[v];
-    if (slides && state.lb.slide >= 0) return slides[state.lb.slide];
-    return p.image[v] || p.image.en || p.image.ar;
+    if (slides && state.lb.slide >= 0) return vq(p, slides[state.lb.slide]);
+    return vq(p, p.image[v] || p.image.en || p.image.ar);
   }
   function renderLightbox() {
     const p = state.visible[state.lb.index];
     if (!p) return;
     const all = state.data.projects;
+    const hasBoth = p.image.ar && p.image.en && p.image.ar !== p.image.en;
+    if (!hasBoth) state.lb.ver = state.lang;
+    // the whole side panel follows the chosen design version: image + texts + labels + direction
+    const v = state.lb.ver;
+    const LV = (obj) => (obj && (obj[v] ?? obj.en ?? obj.ar)) || '';
+    const panel = $('.lb__panel');
+    panel.lang = v; panel.dir = v === 'ar' ? 'rtl' : 'ltr';
+    $$('[data-lb-i18n]').forEach((el) => { el.textContent = UI[v][el.dataset.lbI18n] ?? el.dataset.lbI18n; });
     $('[data-lb-count]').textContent = `${pad(all.indexOf(p) + 1)} / ${pad(all.length)}`;
-    $('[data-lb-cat]').textContent = catLabel(p.category);
-    $('[data-lb-title]').textContent = L(p.title);
-    $('[data-lb-desc]').textContent = L(p.desc);
-    $('[data-lb-format]').textContent = p.format || '—';
+    $('[data-lb-cat]').textContent = LV(state.data.categories.find((c) => c.id === p.category));
+    $('[data-lb-title]').textContent = LV(p.title);
+    $('[data-lb-desc]').textContent = LV(p.desc);
+    $('[data-lb-format]').textContent = formatIn(p.format, v);
     $('[data-lb-year]').textContent = p.year || '—';
 
-    const hasBoth = p.image.ar && p.image.en && p.image.ar !== p.image.en;
     $('[data-lb-versions]').hidden = !hasBoth;
     $$('[data-ver]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.ver === state.lb.ver)));
 
@@ -189,14 +208,14 @@
       const items = [full, ...slides];
       $('[data-lb-thumbs]').innerHTML = items.map((s, k) =>
         `<button type="button" data-slide="${k - 1}" aria-pressed="${state.lb.slide === k - 1}" aria-label="${k === 0 ? 'Full' : 'Slide ' + k}">
-          <img src="${esc(k === 0 ? thumbOf(s) : s)}" alt="" loading="lazy"></button>`).join('');
+          <img src="${esc(vq(p, k === 0 ? thumbOf(s) : s))}" alt="" loading="lazy"></button>`).join('');
     }
 
     const src = currentSrc(p);
     const img = $('[data-lb-img]');
     const loader = $('[data-lb-loader]');
     $('[data-lb-open]').href = src;
-    img.alt = L(p.title);
+    img.alt = LV(p.title);
     if (img.getAttribute('src') !== src) {
       img.classList.add('is-loading'); loader.classList.add('on');
       const pre = new Image();
@@ -209,7 +228,7 @@
     // warm up neighbours for instant next/prev
     [1, -1].forEach((d) => {
       const q = state.visible[(state.lb.index + d + state.visible.length) % state.visible.length];
-      if (q) new Image().src = q.image[state.lb.ver] || q.image.en || q.image.ar;
+      if (q) new Image().src = vq(q, q.image[state.lb.ver] || q.image.en || q.image.ar);
     });
   }
 

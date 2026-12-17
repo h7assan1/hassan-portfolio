@@ -509,6 +509,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       "id": "perfume-velvet-30",
+      "v": 2,
       "category": "ads",
       "year": 2026,
       "format": "1080 × 1350 · Instagram Portrait",
