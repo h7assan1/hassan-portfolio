@@ -18,7 +18,9 @@ window.PORTFOLIO_DATA = {
     "04_Exports/Portfolio_Drink_12_v1_Preview.png",
     "04_Exports/Ad_Perfume_VELVET_2026-12-17_v1_Preview.png",
     "04_Exports/Portfolio_Fashion_10_v1_backup_Preview.png",
-    "04_Exports/YT_Thumbnail_BeingWell_Repression_v1_Preview.png"
+    "04_Exports/YT_Thumbnail_BeingWell_Repression_v1_Preview.png",
+    "04_Exports/Poster_SungJinWoo_2026-12-18_Preview_HD.png",
+    "04_Exports_EN/Poster_SungJinWoo_2026-12-18_EN_HD.png"
   ],
   "categories": [
     { "id": "all", "en": "All", "ar": "الكل" },
