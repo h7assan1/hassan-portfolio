@@ -522,6 +522,22 @@
         "assets/images/perfume-velvet-30-ar.png": "04_Exports/Ad_Perfume_VELVET_2026-12-17_Preview.png",
         "assets/images/perfume-velvet-30-en.png": "04_Exports_EN/Ad_Perfume_VELVET_2026-12-17_EN.png"
       }
+    },
+    {
+      "id": "anime-poster-sjw-31",
+      "category": "digital",
+      "year": 2026,
+      "format": "1080 × 1920 · Story / Wallpaper Poster",
+      "title": { "en": "ARISE — Sung Jin-Woo Anime Poster", "ar": "ملك الظلال — بوستر أنمي سونغ جين وو" },
+      "desc": {
+        "en": "Editorial Solo Leveling fan-art poster with giant vertical type, a violet halftone panel and a System-window HUD.",
+        "ar": "بوستر أنمي تحريري لـ Solo Leveling بخط عمودي ضخم ولوحة Halftone بنفسجية ونافذة النظام."
+      },
+      "image": { "en": "assets/images/anime-poster-sjw-31-en.png", "ar": "assets/images/anime-poster-sjw-31-ar.png" },
+      "source": {
+        "assets/images/anime-poster-sjw-31-ar.png": "04_Exports/Poster_SungJinWoo_2026-12-18_Preview.png",
+        "assets/images/anime-poster-sjw-31-en.png": "04_Exports_EN/Poster_SungJinWoo_2026-12-18_EN.png"
+      }
     }
   ]
 }
