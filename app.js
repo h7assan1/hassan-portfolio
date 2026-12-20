@@ -149,7 +149,7 @@
   document.addEventListener('click', (e) => { const b = e.target.closest('[data-dest-btn]'); if (b) { setDest(b.dataset.destBtn, true); window.scrollTo({ top: 0 }); } });
 
   // ---- Patch download link: put the final URL here (GitHub Releases or similar) ----
-  const PATCH_DOWNLOAD_URL = '';
+  const PATCH_DOWNLOAD_URL = 'downloads/CoJ_Gunslinger_Arabic_v1.zip';
   const WALLET = 'TG1EXDoQEfXFA1Nt4NNkf1Qg1cPUFSBN9j';
   function renderPatchLink() {
     const a = $('[data-patch-dl]'); if (!a) return;
