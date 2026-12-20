@@ -2,117 +2,198 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hassan Kurdi — Graphic &amp; Brand Designer</title>
-  <meta name="description" content="Portfolio of Hassan Kurdi: product ads, social media campaigns and brand identities. Minimalist, high-contrast design.">
-  <meta name="theme-color" content="#0A0A0C">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0A0C'/%3E%3Ctext x='10' y='44' font-family='Arial' font-weight='900' font-size='30' fill='%23F5F5F7'%3EHK%3C/text%3E%3Ccircle cx='52' cy='42' r='5' fill='%23D4FF3A'/%3E%3C/svg%3E">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hassan Kurdi — Graphic Designer &amp; Game Localizer</title>
+  <meta name="description" content="Hassan Kurdi: product ads, social media posts, YouTube thumbnails, brand identities and Arabic game localization.">
+  <meta name="theme-color" content="#09090B">
+  <meta property="og:title" content="Hassan Kurdi — Graphic Designer & Game Localizer">
+  <meta property="og:description" content="Product ads, social media, YouTube thumbnails, brand identities and Arabic game localization.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/webp/ember-burger-32-en.webp">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090B'/%3E%3Ctext x='9' y='43' font-family='Arial' font-weight='900' font-size='29' fill='%23FAFAFA'%3EHK%3C/text%3E%3Crect x='47' y='37' width='7' height='7' fill='%23A1A1AA'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Montserrat:wght@600;700;800&amp;family=Tajawal:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;700;800&amp;family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=10">
+  <script>
+    /* language before first paint: no RTL/LTR flash */
+    (function () {
+      var l = 'ar'; try { l = localStorage.getItem('hk-lang') === 'en' ? 'en' : 'ar'; } catch (e) {}
+      var h = document.documentElement; h.lang = l; h.dir = l === 'ar' ? 'rtl' : 'ltr'; h.className += ' js';
+      try { var m = function (q) { return matchMedia(q).matches; }; if (m('(pointer: fine)') && m('(min-width: 1024px)') && !m('(prefers-reduced-motion: reduce)')) h.className += ' fx'; } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
-  <a class="skip" href="#work" data-i18n="skip">Skip to work</a>
+  <a class="skip" href="#work" data-i18n="skip">انتقل إلى الأعمال</a>
 
-  <header class="topbar">
+  <!-- custom magnetic cursor (desktop only, enabled by app.js) -->
+  <div class="cursor" aria-hidden="true"><span class="cursor__ring"><span class="cursor__label" data-cursor-label></span></span><span class="cursor__dot"></span></div>
+
+  <header class="topbar" data-topbar>
     <div class="wrap topbar__in">
-      <a class="mark" href="#top" aria-label="Hassan Kurdi">HK<span class="mark__dot"></span></a>
+      <a class="brand" href="#top" data-magnetic aria-label="Hassan Kurdi"><span>HK</span><i></i></a>
       <nav class="nav" aria-label="Main">
-        <a href="#work" data-i18n="navWork">Work</a>
-        <a href="#contact" data-i18n="navContact">Contact</a>
+        <a href="#work" data-i18n="navWork">الأعمال</a>
+        <a href="#localization" data-i18n="navLoc">تعريب الألعاب</a>
+        <a href="#packages" data-i18n="navPackages">الباقات</a>
+        <a href="#contact" data-i18n="navContact">تواصل</a>
       </nav>
       <div class="lang" role="group" aria-label="Language">
-        <button type="button" class="lang__btn" data-lang="en">EN</button>
-        <button type="button" class="lang__btn" data-lang="ar">AR</button>
+        <button type="button" class="lang__btn" data-lang="ar" lang="ar">ع</button>
+        <button type="button" class="lang__btn" data-lang="en" lang="en">EN</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- HERO -->
-    <section class="hero wrap">
-      <p class="eyebrow"><span class="eyebrow__line"></span><span data-i18n="eyebrow">Portfolio · 2026</span></p>
-      <h1 class="hero__name">
-        <span class="hero__first" data-site="first">Hassan</span>
-        <span class="hero__last" data-site="last">Kurdi<span class="accent">.</span></span>
-      </h1>
-      <div class="hero__grid">
-        <p class="hero__role"><span class="dash">—</span> <span data-site="role">Graphic &amp; Brand Designer</span></p>
-        <p class="hero__bio" data-site="bio"></p>
+    <!-- ================= HERO ================= -->
+    <section class="hero" data-hero>
+      <canvas class="hero__canvas" data-hero-canvas aria-hidden="true"></canvas>
+      <div class="hero__fallback" data-hero-fallback aria-hidden="true"></div>
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <div class="wrap hero__content" data-hero-content>
+        <p class="eyebrow" data-reveal><span class="eyebrow__line"></span><span data-i18n="eyebrow">معرض الأعمال · 2026</span></p>
+        <h1 class="hero__name" data-hero-name>
+          <span class="line"><span data-site="first">حسن</span></span>
+          <span class="line line--outline"><span data-site="last">كردي</span></span>
+        </h1>
+        <p class="hero__role" data-reveal data-site="role">مصمم جرافيك ومعرّب ألعاب</p>
+        <p class="hero__bio" data-reveal data-site="bio"></p>
+        <div class="hero__actions" data-reveal>
+          <a class="btn btn--light" href="#work" data-magnetic><span data-i18n="ctaWork">شاهد الأعمال</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+          <a class="btn btn--ghost" data-wa-link target="_blank" rel="noopener" data-magnetic><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="whatsapp">واتساب</span></a>
+        </div>
       </div>
-      <div class="hero__foot">
-        <div class="contact" data-contact></div>
+
+      <div class="wrap hero__foot" data-reveal>
         <dl class="stats">
-          <div><dt data-i18n="statProjects">Projects</dt><dd data-stat="projects">—</dd></div>
-          <div><dt data-i18n="statFields">Disciplines</dt><dd data-stat="fields">—</dd></div>
-          <div><dt data-i18n="statLangs">Languages</dt><dd>AR / EN</dd></div>
+          <div><dd data-stat="projects">—</dd><dt data-i18n="statProjects">مشروع</dt></div>
+          <div><dd data-stat="fields">—</dd><dt data-i18n="statFields">تخصصات</dt></div>
+          <div><dd>AR · EN</dd><dt data-i18n="statLangs">لغتان لكل تصميم</dt></div>
         </dl>
+        <span class="scroll-cue" aria-hidden="true"><i></i><span data-i18n="scroll">مرّر</span></span>
       </div>
     </section>
 
-    <!-- WORK -->
-    <section class="work wrap" id="work" aria-labelledby="workTitle">
-      <div class="work__head">
-        <h2 id="workTitle" class="section-title"><span data-i18n="workTitle">Selected Work</span></h2>
+    <!-- ================= SERVICES MARQUEE ================= -->
+    <div class="marquee" aria-hidden="true"><div class="marquee__track" data-marquee></div></div>
+
+    <!-- ================= 01 GRAPHIC DESIGN ================= -->
+    <section class="section work" id="work" aria-labelledby="workTitle">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="section__index" data-reveal>01</p>
+          <h2 class="section__title" id="workTitle" data-split data-i18n="workTitle">التصميم الجرافيكي</h2>
+          <p class="section__lead" data-reveal data-i18n="workLead"></p>
+        </header>
         <div class="filters" role="tablist" aria-label="Categories" data-filters></div>
+        <div class="grid" data-grid="design" aria-live="polite"></div>
+        <p class="empty" data-empty hidden data-i18n="empty"></p>
       </div>
-      <div class="grid" data-grid aria-live="polite"></div>
-      <p class="empty" data-empty hidden data-i18n="empty">No projects in this category yet.</p>
     </section>
 
-    <!-- CONTACT -->
-    <section class="cta wrap" id="contact">
-      <p class="eyebrow"><span class="eyebrow__line"></span><span data-i18n="ctaEyebrow">Contact</span></p>
-      <h2 class="cta__title" data-i18n="ctaTitle">Got a product to launch? Let’s make it impossible to scroll past.</h2>
-      <div class="contact contact--lg" data-contact></div>
+    <!-- ================= 02 GAME LOCALIZATION ================= -->
+    <section class="section loc" id="localization" aria-labelledby="locTitle">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="section__index" data-reveal>02</p>
+          <h2 class="section__title" id="locTitle" data-split data-i18n="locTitle">تعريب الألعاب</h2>
+          <p class="section__lead" data-reveal data-i18n="locLead"></p>
+        </header>
+        <ol class="loc__list" data-loc-list></ol>
+        <div class="grid" data-grid="localization" hidden></div>
+        <div class="loc__cta" data-reveal>
+          <p data-i18n="locCta"></p>
+          <a class="btn btn--light" data-wa-link data-wa-msg="waLoc" target="_blank" rel="noopener" data-magnetic><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="locBtn"></span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 03 PACKAGES ================= -->
+    <section class="section packages" id="packages" aria-labelledby="pkgTitle">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="section__index" data-reveal>03</p>
+          <h2 class="section__title" id="pkgTitle" data-split data-i18n="pkgTitle">باقات ثامنيلات اليوتيوب</h2>
+          <p class="section__lead" data-reveal data-i18n="pkgLead"></p>
+        </header>
+        <div class="pkgs" data-packages></div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact" aria-labelledby="contactTitle">
+      <div class="wrap">
+        <p class="section__index" data-reveal>04</p>
+        <h2 class="contact__title" id="contactTitle" data-split data-i18n="contactTitle"></h2>
+        <div class="contact__grid" data-contact></div>
+      </div>
     </section>
   </main>
 
-  <footer class="footer wrap">
-    <span>© 2026 <span data-site="owner">Hassan Kurdi</span></span>
-    <span data-i18n="footerNote">Designed &amp; built in-house · Minimal &amp; High Contrast</span>
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <span>© 2026 <span data-site="owner">حسن كردي</span></span>
+      <span data-i18n="footerNote"></span>
+      <a href="#top" data-i18n="backTop" data-magnetic>للأعلى ↑</a>
+    </div>
   </footer>
 
-  <!-- LIGHTBOX -->
-  <div class="lb" data-lb hidden role="dialog" aria-modal="true" aria-labelledby="lbTitle">
-    <div class="lb__stage">
-      <button class="lb__nav lb__nav--prev" type="button" data-lb-prev aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
-      <figure class="lb__figure">
-        <img class="lb__img" data-lb-img alt="">
-        <div class="lb__loader" data-lb-loader></div>
-      </figure>
-      <button class="lb__nav lb__nav--next" type="button" data-lb-next aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
-    </div>
-    <aside class="lb__panel">
-      <div class="lb__top">
-        <span class="lb__count" data-lb-count></span>
-        <button class="lb__close" type="button" data-lb-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-      </div>
-      <span class="chip" data-lb-cat></span>
-      <h3 class="lb__title" id="lbTitle" data-lb-title></h3>
-      <p class="lb__desc" data-lb-desc></p>
-      <dl class="lb__meta">
-        <div><dt data-lb-i18n="metaFormat">Format</dt><dd data-lb-format></dd></div>
-        <div><dt data-lb-i18n="metaYear">Year</dt><dd data-lb-year></dd></div>
-      </dl>
-      <div class="lb__versions" data-lb-versions>
-        <span class="lb__label" data-lb-i18n="version">Design version</span>
-        <div class="seg">
-          <button type="button" data-ver="ar">العربية</button>
-          <button type="button" data-ver="en">English</button>
+  <!-- ================= CASE STUDY MODAL ================= -->
+  <div class="modal" data-modal hidden role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box">
+      <div class="modal__media" data-m-media></div>
+      <aside class="modal__panel" data-lenis-prevent>
+        <div class="modal__top">
+          <span class="modal__count" data-m-count dir="ltr"></span>
+          <div class="modal__navs">
+            <button type="button" class="icon-btn" data-m-prev aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <button type="button" class="icon-btn" data-m-next aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+            <button type="button" class="icon-btn" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+          </div>
         </div>
-      </div>
-      <div class="lb__slides" data-lb-slides hidden>
-        <span class="lb__label" data-lb-i18n="slides">Slides</span>
-        <div class="lb__thumbs" data-lb-thumbs></div>
-      </div>
-      <a class="btn btn--ghost lb__open" data-lb-open target="_blank" rel="noopener" data-lb-i18n="openFull">Open full size ↗</a>
-    </aside>
+        <span class="tag" data-m-cat></span>
+        <h3 class="modal__title" id="mTitle" data-m-title></h3>
+        <p class="modal__desc" data-m-desc></p>
+        <div class="case" data-m-case></div>
+        <dl class="modal__meta">
+          <div><dt data-i18n="metaFormat"></dt><dd data-m-format dir="ltr"></dd></div>
+          <div><dt data-i18n="metaYear"></dt><dd data-m-year></dd></div>
+        </dl>
+        <div class="modal__ctrl" data-m-view hidden>
+          <span class="label" data-i18n="viewLabel"></span>
+          <div class="seg"><button type="button" data-view="ba" data-i18n="viewBA"></button><button type="button" data-view="final" data-i18n="viewFinal"></button></div>
+        </div>
+        <div class="modal__ctrl" data-m-versions>
+          <span class="label" data-i18n="version"></span>
+          <div class="seg"><button type="button" data-ver="ar" lang="ar">العربية</button><button type="button" data-ver="en" lang="en">English</button></div>
+        </div>
+        <div class="modal__ctrl" data-m-slides hidden>
+          <span class="label" data-i18n="slides"></span>
+          <div class="slides" data-m-thumbs></div>
+        </div>
+        <a class="btn btn--ghost modal__open" data-m-open target="_blank" rel="noopener"><span data-i18n="openFull"></span> ↗</a>
+      </aside>
+    </div>
   </div>
 
-  <!-- projects.data.js = auto-generated copy of projects.json, used when the page is opened via file:// -->
-  <script src="projects.data.js?v=3"></script>
-  <script src="app.js?v=3"></script>
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <!-- icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4Zm6.4-8.4a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0ZM21.9 8a5.8 5.8 0 0 0-1.6-4.2A5.8 5.8 0 0 0 16.1 2.2C14.4 2 9.6 2 7.9 2.2a5.8 5.8 0 0 0-4.2 1.6A5.8 5.8 0 0 0 2.1 8c-.1 1.7-.1 6.5 0 8.2a5.8 5.8 0 0 0 1.6 4.2 5.8 5.8 0 0 0 4.2 1.6c1.7.1 6.5.1 8.2 0a5.8 5.8 0 0 0 4.2-1.6 5.8 5.8 0 0 0 1.6-4.2c.1-1.7.1-6.5 0-8.2Zm-2.2 10a3.3 3.3 0 0 1-1.9 1.9c-1.3.5-4.4.4-5.8.4s-4.5.1-5.8-.4A3.3 3.3 0 0 1 4.3 18c-.5-1.3-.4-4.4-.4-5.8s-.1-4.5.4-5.8a3.3 3.3 0 0 1 1.9-1.9c1.3-.5 4.4-.4 5.8-.4s4.5-.1 5.8.4a3.3 3.3 0 0 1 1.9 1.9c.5 1.3.4 4.4.4 5.8s.1 4.5-.4 5.8Z"/></symbol>
+    <symbol id="i-tt" viewBox="0 0 24 24"><path d="M16.6 2h-3.3v13.1a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V8.9a6.3 6.3 0 1 0 5.3 6.2V8.4a8 8 0 0 0 4.6 1.5V6.6a4.7 4.7 0 0 1-4.6-4.6Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4.2-8 5-8-5V6l8 5 8-5v2.2Z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></symbol>
+  </svg>
+
+  <!-- projects.data.js is generated from projects.json by tools/build_images.py -->
+  <script src="projects.data.js?v=10" defer></script>
+  <script src="app.js?v=10" defer></script>
 </body>
 </html>
