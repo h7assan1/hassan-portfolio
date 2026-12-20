@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Montserrat:wght@600;700;800&amp;family=Tajawal:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
   <a class="skip" href="#work" data-i18n="skip">Skip to work</a>
@@ -20,6 +20,7 @@
       <a class="mark" href="#top" aria-label="Hassan Kurdi">HK<span class="mark__dot"></span></a>
       <nav class="nav" aria-label="Main">
         <a href="#work" data-i18n="navWork">Work</a>
+        <a href="#localization" data-i18n="navLoc">Game Localization</a>
         <a href="#contact" data-i18n="navContact">Contact</a>
       </nav>
       <div class="lang" role="group" aria-label="Language">
@@ -59,6 +60,56 @@
       </div>
       <div class="grid" data-grid aria-live="polite"></div>
       <p class="empty" data-empty hidden data-i18n="empty">No projects in this category yet.</p>
+    </section>
+
+    <!-- GAME LOCALIZATION (separate from the graphic design work above) -->
+    <section class="loc wrap" id="localization" aria-labelledby="locTitle">
+      <p class="eyebrow"><span class="eyebrow__line"></span><span data-i18n="locEyebrow">Game Localization &amp; RTL Engineering</span></p>
+      <h2 id="locTitle" class="section-title"><span data-i18n="locTitle">Game Localization &amp; RTL</span></h2>
+      <p class="loc__lead" data-i18n="locLead">Full Arabic localization of PC games: text extraction, Arabic fonts, right-to-left layout and an installer, built as a repeatable pipeline.</p>
+
+      <article class="loc__case">
+        <header class="loc__casehead">
+          <h3 class="loc__name">Call of Juarez: Gunslinger</h3>
+          <span class="loc__tag" data-i18n="locCaseTag">Main case study</span>
+        </header>
+        <dl class="loc__stats">
+          <div><dt data-i18n="locS1">Lines translated</dt><dd>5,193</dd></div>
+          <div><dt data-i18n="locS2">Unique texts</dt><dd>4,564</dd></div>
+          <div><dt data-i18n="locS3">Fonts rebuilt</dt><dd>6</dd></div>
+          <div><dt data-i18n="locS4">Validation errors</dt><dd>0</dd></div>
+        </dl>
+        <div class="loc__cols">
+          <div>
+            <h4 data-i18n="locH1">Engine &amp; files</h4>
+            <ul class="loc__list">
+              <li data-i18n="locF1">Chrome Engine 5; encrypted .pak archives and RP5L resource packs</li>
+              <li data-i18n="locF2">cotexts.bin and covoices.bin text tables (UTF-16LE)</li>
+              <li data-i18n="locF3">All 5,193 translatable strings translated (100%)</li>
+            </ul>
+          </div>
+          <div>
+            <h4 data-i18n="locH2">Technical work</h4>
+            <ul class="loc__list">
+              <li data-i18n="locT1">Arabic bitmap font atlases (DDS: DXT5 and DXT1) with .fm metrics, matching each font's channel layout</li>
+              <li data-i18n="locT2">RTL and BiDi processing: letter joining, mirrored brackets, protected variables and control tags</li>
+              <li data-i18n="locT3">Line wrapping measured against the real text boxes, with correct top-to-bottom line order</li>
+              <li data-i18n="locT4">Python scripts for extraction, merging, building and validating the mod</li>
+              <li data-i18n="locT5">Install and uninstall scripts with verified backups, plus restore_original.bat and CASE_STUDY.md</li>
+            </ul>
+          </div>
+        </div>
+        <div class="loc__shots" aria-label="Before and after">
+          <figure class="loc__shot" data-shot="before"><div class="loc__ph" data-i18n="locBefore">Before: screenshot placeholder</div></figure>
+          <figure class="loc__shot" data-shot="after"><div class="loc__ph" data-i18n="locAfter">After: screenshot placeholder</div></figure>
+        </div>
+        <div class="loc__links">
+          <span class="loc__link is-off" aria-disabled="true">GitHub <small data-i18n="locSoon">coming soon</small></span>
+          <span class="loc__link is-off" aria-disabled="true">Nexus Mods <small data-i18n="locSoon">coming soon</small></span>
+        </div>
+      </article>
+
+      <p class="loc__note" data-i18n="locNote">Images, painted interfaces and store screenshots can also be localized when needed, thanks to my Photoshop experience.</p>
     </section>
 
     <!-- CONTACT -->

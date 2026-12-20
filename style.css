@@ -228,3 +228,27 @@ body.lb-open { overflow: hidden; }
 }
 .toast::before { content: "✓"; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--ink); color: var(--lime); font-size: 12px; }
 .toast.is-on { opacity: 1; translate: -50% 0; }
+
+
+/* ---- Game localization section ---- */
+.loc { padding: clamp(64px, 9vw, 120px) 0; border-top: 1px solid var(--line); }
+.loc__lead { max-width: 62ch; margin: 22px 0 40px; color: var(--mute); font-size: 18px; line-height: 1.6; }
+.loc__case { background: var(--ink-2); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(22px, 3.2vw, 44px); }
+.loc__casehead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 28px; }
+.loc__name { margin: 0; font: 800 clamp(24px, 3vw, 38px)/1.1 var(--f-en-head); letter-spacing: -.02em; }
+.loc__tag { padding: 6px 14px; border: 1px solid var(--lime); border-radius: 999px; color: var(--lime); font: 600 13px/1 var(--f-body); }
+.loc__stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; margin: 0 0 34px; }
+.loc__stats > div { padding: 16px 18px; background: var(--ink-3); border-radius: 12px; }
+.loc__stats dt { color: var(--mute); font-size: 13px; }
+.loc__stats dd { margin: 6px 0 0; font: 800 30px/1 var(--f-en-head); color: var(--lime); }
+.loc__cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px 40px; }
+.loc__cols h4 { margin: 0 0 12px; font: 700 16px/1.2 var(--f-head); }
+.loc__list { margin: 0; padding-inline-start: 20px; display: grid; gap: 10px; color: var(--paper); line-height: 1.55; }
+.loc__shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 34px 0 22px; }
+.loc__shot { margin: 0; }
+.loc__ph { display: grid; place-items: center; min-height: 190px; border: 1px dashed var(--line); border-radius: 12px; color: var(--mute); font-size: 14px; text-align: center; padding: 12px; }
+.loc__links { display: flex; flex-wrap: wrap; gap: 12px; }
+.loc__link { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border: 1px solid var(--line); border-radius: 999px; font-weight: 600; }
+.loc__link.is-off { color: var(--mute); cursor: default; }
+.loc__link small { font-weight: 500; font-size: 12px; opacity: .8; }
+.loc__note { margin: 26px 0 0; max-width: 70ch; color: var(--mute); line-height: 1.6; }

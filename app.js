@@ -18,6 +18,18 @@
       metaFormat: 'Size', metaYear: 'Year', version: 'Design version', slides: 'Slides',
       openFull: 'Open full size ↗', whatsapp: 'WhatsApp', instagram: 'Instagram', email: 'Email',
       copied: 'Email Copied', copyFail: 'Email', view: 'View project', loadError: 'Could not load projects.json. Run tools/sync.ps1 or open the site through a local server.'
+,
+      navLoc: 'Game Localization', locEyebrow: 'Game Localization & RTL Engineering', locTitle: 'Game Localization & RTL',
+      locLead: 'Full Arabic localization of PC games: text extraction, Arabic fonts, right-to-left layout and an installer, built as a repeatable pipeline.',
+      locCaseTag: 'Main case study', locS1: 'Lines translated', locS2: 'Unique texts', locS3: 'Fonts rebuilt', locS4: 'Validation errors',
+      locH1: 'Engine & files', locF1: 'Chrome Engine 5; encrypted .pak archives and RP5L resource packs', locF2: 'cotexts.bin and covoices.bin text tables (UTF-16LE)', locF3: 'All 5,193 translatable strings translated (100%)',
+      locH2: 'Technical work', locT1: 'Arabic bitmap font atlases (DDS: DXT5 and DXT1) with .fm metrics, matching each font’s channel layout',
+      locT2: 'RTL and BiDi processing: letter joining, mirrored brackets, protected variables and control tags',
+      locT3: 'Line wrapping measured against the real text boxes, with correct top-to-bottom line order',
+      locT4: 'Python scripts for extraction, merging, building and validating the mod',
+      locT5: 'Install and uninstall scripts with verified backups, plus restore_original.bat and CASE_STUDY.md',
+      locBefore: 'Before: screenshot placeholder', locAfter: 'After: screenshot placeholder', locSoon: 'coming soon',
+      locNote: 'Images, painted interfaces and store screenshots can also be localized when needed, thanks to my Photoshop experience.'
     },
     ar: {
       skip: 'انتقل إلى الأعمال', navWork: 'الأعمال', navContact: 'تواصل', eyebrow: 'معرض الأعمال · 2026',
@@ -27,7 +39,18 @@
       footerNote: 'تصميم وتطوير داخلي · بساطة وتباين عالٍ',
       metaFormat: 'المقاس', metaYear: 'السنة', version: 'نسخة التصميم', slides: 'الشرائح',
       openFull: 'فتح بالحجم الكامل ↗', whatsapp: 'واتساب', instagram: 'إنستغرام', email: 'البريد',
-      copied: 'تم نسخ الإيميل', copyFail: 'الإيميل', view: 'عرض المشروع', loadError: 'تعذر تحميل projects.json. شغّل tools/sync.ps1 أو افتح الموقع عبر خادم محلي.'
+      copied: 'تم نسخ الإيميل', copyFail: 'الإيميل', view: 'عرض المشروع', loadError: 'تعذر تحميل projects.json. شغّل tools/sync.ps1 أو افتح الموقع عبر خادم محلي.',
+      navLoc: 'توطين الألعاب', locEyebrow: 'ترجمة وتوطين الألعاب | Game Localization & RTL Engineering', locTitle: 'ترجمة وتوطين الألعاب',
+      locLead: 'تعريب كامل لألعاب الحاسوب: استخراج النصوص، خطوط عربية، تخطيط من اليمين إلى اليسار ومثبّت جاهز، ضمن خط إنتاج قابل للتكرار.',
+      locCaseTag: 'دراسة الحالة الرئيسية', locS1: 'سطر مترجم', locS2: 'نص فريد', locS3: 'خطوط أُعيد بناؤها', locS4: 'أخطاء فحص',
+      locH1: 'المحرك والملفات', locF1: 'Chrome Engine 5؛ أرشيفات .pak مشفّرة وحزم موارد RP5L', locF2: 'جدولا النصوص cotexts.bin وcovoices.bin (بترميز UTF-16LE)', locF3: 'ترجمة 5,193 سطراً قابلاً للترجمة (100%)',
+      locH2: 'العمل التقني', locT1: 'أطلس خطوط عربية نقطية (DDS بصيغتي DXT5 وDXT1) مع ملفات المقاييس .fm، بما يطابق قنوات كل خط',
+      locT2: 'معالجة RTL وBiDi: وصل الحروف، عكس الأقواس، حماية المتغيرات ووسوم التحكم',
+      locT3: 'ضبط التفاف الأسطر وفق عرض صناديق النص الفعلية، مع ترتيب صحيح من الأعلى للأسفل',
+      locT4: 'سكربتات Python للاستخراج والدمج والبناء والفحص',
+      locT5: 'سكربتا تثبيت وإزالة بنسخ احتياطية موثّقة، مع restore_original.bat وCASE_STUDY.md',
+      locBefore: 'قبل: مكان لقطة الشاشة', locAfter: 'بعد: مكان لقطة الشاشة', locSoon: 'قريباً',
+      locNote: 'يمكن أيضاً تعريب الصور والواجهات المرسومة ولقطات المتجر عند الحاجة بفضل خبرتي في Photoshop.'
     }
   };
 
