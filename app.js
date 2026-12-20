@@ -28,7 +28,7 @@
       locT3: 'Line wrapping measured against the real text boxes, with correct top-to-bottom line order',
       locT4: 'Python scripts for extraction, merging, building and validating the mod',
       locT5: 'Install and uninstall scripts with verified backups, plus restore_original.bat and CASE_STUDY.md',
-      locGalleryTitle: 'In-game screenshots',
+      locGalleryTitle: 'In-game screenshots', dlTitle: 'Download, install and uninstall', dlCompat: 'Works with the official game copies (Steam and others). Extract the pack, then choose one of two files:', dlInstall: 'Automatic install: backs up the original files, then applies the Arabic pack.', dlUninstall: 'Direct uninstall: restores the game to its original state with one click.', dlBtn: 'Download the Arabic pack', supTitle: 'Optional Support', supNote: 'The patch is free. If you want to support more Arabic localizations, you can send USDT.', supNet: 'Currency and network', supAddr: 'Address', supCopy: 'Copy Address', supWarn: 'Send only through the TRC20 (Tron) network. Other networks may lose your funds.', supCopied: 'Address copied',
       locNote: 'Images, painted interfaces and store screenshots can also be localized when needed, thanks to my Photoshop experience.'
     },
     ar: {
@@ -49,7 +49,7 @@
       locT3: 'ضبط التفاف الأسطر وفق عرض صناديق النص الفعلية، مع ترتيب صحيح من الأعلى للأسفل',
       locT4: 'سكربتات Python للاستخراج والدمج والبناء والفحص',
       locT5: 'سكربتا تثبيت وإزالة بنسخ احتياطية موثّقة، مع restore_original.bat وCASE_STUDY.md',
-      locGalleryTitle: 'لقطات من داخل اللعبة',
+      locGalleryTitle: 'لقطات من داخل اللعبة', dlTitle: 'تحميل التعريب وتثبيته وإزالته', dlCompat: 'يعمل مع النسخ الرسمية من اللعبة (Steam وغيرها). فك ضغط الحزمة ثم اختر أحد الملفين:', dlInstall: 'تثبيت تلقائي: ينسخ الملفات الأصلية احتياطياً ثم يطبّق التعريب.', dlUninstall: 'إزالة مباشرة: تعيد اللعبة إلى حالتها الأصلية بضغطة واحدة.', dlBtn: 'تحميل حزمة التعريب', supTitle: 'دعم اختياري', supNote: 'التعريب مجاني. إن أردت دعم تعريبات عربية أخرى يمكنك الإرسال بعملة USDT.', supNet: 'العملة والشبكة', supAddr: 'العنوان', supCopy: 'نسخ العنوان', supWarn: 'أرسل حصراً عبر شبكة TRC20 (Tron). الشبكات الأخرى قد تُضيّع المبلغ.', supCopied: 'تم نسخ العنوان',
       locNote: 'يمكن أيضاً تعريب الصور والواجهات المرسومة ولقطات المتجر عند الحاجة بفضل خبرتي في Photoshop.'
     }
   };
@@ -148,6 +148,19 @@
   }
   document.addEventListener('click', (e) => { const b = e.target.closest('[data-dest-btn]'); if (b) { setDest(b.dataset.destBtn, true); window.scrollTo({ top: 0 }); } });
 
+  // ---- Patch download link: put the final URL here (GitHub Releases or similar) ----
+  const PATCH_DOWNLOAD_URL = '';
+  const WALLET = 'TG1EXDoQEfXFA1Nt4NNkf1Qg1cPUFSBN9j';
+  function renderPatchLink() {
+    const a = $('[data-patch-dl]'); if (!a) return;
+    if (PATCH_DOWNLOAD_URL) { a.href = PATCH_DOWNLOAD_URL; a.removeAttribute('aria-disabled'); a.classList.remove('is-off'); }
+    else { a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); a.classList.add('is-off'); }
+  }
+  document.addEventListener('click', (e) => {
+    if (e.target.closest('[data-copy-wallet]')) { copyText(WALLET).then(() => toast(`${t('supCopied')} · USDT TRC20`)).catch(() => toast(WALLET)); }
+    const dl = e.target.closest('[data-patch-dl]'); if (dl && !PATCH_DOWNLOAD_URL) e.preventDefault();
+  });
+
   function applyLang() {
     const html = document.documentElement;
     html.lang = state.lang;
@@ -167,6 +180,7 @@
 
     renderLocGallery();
     renderLocGames();
+    renderPatchLink();
     renderContact();
     renderFilters();
     renderGrid();

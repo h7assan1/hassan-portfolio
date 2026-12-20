@@ -278,3 +278,20 @@ html[dir="rtl"] .ll__nav svg { transform: scaleX(-1); }
 .loc__game.is-on { border-color: var(--lime); color: var(--lime); }
 .loc[hidden], .work[hidden] { display: none; }
 @media (max-width: 760px) { .dest { grid-template-columns: 1fr; } }
+
+/* ---- Download + optional support ---- */
+.loc__get, .loc__support { margin: 30px 0 0; padding: 22px 24px; border: 1px solid var(--line); border-radius: 14px; background: var(--ink-3); }
+.loc__get h4, .loc__support h4 { margin: 0 0 10px; font: 700 18px/1.2 var(--f-head); }
+.loc__getnote, .loc__support p { margin: 0 0 14px; color: var(--mute); line-height: 1.6; }
+.loc__getgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-bottom: 16px; }
+.loc__getcard { display: grid; gap: 8px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--ink-2); line-height: 1.5; }
+.loc__getcard code, .loc__wallet code { direction: ltr; unicode-bidi: isolate; font: 600 14px/1.4 ui-monospace, Consolas, monospace; color: var(--lime); }
+.loc__getcard span { color: var(--paper); font-size: 14px; }
+.loc__dl { display: inline-flex; padding: 12px 22px; border-radius: 999px; background: var(--lime); color: var(--ink); font-weight: 700; }
+.loc__dl.is-off { background: var(--ink-2); color: var(--mute); border: 1px solid var(--line); cursor: default; }
+.loc__wallet { display: grid; gap: 10px; margin: 0 0 14px; }
+.loc__wallet dt { color: var(--mute); font-size: 13px; }
+.loc__wallet dd { margin: 4px 0 0; font-weight: 600; word-break: break-all; }
+.loc__copy { padding: 10px 20px; border: 1px solid var(--lime); border-radius: 999px; background: none; color: var(--lime); font: 600 14px/1 var(--f-body); cursor: pointer; }
+.loc__copy:hover { background: var(--lime); color: var(--ink); }
+.loc__support p.loc__warn { margin: 14px 0 0; color: #ffb454; font-size: 14px; }

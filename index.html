@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Montserrat:wght@600;700;800&amp;family=Tajawal:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <a class="skip" href="#work" data-i18n="skip">Skip to work</a>
@@ -105,6 +105,25 @@
               <li data-i18n="locT5">Install and uninstall scripts with verified backups, plus restore_original.bat and CASE_STUDY.md</li>
             </ul>
           </div>
+        </div>
+        <div class="loc__get">
+          <h4 data-i18n="dlTitle">Download, install and uninstall</h4>
+          <p class="loc__getnote" data-i18n="dlCompat">Works with the official game copies (Steam and others). Extract the pack, then choose one of two files:</p>
+          <div class="loc__getgrid">
+            <div class="loc__getcard"><code>install_ar.bat</code><span data-i18n="dlInstall">Automatic install: backs up the original files, then applies the Arabic pack.</span></div>
+            <div class="loc__getcard"><code>uninstall_ar.bat</code><span data-i18n="dlUninstall">Direct uninstall: restores the game to its original state with one click.</span></div>
+          </div>
+          <a class="loc__dl" data-patch-dl href="#" target="_blank" rel="noopener"><span data-i18n="dlBtn">Download the Arabic pack</span></a>
+        </div>
+        <div class="loc__support">
+          <h4 data-i18n="supTitle">Optional Support</h4>
+          <p data-i18n="supNote">The patch is free. If you want to support more Arabic localizations, you can send USDT.</p>
+          <dl class="loc__wallet">
+            <div><dt data-i18n="supNet">Currency and network</dt><dd>USDT (TRC20 — Tron)</dd></div>
+            <div><dt data-i18n="supAddr">Address</dt><dd><code data-wallet>TG1EXDoQEfXFA1Nt4NNkf1Qg1cPUFSBN9j</code></dd></div>
+          </dl>
+          <button type="button" class="loc__copy" data-copy-wallet data-i18n="supCopy">Copy Address</button>
+          <p class="loc__warn" data-i18n="supWarn">Send only through the TRC20 (Tron) network. Other networks may lose your funds.</p>
         </div>
         <h4 class="loc__gh" data-i18n="locGalleryTitle">In-game screenshots</h4>
         <div class="loc__gallery" data-loc-gallery></div>
