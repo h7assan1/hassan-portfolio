@@ -28,7 +28,7 @@
       locT3: 'Line wrapping measured against the real text boxes, with correct top-to-bottom line order',
       locT4: 'Python scripts for extraction, merging, building and validating the mod',
       locT5: 'Install and uninstall scripts with verified backups, plus restore_original.bat and CASE_STUDY.md',
-      locBefore: 'Before: screenshot placeholder', locAfter: 'After: screenshot placeholder', locSoon: 'coming soon',
+      locSoon: 'coming soon', locGalleryTitle: 'In-game screenshots',
       locNote: 'Images, painted interfaces and store screenshots can also be localized when needed, thanks to my Photoshop experience.'
     },
     ar: {
@@ -49,11 +49,12 @@
       locT3: 'ضبط التفاف الأسطر وفق عرض صناديق النص الفعلية، مع ترتيب صحيح من الأعلى للأسفل',
       locT4: 'سكربتات Python للاستخراج والدمج والبناء والفحص',
       locT5: 'سكربتا تثبيت وإزالة بنسخ احتياطية موثّقة، مع restore_original.bat وCASE_STUDY.md',
-      locBefore: 'قبل: مكان لقطة الشاشة', locAfter: 'بعد: مكان لقطة الشاشة', locSoon: 'قريباً',
+      locSoon: 'قريباً', locGalleryTitle: 'لقطات من داخل اللعبة',
       locNote: 'يمكن أيضاً تعريب الصور والواجهات المرسومة ولقطات المتجر عند الحاجة بفضل خبرتي في Photoshop.'
     }
   };
 
+  const LOC_SHOTS = [{"f": "01-main-menu", "ar": "القائمة الرئيسية", "en": "Main menu"}, {"f": "02-campaign-menu", "ar": "قائمة اللعب", "en": "Play menu"}, {"f": "03-difficulty", "ar": "اختيار الصعوبة", "en": "Difficulty selection"}, {"f": "04-memories", "ar": "الذكريات (فصول القصة)", "en": "Memories (story chapters)"}, {"f": "05-arcade-mode", "ar": "طور الأركيد", "en": "Arcade mode"}, {"f": "06-gameplay-bounty", "ar": "داخل اللعبة: مطلوب بمكافأة", "en": "In game: a bounty target"}, {"f": "07-leaderboards", "ar": "لوائح الصدارة", "en": "Leaderboards"}, {"f": "08-how-to-play", "ar": "طريقة اللعب", "en": "How to play"}, {"f": "09-controls", "ar": "إعدادات التحكم", "en": "Controls settings"}, {"f": "10-game-options", "ar": "إعدادات اللعبة", "en": "Game settings"}, {"f": "11-video-options", "ar": "إعدادات الفيديو", "en": "Video settings"}, {"f": "12-audio-options", "ar": "إعدادات الصوت", "en": "Audio settings"}, {"f": "13-truths-collectibles", "ar": "شذرات الحقيقة (المقتنيات)", "en": "Nuggets of truth (collectibles)"}, {"f": "14-cutscene-subtitle", "ar": "مشهد سينمائي مع ترجمة", "en": "Cutscene with subtitle"}, {"f": "15-cutscene-skip-hint", "ar": "تلميح تخطي المقطع", "en": "Cutscene skip hint"}, {"f": "16-dialogue-dwight", "ar": "حوار: دوايت", "en": "Dialogue: Dwight"}, {"f": "17-dialogue-dwight-2", "ar": "حوار: دوايت (2)", "en": "Dialogue: Dwight (2)"}, {"f": "18-narration-subtitle", "ar": "سرد مترجَم", "en": "Narration subtitle"}, {"f": "19-skills-screen", "ar": "شاشة المهارات", "en": "Skills screen"}];
   const ICONS = {
     whatsapp: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>',
     instagram: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4Zm6.4-8.4a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0ZM21.9 8a5.8 5.8 0 0 0-1.6-4.2A5.8 5.8 0 0 0 16.1 2.2C14.4 2 9.6 2 7.9 2.2a5.8 5.8 0 0 0-4.2 1.6A5.8 5.8 0 0 0 2.1 8c-.1 1.7-.1 6.5 0 8.2a5.8 5.8 0 0 0 1.6 4.2 5.8 5.8 0 0 0 4.2 1.6c1.7.1 6.5.1 8.2 0a5.8 5.8 0 0 0 4.2-1.6 5.8 5.8 0 0 0 1.6-4.2c.1-1.7.1-6.5 0-8.2Zm-2.2 10a3.3 3.3 0 0 1-1.9 1.9c-1.3.5-4.4.4-5.8.4s-4.5.1-5.8-.4A3.3 3.3 0 0 1 4.3 18c-.5-1.3-.4-4.4-.4-5.8s-.1-4.5.4-5.8a3.3 3.3 0 0 1 1.9-1.9c1.3-.5 4.4-.4 5.8-.4s4.5-.1 5.8.4a3.3 3.3 0 0 1 1.9 1.9c.5 1.3.4 4.4.4 5.8s.1 4.5-.4 5.8Z"/></svg>',
@@ -104,6 +105,35 @@
   const L = (obj) => (obj && (obj[state.lang] ?? obj.en ?? obj.ar)) || '';
   const catLabel = (id) => L(state.data.categories.find((c) => c.id === id));
 
+
+  // ---- Game localization gallery (after-only screenshots + preview) ----
+  const ll = { i: 0 };
+  function renderLocGallery() {
+    const g = $('[data-loc-gallery]'); if (!g) return;
+    g.innerHTML = LOC_SHOTS.map((s, i) => `<button type="button" class="loc__thumb" data-ll-open="${i}" aria-label="${s[state.lang]}"><img src="assets/localization/${s.f}.jpg" alt="${s[state.lang]}" loading="lazy" decoding="async"><span>${s[state.lang]}</span></button>`).join('');
+    if (!$('[data-ll]').hidden) llShow(ll.i);
+  }
+  function llShow(i) {
+    ll.i = (i + LOC_SHOTS.length) % LOC_SHOTS.length; const s = LOC_SHOTS[ll.i];
+    const im = $('[data-ll-img]'); im.src = `assets/localization/${s.f}.jpg`; im.alt = s[state.lang];
+    $('[data-ll-cap]').textContent = `${ll.i + 1} / ${LOC_SHOTS.length} · ${s[state.lang]}`;
+  }
+  function llOpen(i) { $('[data-ll]').hidden = false; document.body.style.overflow = 'hidden'; llShow(i); }
+  function llClose() { $('[data-ll]').hidden = true; document.body.style.overflow = ''; }
+  document.addEventListener('click', (e) => {
+    const o = e.target.closest('[data-ll-open]');
+    if (o) return llOpen(+o.dataset.llOpen);
+    if (e.target.closest('[data-ll-close]') || e.target.matches('[data-ll]')) return llClose();
+    if (e.target.closest('[data-ll-prev]')) return llShow(ll.i - 1);
+    if (e.target.closest('[data-ll-next]')) return llShow(ll.i + 1);
+  });
+  document.addEventListener('keydown', (e) => {
+    if ($('[data-ll]').hidden) return;
+    if (e.key === 'Escape') llClose();
+    if (e.key === 'ArrowLeft') llShow(ll.i - 1);
+    if (e.key === 'ArrowRight') llShow(ll.i + 1);
+  });
+
   function applyLang() {
     const html = document.documentElement;
     html.lang = state.lang;
@@ -121,6 +151,7 @@
     $('[data-site="bio"]').textContent = L(site.bio);
     document.title = `${L(site.owner)} — ${L(site.role)}`;
 
+    renderLocGallery();
     renderContact();
     renderFilters();
     renderGrid();

@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Montserrat:wght@600;700;800&amp;family=Tajawal:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <a class="skip" href="#work" data-i18n="skip">Skip to work</a>
@@ -99,10 +99,8 @@
             </ul>
           </div>
         </div>
-        <div class="loc__shots" aria-label="Before and after">
-          <figure class="loc__shot" data-shot="before"><div class="loc__ph" data-i18n="locBefore">Before: screenshot placeholder</div></figure>
-          <figure class="loc__shot" data-shot="after"><div class="loc__ph" data-i18n="locAfter">After: screenshot placeholder</div></figure>
-        </div>
+        <h4 class="loc__gh" data-i18n="locGalleryTitle">In-game screenshots</h4>
+        <div class="loc__gallery" data-loc-gallery></div>
         <div class="loc__links">
           <span class="loc__link is-off" aria-disabled="true">GitHub <small data-i18n="locSoon">coming soon</small></span>
           <span class="loc__link is-off" aria-disabled="true">Nexus Mods <small data-i18n="locSoon">coming soon</small></span>
@@ -124,6 +122,14 @@
     <span>© 2026 <span data-site="owner">Hassan Kurdi</span></span>
     <span data-i18n="footerNote">Designed &amp; built in-house · Minimal &amp; High Contrast</span>
   </footer>
+
+  <!-- LOCALIZATION LIGHTBOX -->
+  <div class="ll" data-ll hidden role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <button class="ll__x" type="button" data-ll-close aria-label="Close">&times;</button>
+    <button class="ll__nav ll__nav--prev" type="button" data-ll-prev aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <figure class="ll__fig"><img data-ll-img alt=""><figcaption data-ll-cap></figcaption></figure>
+    <button class="ll__nav ll__nav--next" type="button" data-ll-next aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
 
   <!-- LIGHTBOX -->
   <div class="lb" data-lb hidden role="dialog" aria-modal="true" aria-labelledby="lbTitle">
