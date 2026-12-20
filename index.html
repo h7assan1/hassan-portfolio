@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Montserrat:wght@600;700;800&amp;family=Tajawal:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
   <a class="skip" href="#work" data-i18n="skip">Skip to work</a>
@@ -19,8 +19,8 @@
     <div class="wrap topbar__in">
       <a class="mark" href="#top" aria-label="Hassan Kurdi">HK<span class="mark__dot"></span></a>
       <nav class="nav" aria-label="Main">
-        <a href="#work" data-i18n="navWork">Work</a>
-        <a href="#localization" data-i18n="navLoc">Game Localization</a>
+        <button type="button" class="nav__dest" data-dest-btn="design" data-i18n="destDesign">Design</button>
+        <button type="button" class="nav__dest" data-dest-btn="loc" data-i18n="destLoc">Game Localization</button>
         <a href="#contact" data-i18n="navContact">Contact</a>
       </nav>
       <div class="lang" role="group" aria-label="Language">
@@ -52,8 +52,14 @@
       </div>
     </section>
 
+    <!-- DESTINATION SWITCH: Design / Game Localization -->
+    <div class="dest wrap" role="tablist" aria-label="Destinations">
+      <button type="button" class="dest__tab" role="tab" data-dest-btn="design"><b data-i18n="destDesign">Design</b><small data-i18n="destDesignSub">Graphic design &amp; brand work</small></button>
+      <button type="button" class="dest__tab" role="tab" data-dest-btn="loc"><b data-i18n="destLoc">Game Localization</b><small data-i18n="destLocSub">Arabic localization of games</small></button>
+    </div>
+
     <!-- WORK -->
-    <section class="work wrap" id="work" aria-labelledby="workTitle">
+    <section class="work wrap" id="work" data-dest-panel="design" aria-labelledby="workTitle">
       <div class="work__head">
         <h2 id="workTitle" class="section-title"><span data-i18n="workTitle">Selected Work</span></h2>
         <div class="filters" role="tablist" aria-label="Categories" data-filters></div>
@@ -63,12 +69,13 @@
     </section>
 
     <!-- GAME LOCALIZATION (separate from the graphic design work above) -->
-    <section class="loc wrap" id="localization" aria-labelledby="locTitle">
+    <section class="loc wrap" id="localization" data-dest-panel="loc" hidden aria-labelledby="locTitle">
       <p class="eyebrow"><span class="eyebrow__line"></span><span data-i18n="locEyebrow">Game Localization &amp; RTL Engineering</span></p>
       <h2 id="locTitle" class="section-title"><span data-i18n="locTitle">Game Localization &amp; RTL</span></h2>
       <p class="loc__lead" data-i18n="locLead">Full Arabic localization of PC games: text extraction, Arabic fonts, right-to-left layout and an installer, built as a repeatable pipeline.</p>
 
-      <article class="loc__case">
+      <div class="loc__games" data-loc-games role="tablist" aria-label="Games"></div>
+      <article class="loc__case" data-game-panel="coj">
         <header class="loc__casehead">
           <h3 class="loc__name">Call of Juarez: Gunslinger</h3>
           <span class="loc__tag" data-i18n="locCaseTag">Main case study</span>
@@ -101,10 +108,6 @@
         </div>
         <h4 class="loc__gh" data-i18n="locGalleryTitle">In-game screenshots</h4>
         <div class="loc__gallery" data-loc-gallery></div>
-        <div class="loc__links">
-          <span class="loc__link is-off" aria-disabled="true">GitHub <small data-i18n="locSoon">coming soon</small></span>
-          <span class="loc__link is-off" aria-disabled="true">Nexus Mods <small data-i18n="locSoon">coming soon</small></span>
-        </div>
       </article>
 
       <p class="loc__note" data-i18n="locNote">Images, painted interfaces and store screenshots can also be localized when needed, thanks to my Photoshop experience.</p>

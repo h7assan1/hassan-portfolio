@@ -19,7 +19,7 @@
       openFull: 'Open full size ↗', whatsapp: 'WhatsApp', instagram: 'Instagram', email: 'Email',
       copied: 'Email Copied', copyFail: 'Email', view: 'View project', loadError: 'Could not load projects.json. Run tools/sync.ps1 or open the site through a local server.'
 ,
-      navLoc: 'Game Localization', locEyebrow: 'Game Localization & RTL Engineering', locTitle: 'Game Localization & RTL',
+      destDesign: 'Design', destDesignSub: 'Graphic design & brand work', destLoc: 'Game Localization', destLocSub: 'Arabic localization of games', locEyebrow: 'Game Localization & RTL Engineering', locTitle: 'Game Localization & RTL',
       locLead: 'Full Arabic localization of PC games: text extraction, Arabic fonts, right-to-left layout and an installer, built as a repeatable pipeline.',
       locCaseTag: 'Main case study', locS1: 'Lines translated', locS2: 'Unique texts', locS3: 'Fonts rebuilt', locS4: 'Validation errors',
       locH1: 'Engine & files', locF1: 'Chrome Engine 5; encrypted .pak archives and RP5L resource packs', locF2: 'cotexts.bin and covoices.bin text tables (UTF-16LE)', locF3: 'All 5,193 translatable strings translated (100%)',
@@ -28,7 +28,7 @@
       locT3: 'Line wrapping measured against the real text boxes, with correct top-to-bottom line order',
       locT4: 'Python scripts for extraction, merging, building and validating the mod',
       locT5: 'Install and uninstall scripts with verified backups, plus restore_original.bat and CASE_STUDY.md',
-      locSoon: 'coming soon', locGalleryTitle: 'In-game screenshots',
+      locGalleryTitle: 'In-game screenshots',
       locNote: 'Images, painted interfaces and store screenshots can also be localized when needed, thanks to my Photoshop experience.'
     },
     ar: {
@@ -40,7 +40,7 @@
       metaFormat: 'المقاس', metaYear: 'السنة', version: 'نسخة التصميم', slides: 'الشرائح',
       openFull: 'فتح بالحجم الكامل ↗', whatsapp: 'واتساب', instagram: 'إنستغرام', email: 'البريد',
       copied: 'تم نسخ الإيميل', copyFail: 'الإيميل', view: 'عرض المشروع', loadError: 'تعذر تحميل projects.json. شغّل tools/sync.ps1 أو افتح الموقع عبر خادم محلي.',
-      navLoc: 'توطين الألعاب', locEyebrow: 'ترجمة وتوطين الألعاب | Game Localization & RTL Engineering', locTitle: 'ترجمة وتوطين الألعاب',
+      destDesign: 'التصميم', destDesignSub: 'أعمال الجرافيك والهويات البصرية', destLoc: 'توطين الألعاب', destLocSub: 'تعريب الألعاب إلى العربية', locEyebrow: 'ترجمة وتوطين الألعاب | Game Localization & RTL Engineering', locTitle: 'ترجمة وتوطين الألعاب',
       locLead: 'تعريب كامل لألعاب الحاسوب: استخراج النصوص، خطوط عربية، تخطيط من اليمين إلى اليسار ومثبّت جاهز، ضمن خط إنتاج قابل للتكرار.',
       locCaseTag: 'دراسة الحالة الرئيسية', locS1: 'سطر مترجم', locS2: 'نص فريد', locS3: 'خطوط أُعيد بناؤها', locS4: 'أخطاء فحص',
       locH1: 'المحرك والملفات', locF1: 'Chrome Engine 5؛ أرشيفات .pak مشفّرة وحزم موارد RP5L', locF2: 'جدولا النصوص cotexts.bin وcovoices.bin (بترميز UTF-16LE)', locF3: 'ترجمة 5,193 سطراً قابلاً للترجمة (100%)',
@@ -49,7 +49,7 @@
       locT3: 'ضبط التفاف الأسطر وفق عرض صناديق النص الفعلية، مع ترتيب صحيح من الأعلى للأسفل',
       locT4: 'سكربتات Python للاستخراج والدمج والبناء والفحص',
       locT5: 'سكربتا تثبيت وإزالة بنسخ احتياطية موثّقة، مع restore_original.bat وCASE_STUDY.md',
-      locSoon: 'قريباً', locGalleryTitle: 'لقطات من داخل اللعبة',
+      locGalleryTitle: 'لقطات من داخل اللعبة',
       locNote: 'يمكن أيضاً تعريب الصور والواجهات المرسومة ولقطات المتجر عند الحاجة بفضل خبرتي في Photoshop.'
     }
   };
@@ -134,6 +134,20 @@
     if (e.key === 'ArrowRight') llShow(ll.i + 1);
   });
 
+  // ---- Destinations: Design | Game Localization ----
+  const LOC_GAMES = [{ id: 'coj', name: 'Call of Juarez: Gunslinger' }];
+  function setDest(d, push) {
+    state.dest = d === 'loc' ? 'loc' : 'design';
+    $$('[data-dest-panel]').forEach((p) => { p.hidden = p.dataset.destPanel !== state.dest; });
+    $$('[data-dest-btn]').forEach((b) => { const on = b.dataset.destBtn === state.dest; b.classList.toggle('is-on', on); b.setAttribute('aria-selected', String(on)); });
+    if (push) history.replaceState(null, '', state.dest === 'loc' ? '#localization' : '#work');
+  }
+  function renderLocGames() {
+    const g = $('[data-loc-games]'); if (!g) return;
+    g.innerHTML = LOC_GAMES.map((x) => '<button type="button" class="loc__game is-on" data-game="' + x.id + '">' + x.name + '</button>').join('');
+  }
+  document.addEventListener('click', (e) => { const b = e.target.closest('[data-dest-btn]'); if (b) { setDest(b.dataset.destBtn, true); window.scrollTo({ top: 0 }); } });
+
   function applyLang() {
     const html = document.documentElement;
     html.lang = state.lang;
@@ -152,6 +166,7 @@
     document.title = `${L(site.owner)} — ${L(site.role)}`;
 
     renderLocGallery();
+    renderLocGames();
     renderContact();
     renderFilters();
     renderGrid();
@@ -378,6 +393,7 @@
   loadData().then((data) => {
     state.data = data;
     bind();
+    setDest(location.hash === '#localization' ? 'loc' : 'design');
     applyLang();
   }).catch(() => {
     $('[data-grid]').innerHTML = `<p class="empty">${esc(UI[state.lang].loadError)}</p>`;
