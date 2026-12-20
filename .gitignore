@@ -2,3 +2,6 @@ Thumbs.db
 .DS_Store
 desktop.ini
 *.tmp
+
+# original localization JPGs (the site uses the WebP copies)
+assets/localization/*.jpg

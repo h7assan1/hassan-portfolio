@@ -1,4 +1,4 @@
-/* =====================================================================
+﻿/* =====================================================================
    Hassan Kurdi — Portfolio v2 (app)
    Data   : window.PORTFOLIO_DATA from projects.data.js (built from projects.json)
    Layers : 1. content (works everywhere, no library)
@@ -23,18 +23,20 @@
       marquee: ['Product Ads', 'Social Media', 'YouTube Thumbnails', 'Brand Identity', 'Game Localization'],
       workTitle: 'Graphic Design', workLead: 'Static design only: product ads, social media posts, YouTube thumbnails and brand identities. Every piece ships in Arabic and English.',
       empty: 'No projects in this category yet.',
-      locTitle: 'Game Localization', locLead: 'Bringing games to Arabic players with text that reads naturally and graphics that respect right-to-left layout.',
-      loc: [
-        ['UI & menus', 'Menus, buttons and HUD text translated and fitted to right-to-left layout, so nothing overflows or breaks.'],
-        ['Dialogue & subtitles', 'Natural Arabic that keeps each character’s voice, with one consistent glossary across the whole game.'],
-        ['Arabic graphics', 'Logos, titles and text inside images redrawn in Photoshop with proper Arabic typography.']
-      ],
+      locTitle: 'Game Localization', locLead: 'Full Arabic localization of PC games: text extraction, Arabic fonts, right-to-left layout and an installer, built as a repeatable pipeline.',
+      locCaseTag: 'Main case study', locS1: 'Lines translated', locS2: 'Unique texts', locS3: 'Fonts rebuilt', locS4: 'Validation errors',
+      locH1: 'Engine & files', locH2: 'Technical work',
+      locF: ['Chrome Engine 5: encrypted .pak archives and RP5L resource packs', 'cotexts.bin and covoices.bin text tables (UTF-16LE)', 'All 5,193 translatable strings translated (100%)'],
+      locT: ['Arabic bitmap font atlases (DDS: DXT5 and DXT1) with .fm metrics, matching each font’s channel layout', 'RTL and BiDi processing: letter joining, mirrored brackets, protected variables and control tags', 'Line wrapping measured against the real text boxes, with correct top-to-bottom line order', 'Python scripts for extraction, merging, building and validating the mod', 'Install and uninstall scripts with verified backups, plus restore_original.bat and CASE_STUDY.md'],
+      locGalleryTitle: 'In-game screenshots', dlTitle: 'Download, install and uninstall', dlCompat: 'Works with the official game copies (Steam and others). Extract the pack, then choose one of two files:', dlInstall: 'Automatic install: backs up the original files, then applies the Arabic pack.', dlUninstall: 'Direct uninstall: restores the game to its original state with one click.', dlBtn: 'Download the Arabic pack',
+      supTitle: 'Optional support', supNote: 'The patch is free. If you want to support more Arabic localizations, you can send USDT.', supNet: 'Currency and network', supAddr: 'Address', supCopy: 'Copy address', supWarn: 'Send only through the TRC20 (Tron) network. Other networks may lose your funds.', supCopied: 'Address copied',
+      locNote: 'Images, painted interfaces and store screenshots can also be localized when needed, thanks to my Photoshop experience.',
       locCta: 'Have a game you want in Arabic? Send me a few screens and the text, and I’ll tell you exactly what the job needs.',
       locBtn: 'Discuss your game', waLoc: 'Hi Hassan, I’d like to talk about localizing a game into Arabic.',
       pkgTitle: 'YouTube Thumbnail Packages', pkgLead: 'Clear prices, no surprises. Pick a package and message me directly.',
       pkgBest: 'Best value', pkgOrder: 'Order on WhatsApp', waPkg: (t, p) => `Hi Hassan, I’d like the ${t} package ($${p}).`,
       contactTitle: 'Let’s make something people stop scrolling for.',
-      cEmail: 'Email', cPhone: 'WhatsApp / Phone', cInsta: 'Instagram', cTiktok: 'TikTok',
+      cEmail: 'Email', cPhone: 'WhatsApp / Phone', cInsta: 'Instagram', cTiktok: 'TikTok', cContra: 'Contra', hireContra: 'Hire me on Contra',
       footerNote: 'Designed & built by Hassan Kurdi', backTop: 'Back to top ↑',
       metaFormat: 'Format', metaYear: 'Year', version: 'Design language', slides: 'Slides', openFull: 'Open original',
       viewLabel: 'View', viewBA: 'Before & After', viewFinal: 'Final design',
@@ -49,18 +51,20 @@
       marquee: ['إعلانات المنتجات', 'سوشيال ميديا', 'ثامنيلات يوتيوب', 'هويات بصرية', 'تعريب الألعاب'],
       workTitle: 'التصميم الجرافيكي', workLead: 'تصاميم ثابتة فقط: إعلانات منتجات، منشورات سوشيال ميديا، ثامنيلات يوتيوب، وهويات بصرية. كل عمل بنسختين عربية وإنجليزية.',
       empty: 'لا توجد مشاريع في هذا القسم بعد.',
-      locTitle: 'تعريب الألعاب', locLead: 'أنقل الألعاب إلى اللاعب العربي بنصوص تُقرأ بشكل طبيعي، ورسوميات تحترم الاتجاه من اليمين إلى اليسار.',
-      loc: [
-        ['الواجهات والقوائم', 'ترجمة القوائم والأزرار ونصوص الـ HUD وضبطها على اتجاه RTL، حتى لا يخرج نص عن مكانه أو يتكسّر.'],
-        ['الحوارات والترجمة النصية', 'عربية طبيعية تحافظ على صوت كل شخصية، مع قاموس مصطلحات موحّد للعبة كاملة.'],
-        ['الرسوميات العربية', 'إعادة رسم الشعارات والعناوين والنصوص داخل الصور في Photoshop بتايبوغرافي عربي صحيح.']
-      ],
+      locTitle: 'تعريب الألعاب', locLead: 'تعريب كامل لألعاب الحاسوب: استخراج النصوص، خطوط عربية، تخطيط من اليمين إلى اليسار ومثبّت جاهز، ضمن خط إنتاج قابل للتكرار.',
+      locCaseTag: 'دراسة الحالة الرئيسية', locS1: 'سطر مترجم', locS2: 'نص فريد', locS3: 'خطوط أُعيد بناؤها', locS4: 'أخطاء فحص',
+      locH1: 'المحرك والملفات', locH2: 'العمل التقني',
+      locF: ['Chrome Engine 5؛ أرشيفات .pak مشفّرة وحزم موارد RP5L', 'جدولا النصوص cotexts.bin وcovoices.bin (بترميز UTF-16LE)', 'ترجمة 5,193 سطراً قابلاً للترجمة (100%)'],
+      locT: ['أطلس خطوط عربية نقطية (DDS بصيغتي DXT5 وDXT1) مع ملفات المقاييس .fm، بما يطابق قنوات كل خط', 'معالجة RTL وBiDi: وصل الحروف، عكس الأقواس، حماية المتغيرات ووسوم التحكم', 'ضبط التفاف الأسطر وفق عرض صناديق النص الفعلية، مع ترتيب صحيح من الأعلى للأسفل', 'سكربتات Python للاستخراج والدمج والبناء والفحص', 'سكربتا تثبيت وإزالة بنسخ احتياطية موثّقة، مع restore_original.bat وCASE_STUDY.md'],
+      locGalleryTitle: 'لقطات من داخل اللعبة', dlTitle: 'تحميل التعريب وتثبيته وإزالته', dlCompat: 'يعمل مع النسخ الرسمية من اللعبة (Steam وغيرها). فك ضغط الحزمة ثم اختر أحد الملفين:', dlInstall: 'تثبيت تلقائي: ينسخ الملفات الأصلية احتياطياً ثم يطبّق التعريب.', dlUninstall: 'إزالة مباشرة: تعيد اللعبة إلى حالتها الأصلية بضغطة واحدة.', dlBtn: 'تحميل حزمة التعريب',
+      supTitle: 'دعم اختياري', supNote: 'التعريب مجاني. إن أردت دعم تعريبات عربية أخرى يمكنك الإرسال بعملة USDT.', supNet: 'العملة والشبكة', supAddr: 'العنوان', supCopy: 'نسخ العنوان', supWarn: 'أرسل حصراً عبر شبكة TRC20 (Tron). الشبكات الأخرى قد تُضيّع المبلغ.', supCopied: 'تم نسخ العنوان',
+      locNote: 'يمكن أيضاً تعريب الصور والواجهات المرسومة ولقطات المتجر عند الحاجة بفضل خبرتي في Photoshop.',
       locCta: 'عندك لعبة تريدها بالعربية؟ أرسل لي بعض الشاشات والنصوص، وأخبرك بالضبط بما يحتاجه العمل.',
       locBtn: 'ناقش لعبتك', waLoc: 'مرحباً حسن، أريد التحدث عن تعريب لعبة إلى العربية.',
       pkgTitle: 'باقات ثامنيلات اليوتيوب', pkgLead: 'أسعار واضحة بلا مفاجآت. اختر الباقة وراسلني مباشرة.',
       pkgBest: 'الأوفر', pkgOrder: 'اطلب عبر واتساب', waPkg: (t, p) => `مرحباً حسن، أريد ${t} (${p}$).`,
       contactTitle: 'لنصنع تصميماً يوقف التمرير.',
-      cEmail: 'البريد الإلكتروني', cPhone: 'واتساب / الهاتف', cInsta: 'إنستغرام', cTiktok: 'تيك توك',
+      cEmail: 'البريد الإلكتروني', cPhone: 'واتساب / الهاتف', cInsta: 'إنستغرام', cTiktok: 'تيك توك', cContra: 'Contra', hireContra: 'وظّفني عبر Contra',
       footerNote: 'تصميم وتطوير حسن كردي', backTop: 'للأعلى ↑',
       metaFormat: 'المقاس', metaYear: 'السنة', version: 'لغة التصميم', slides: 'الشرائح', openFull: 'فتح الملف الأصلي',
       viewLabel: 'العرض', viewBA: 'قبل وبعد', viewFinal: 'التصميم النهائي',
@@ -146,7 +150,7 @@
     $('[data-stat="projects"]').textContent = pad(D.projects.length);
     $('[data-stat="fields"]').textContent = pad(D.categories.filter((c) => c.id !== 'all').length);
 
-    renderFilters(); renderGrids(); renderLoc(); renderPackages(); renderContact();
+    renderFilters(); renderGrids(); renderLoc(); renderPackages(); renderContra(); renderContact();
     if (!first) { observeReveals(); if (window.Hero3D) window.Hero3D.setSide(state.lang === 'ar' ? -1 : 1); }
     if (!$('[data-modal]').hidden) renderModal();
   }
@@ -189,16 +193,43 @@
     $('[data-empty]').hidden = state.list.length > 0;
     const loc = ORDER.filter(isLoc);
     const lg = $('[data-grid="localization"]');
-    lg.hidden = !loc.length;
-    if (loc.length) fillGrid(lg, loc);
+    if (lg) { lg.hidden = !loc.length; if (loc.length) fillGrid(lg, loc); }
     bindCards();
     observeReveals();
   }
 
+  const LOC_SHOTS = [['01-main-menu', 'القائمة الرئيسية', 'Main menu'], ['02-campaign-menu', 'قائمة اللعب', 'Play menu'], ['03-difficulty', 'اختيار الصعوبة', 'Difficulty selection'], ['04-memories', 'الذكريات (فصول القصة)', 'Memories (story chapters)'], ['05-arcade-mode', 'طور الأركيد', 'Arcade mode'], ['06-gameplay-bounty', 'داخل اللعبة: مطلوب بمكافأة', 'In game: a bounty target'], ['07-leaderboards', 'لوائح الصدارة', 'Leaderboards'], ['08-how-to-play', 'طريقة اللعب', 'How to play'], ['09-controls', 'إعدادات التحكم', 'Controls settings'], ['10-game-options', 'إعدادات اللعبة', 'Game settings'], ['11-video-options', 'إعدادات الفيديو', 'Video settings'], ['12-audio-options', 'إعدادات الصوت', 'Audio settings'], ['13-truths-collectibles', 'شذرات الحقيقة (المقتنيات)', 'Nuggets of truth (collectibles)'], ['14-cutscene-subtitle', 'مشهد سينمائي مع ترجمة', 'Cutscene with subtitle'], ['15-cutscene-skip-hint', 'تلميح تخطي المقطع', 'Cutscene skip hint'], ['16-dialogue-dwight', 'حوار: دوايت', 'Dialogue: Dwight'], ['17-dialogue-dwight-2', 'حوار: دوايت (2)', 'Dialogue: Dwight (2)'], ['18-narration-subtitle', 'سرد مترجَم', 'Narration subtitle'], ['19-skills-screen', 'شاشة المهارات', 'Skills screen']];
+  const WALLET = 'TG1EXDoQEfXFA1Nt4NNkf1Qg1cPUFSBN9j';
+  const shotCap = (s) => (state.lang === 'ar' ? s[1] : s[2]);
+  const ll = { i: 0 };
+
   function renderLoc() {
-    $('[data-loc-list]').innerHTML = t('loc').map(([h, p], i) =>
-      `<li class="loc__item" data-reveal style="--d:${i * 110}ms"><span class="num">${pad(i + 1)}</span><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join('');
+    $$('[data-loc-ul]').forEach((ul) => { ul.innerHTML = t('loc' + ul.dataset.locUl).map((x) => `<li>${esc(x)}</li>`).join(''); });
+    $('[data-loc-gallery]').innerHTML = LOC_SHOTS.map((s, i) =>
+      `<button type="button" class="lgal__item" data-ll-open="${i}"><img src="assets/localization/thumbs/${s[0]}.webp" alt="${esc(shotCap(s))}" width="640" height="360" loading="lazy" decoding="async"><span>${esc(shotCap(s))}</span></button>`).join('');
+    if (!$('[data-ll]').hidden) llShow(ll.i);
   }
+  function llShow(i) {
+    ll.i = (i + LOC_SHOTS.length) % LOC_SHOTS.length; const s = LOC_SHOTS[ll.i];
+    const im = $('[data-ll-img]'); im.src = `assets/localization/${s[0]}.webp`; im.alt = shotCap(s);
+    $('[data-ll-cap]').textContent = `${ll.i + 1} / ${LOC_SHOTS.length} · ${shotCap(s)}`;
+  }
+  function llOpen(i) { $('[data-ll]').hidden = false; document.body.style.overflow = 'hidden'; if (window.__lenis) window.__lenis.stop(); llShow(i); $('[data-ll-close]').focus(); }
+  function llClose() { $('[data-ll]').hidden = true; document.body.style.overflow = ''; if (window.__lenis) window.__lenis.start(); }
+  document.addEventListener('click', (e) => {
+    const o = e.target.closest('[data-ll-open]');
+    if (o) return llOpen(+o.dataset.llOpen);
+    if (e.target.closest('[data-ll-close]') || e.target.matches('[data-ll]')) return llClose();
+    if (e.target.closest('[data-ll-prev]')) return llShow(ll.i - 1);
+    if (e.target.closest('[data-ll-next]')) return llShow(ll.i + 1);
+    if (e.target.closest('[data-copy-wallet]')) copyText(WALLET).then(() => toast(`${t('supCopied')} · USDT TRC20`)).catch(() => toast(WALLET));
+  });
+  document.addEventListener('keydown', (e) => {
+    if ($('[data-ll]').hidden) return;
+    if (e.key === 'Escape') { e.stopImmediatePropagation(); llClose(); }
+    if (e.key === 'ArrowLeft') llShow(ll.i - 1);
+    if (e.key === 'ArrowRight') llShow(ll.i + 1);
+  }, true);
 
   function renderPackages() {
     $('[data-packages]').innerHTML = D.site.packages.map((k, i) => {
@@ -211,6 +242,13 @@
         <a class="btn ${k.featured ? 'btn--light' : 'btn--ghost'}" href="${esc(LINKS.wa(UI[state.lang].waPkg(title, k.price)))}" target="_blank" rel="noopener" data-magnetic><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>${esc(t('pkgOrder'))}</a>
       </article>`;
     }).join('');
+  }
+
+  function renderContra() {
+    $$('[data-contra-slot]').forEach((el) => {
+      el.hidden = !C.contra;
+      el.innerHTML = C.contra ? `<a class="btn btn--light hire__btn" href="${esc(C.contra)}" target="_blank" rel="noopener" data-magnetic><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-contra"/></svg><span>${esc(t('hireContra'))}</span><span aria-hidden="true">↗</span></a>` : '';
+    });
   }
 
   function renderContact() {
@@ -509,7 +547,7 @@
     const go = async () => {
       try {
         await loadScript(CDN.three);
-        await loadScript('hero3d.js?v=10');
+        await loadScript('hero3d.js?v=11');
         const textures = location.protocol === 'file:' ? [] :
           ORDER.filter((p) => p.featured).slice(0, 7).map((p) => thumb(p, imgOf(p, state.lang)));
         window.Hero3D.init($('[data-hero-canvas]'), { textures, side: state.lang === 'ar' ? -1 : 1, hero: $('[data-hero]') });

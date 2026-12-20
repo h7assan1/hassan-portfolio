@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;700;800&amp;family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=10">
+  <link rel="stylesheet" href="style.css?v=11">
   <script>
     /* language before first paint: no RTL/LTR flash */
     (function () {
@@ -103,8 +103,44 @@
           <h2 class="section__title" id="locTitle" data-split data-i18n="locTitle">تعريب الألعاب</h2>
           <p class="section__lead" data-reveal data-i18n="locLead"></p>
         </header>
-        <ol class="loc__list" data-loc-list></ol>
-        <div class="grid" data-grid="localization" hidden></div>
+        <article class="lcase" data-reveal>
+          <header class="lcase__head">
+            <p class="lcase__tag" data-i18n="locCaseTag">Main case study</p>
+            <h3 class="lcase__name" dir="ltr">Call of Juarez: Gunslinger</h3>
+          </header>
+          <dl class="lcase__stats">
+            <div><dt data-i18n="locS1">Lines translated</dt><dd>5,193</dd></div>
+            <div><dt data-i18n="locS2">Unique texts</dt><dd>4,564</dd></div>
+            <div><dt data-i18n="locS3">Fonts rebuilt</dt><dd>5</dd></div>
+            <div><dt data-i18n="locS4">Validation errors</dt><dd>0</dd></div>
+          </dl>
+          <div class="lcase__cols">
+            <div><h4 data-i18n="locH1">Engine &amp; files</h4><ul data-loc-ul="F"></ul></div>
+            <div><h4 data-i18n="locH2">Technical work</h4><ul data-loc-ul="T"></ul></div>
+          </div>
+          <h4 class="lcase__sub" data-i18n="locGalleryTitle">In-game screenshots</h4>
+          <div class="lgal" data-loc-gallery></div>
+          <div class="lcase__boxes">
+            <div class="lbox">
+              <h4 data-i18n="dlTitle">Download, install and uninstall</h4>
+              <p data-i18n="dlCompat"></p>
+              <p class="lbox__file"><code>install_ar.bat</code><span data-i18n="dlInstall"></span></p>
+              <p class="lbox__file"><code>uninstall_ar.bat</code><span data-i18n="dlUninstall"></span></p>
+              <a class="btn btn--light" href="downloads/CoJ_Gunslinger_Arabic_v1.zip" download data-magnetic><span data-i18n="dlBtn">Download the Arabic pack</span></a>
+            </div>
+            <div class="lbox">
+              <h4 data-i18n="supTitle">Optional support</h4>
+              <p data-i18n="supNote"></p>
+              <dl class="lbox__wallet">
+                <div><dt data-i18n="supNet">Currency and network</dt><dd dir="ltr">USDT (TRC20 · Tron)</dd></div>
+                <div><dt data-i18n="supAddr">Address</dt><dd><code data-wallet dir="ltr">TG1EXDoQEfXFA1Nt4NNkf1Qg1cPUFSBN9j</code></dd></div>
+              </dl>
+              <button type="button" class="btn btn--ghost" data-copy-wallet data-magnetic><span data-i18n="supCopy">Copy address</span></button>
+              <p class="lbox__warn" data-i18n="supWarn"></p>
+            </div>
+          </div>
+        </article>
+        <p class="loc__note" data-reveal data-i18n="locNote"></p>
         <div class="loc__cta" data-reveal>
           <p data-i18n="locCta"></p>
           <a class="btn btn--light" data-wa-link data-wa-msg="waLoc" target="_blank" rel="noopener" data-magnetic><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="locBtn"></span></a>
@@ -121,6 +157,7 @@
           <p class="section__lead" data-reveal data-i18n="pkgLead"></p>
         </header>
         <div class="pkgs" data-packages></div>
+        <div class="hire" data-contra-slot="pkg" hidden></div>
       </div>
     </section>
 
@@ -129,6 +166,7 @@
       <div class="wrap">
         <p class="section__index" data-reveal>04</p>
         <h2 class="contact__title" id="contactTitle" data-split data-i18n="contactTitle"></h2>
+        <div class="hire hire--contact" data-contra-slot="contact" hidden></div>
         <div class="contact__grid" data-contact></div>
       </div>
     </section>
@@ -181,19 +219,27 @@
     </div>
   </div>
 
+  <div class="ll" data-ll hidden role="dialog" aria-modal="true" aria-label="Screenshot">
+    <button class="ll__btn ll__x" type="button" data-ll-close aria-label="Close">✕</button>
+    <button class="ll__btn ll__prev" type="button" data-ll-prev aria-label="Previous">‹</button>
+    <figure class="ll__fig"><img data-ll-img alt=""><figcaption data-ll-cap dir="auto"></figcaption></figure>
+    <button class="ll__btn ll__next" type="button" data-ll-next aria-label="Next">›</button>
+  </div>
+
   <div class="toast" data-toast role="status" aria-live="polite"></div>
 
   <!-- icon sprite -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
     <symbol id="i-ig" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4Zm6.4-8.4a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0ZM21.9 8a5.8 5.8 0 0 0-1.6-4.2A5.8 5.8 0 0 0 16.1 2.2C14.4 2 9.6 2 7.9 2.2a5.8 5.8 0 0 0-4.2 1.6A5.8 5.8 0 0 0 2.1 8c-.1 1.7-.1 6.5 0 8.2a5.8 5.8 0 0 0 1.6 4.2 5.8 5.8 0 0 0 4.2 1.6c1.7.1 6.5.1 8.2 0a5.8 5.8 0 0 0 4.2-1.6 5.8 5.8 0 0 0 1.6-4.2c.1-1.7.1-6.5 0-8.2Zm-2.2 10a3.3 3.3 0 0 1-1.9 1.9c-1.3.5-4.4.4-5.8.4s-4.5.1-5.8-.4A3.3 3.3 0 0 1 4.3 18c-.5-1.3-.4-4.4-.4-5.8s-.1-4.5.4-5.8a3.3 3.3 0 0 1 1.9-1.9c1.3-.5 4.4-.4 5.8-.4s4.5-.1 5.8.4a3.3 3.3 0 0 1 1.9 1.9c.5 1.3.4 4.4.4 5.8s.1 4.5-.4 5.8Z"/></symbol>
+    <symbol id="i-contra" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 3.2a6.8 6.8 0 0 1 5.9 3.4l-2.8 1.6A3.6 3.6 0 1 0 15.1 14l2.8 1.6A6.8 6.8 0 1 1 12 5.2Z"/></symbol>
     <symbol id="i-tt" viewBox="0 0 24 24"><path d="M16.6 2h-3.3v13.1a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V8.9a6.3 6.3 0 1 0 5.3 6.2V8.4a8 8 0 0 0 4.6 1.5V6.6a4.7 4.7 0 0 1-4.6-4.6Z"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4.2-8 5-8-5V6l8 5 8-5v2.2Z"/></symbol>
     <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></symbol>
   </svg>
 
   <!-- projects.data.js is generated from projects.json by tools/build_images.py -->
-  <script src="projects.data.js?v=10" defer></script>
-  <script src="app.js?v=10" defer></script>
+  <script src="projects.data.js?v=11" defer></script>
+  <script src="app.js?v=11" defer></script>
 </body>
 </html>
