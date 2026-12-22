@@ -24,6 +24,10 @@
       workTitle: 'Graphic Design', workLead: 'Static design only: product ads, social media posts, YouTube thumbnails and brand identities. Every piece ships in Arabic and English.',
       empty: 'No projects in this category yet.',
       locTitle: 'Game Localization', locLead: 'Full Arabic localization of PC games: text extraction, Arabic fonts, right-to-left layout and an installer, built as a repeatable pipeline.',
+      locCase2Tag: 'Second case study', bmS1: 'Interface and story lines', bmS2: 'Dialogue lines', bmS3: 'Game files patched',
+      locBF: ['Unreal Engine 3: LZO-compressed .upk and .u packages', 'Interface text in .int files (UTF-16LE); dialogue subtitles inside *_LOC_INT.upk sound packages', 'Scaleform (GFx) menu fonts, engine bitmap subtitle fonts and a .NET launcher'],
+      locBT: ['Arabic glyphs added to the Scaleform, HUD and bitmap subtitle fonts while keeping the originals', 'Letter shaping and right-to-left order with protected variables, wrapped to the real text boxes', 'Traced missing subtitles to a second copy of the font that the game actually loads', 'Arabic launcher as an added language file', 'A patch that ships only the differences (under 1 MB), with verified backups and full uninstall'],
+      bmCompat: 'Needs your own copy of the game (tested on Steam). Extract the pack, close the game, then run:', bmInstall: 'One menu: install Arabic, restore the original files, or check status.',
       locCaseTag: 'Main case study', locS1: 'Lines translated', locS2: 'Unique texts', locS3: 'Fonts rebuilt', locS4: 'Validation errors',
       locH1: 'Engine & files', locH2: 'Technical work',
       locF: ['Chrome Engine 5: encrypted .pak archives and RP5L resource packs', 'cotexts.bin and covoices.bin text tables (UTF-16LE)', 'All 5,193 translatable strings translated (100%)'],
@@ -52,6 +56,10 @@
       workTitle: 'التصميم الجرافيكي', workLead: 'تصاميم ثابتة فقط: إعلانات منتجات، منشورات سوشيال ميديا، ثامنيلات يوتيوب، وهويات بصرية. كل عمل بنسختين عربية وإنجليزية.',
       empty: 'لا توجد مشاريع في هذا القسم بعد.',
       locTitle: 'تعريب الألعاب', locLead: 'تعريب كامل لألعاب الحاسوب: استخراج النصوص، خطوط عربية، تخطيط من اليمين إلى اليسار ومثبّت جاهز، ضمن خط إنتاج قابل للتكرار.',
+      locCase2Tag: 'دراسة الحالة الثانية', bmS1: 'سطر واجهة وسرد', bmS2: 'سطر حوار', bmS3: 'ملف لعبة معدّل',
+      locBF: ['Unreal Engine 3؛ حزم .upk و .u مضغوطة بخوارزمية LZO', 'نصوص الواجهة في ملفات .int (بترميز UTF-16LE)، وترجمات الحوار داخل حزم الصوت \u2066*_LOC_INT.upk\u2069', 'خطوط Scaleform (GFx) للقوائم، وخطوط نقطية لترجمة المحرك، ومشغّل مبني بتقنية .NET'],
+      locBT: ['إضافة الحروف العربية إلى خطوط Scaleform وواجهة اللعب وخطوط الترجمة النقطية مع الحفاظ على الأصلية', 'تشكيل الحروف واتجاه RTL مع حماية المتغيرات، والتفاف وفق صناديق النص الفعلية', 'تتبّع اختفاء الترجمة حتى نسخة ثانية من الخط هي التي تحمّلها اللعبة فعلاً', 'تعريب المشغّل بملف لغة مضاف', 'رقعة تحوي الفروق فقط (أقل من 1 ميغابايت) مع نسخ احتياطية موثّقة وإزالة كاملة'],
+      bmCompat: 'يلزم أن تملك نسختك من اللعبة (اختُبرت على Steam). فك ضغط الحزمة وأغلق اللعبة ثم شغّل:', bmInstall: 'قائمة واحدة: تثبيت التعريب، أو استعادة الملفات الأصلية، أو فحص الحالة.',
       locCaseTag: 'دراسة الحالة الرئيسية', locS1: 'سطر مترجم', locS2: 'نص فريد', locS3: 'خطوط أُعيد بناؤها', locS4: 'أخطاء فحص',
       locH1: 'المحرك والملفات', locH2: 'العمل التقني',
       locF: ['Chrome Engine 5؛ أرشيفات .pak مشفّرة وحزم موارد RP5L', 'جدولا النصوص cotexts.bin وcovoices.bin (بترميز UTF-16LE)', 'ترجمة 5,193 سطراً قابلاً للترجمة (100%)'],
@@ -199,26 +207,46 @@
   }
 
   const LOC_SHOTS = [['01-main-menu', 'القائمة الرئيسية', 'Main menu'], ['02-campaign-menu', 'قائمة اللعب', 'Play menu'], ['03-difficulty', 'اختيار الصعوبة', 'Difficulty selection'], ['04-memories', 'الذكريات (فصول القصة)', 'Memories (story chapters)'], ['05-arcade-mode', 'طور الأركيد', 'Arcade mode'], ['06-gameplay-bounty', 'داخل اللعبة: مطلوب بمكافأة', 'In game: a bounty target'], ['07-leaderboards', 'لوائح الصدارة', 'Leaderboards'], ['08-how-to-play', 'طريقة اللعب', 'How to play'], ['09-controls', 'إعدادات التحكم', 'Controls settings'], ['10-game-options', 'إعدادات اللعبة', 'Game settings'], ['11-video-options', 'إعدادات الفيديو', 'Video settings'], ['12-audio-options', 'إعدادات الصوت', 'Audio settings'], ['13-truths-collectibles', 'شذرات الحقيقة (المقتنيات)', 'Nuggets of truth (collectibles)'], ['14-cutscene-subtitle', 'مشهد سينمائي مع ترجمة', 'Cutscene with subtitle'], ['15-cutscene-skip-hint', 'تلميح تخطي المقطع', 'Cutscene skip hint'], ['16-dialogue-dwight', 'حوار: دوايت', 'Dialogue: Dwight'], ['17-dialogue-dwight-2', 'حوار: دوايت (2)', 'Dialogue: Dwight (2)'], ['18-narration-subtitle', 'سرد مترجَم', 'Narration subtitle'], ['19-skills-screen', 'شاشة المهارات', 'Skills screen']];
+  const BM_SHOTS = [
+    ['01-dialogue-subtitle', 'ترجمة الحوار في المشاهد', 'Cutscene dialogue subtitle'],
+    ['02-title-screen', 'شاشة البداية', 'Title screen'],
+    ['03-character-bio', 'سيرة باتمان', 'Character biography'],
+    ['04-character-bios', 'سير الشخصيات', 'Character bios'],
+    ['05-character-trophies', 'مجسمات الشخصيات', 'Character trophies'],
+    ['06-challenge-mode', 'وضع التحديات', 'Challenge mode'],
+    ['07-audio-options', 'خيارات الصوت', 'Audio options'],
+    ['08-controls-movement', 'أزرار التحكم: الحركة', 'Controls: movement'],
+    ['09-controls-actions', 'أزرار التحكم: الإجراءات', 'Controls: actions'],
+    ['10-gamepad', 'وحدة التحكم', 'Gamepad layout'],
+    ['11-launcher', 'مشغّل اللعبة', 'Game launcher'],
+    ['12-launcher-video', 'المشغّل: إعدادات العرض', 'Launcher: display settings'],
+    ['13-launcher-keys', 'المشغّل: تحكم الحركة', 'Launcher: movement keys']
+  ];
+  const GALLERIES = { coj: { dir: 'assets/localization', shots: LOC_SHOTS }, bm: { dir: 'assets/localization/batman', shots: BM_SHOTS } };
   const WALLET = 'TG1EXDoQEfXFA1Nt4NNkf1Qg1cPUFSBN9j';
   const shotCap = (s) => (state.lang === 'ar' ? s[1] : s[2]);
-  const ll = { i: 0 };
+  const ll = { i: 0, g: 'coj' };
 
   function renderLoc() {
     $$('[data-loc-ul]').forEach((ul) => { ul.innerHTML = t('loc' + ul.dataset.locUl).map((x) => `<li>${esc(x)}</li>`).join(''); });
-    $('[data-loc-gallery]').innerHTML = LOC_SHOTS.map((s, i) =>
-      `<button type="button" class="lgal__item" data-ll-open="${i}"><img src="assets/localization/thumbs/${s[0]}.webp" alt="${esc(shotCap(s))}" width="640" height="360" loading="lazy" decoding="async"><span>${esc(shotCap(s))}</span></button>`).join('');
+    $$('[data-loc-gallery]').forEach((box) => {
+      const g = box.dataset.locGallery, { dir, shots } = GALLERIES[g];
+      box.innerHTML = shots.map((s, i) =>
+        `<button type="button" class="lgal__item" data-ll-open="${i}" data-ll-set="${g}"><img src="${dir}/thumbs/${s[0]}.webp" alt="${esc(shotCap(s))}" width="640" height="360" loading="lazy" decoding="async"><span>${esc(shotCap(s))}</span></button>`).join('');
+    });
     if (!$('[data-ll]').hidden) llShow(ll.i);
   }
   function llShow(i) {
-    ll.i = (i + LOC_SHOTS.length) % LOC_SHOTS.length; const s = LOC_SHOTS[ll.i];
-    const im = $('[data-ll-img]'); im.src = `assets/localization/${s[0]}.webp`; im.alt = shotCap(s);
-    $('[data-ll-cap]').textContent = `${ll.i + 1} / ${LOC_SHOTS.length} · ${shotCap(s)}`;
+    const { dir, shots } = GALLERIES[ll.g];
+    ll.i = (i + shots.length) % shots.length; const s = shots[ll.i];
+    const im = $('[data-ll-img]'); im.src = `${dir}/${s[0]}.webp`; im.alt = shotCap(s);
+    $('[data-ll-cap]').textContent = `${ll.i + 1} / ${shots.length} · ${shotCap(s)}`;
   }
   function llOpen(i) { $('[data-ll]').hidden = false; document.body.style.overflow = 'hidden'; if (window.__lenis) window.__lenis.stop(); llShow(i); $('[data-ll-close]').focus(); }
   function llClose() { $('[data-ll]').hidden = true; document.body.style.overflow = ''; if (window.__lenis) window.__lenis.start(); }
   document.addEventListener('click', (e) => {
     const o = e.target.closest('[data-ll-open]');
-    if (o) return llOpen(+o.dataset.llOpen);
+    if (o) { ll.g = o.dataset.llSet; return llOpen(+o.dataset.llOpen); }
     if (e.target.closest('[data-ll-close]') || e.target.matches('[data-ll]')) return llClose();
     if (e.target.closest('[data-ll-prev]')) return llShow(ll.i - 1);
     if (e.target.closest('[data-ll-next]')) return llShow(ll.i + 1);
