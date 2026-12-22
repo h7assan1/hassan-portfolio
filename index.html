@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;700;800&amp;family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="style.css?v=13">
   <script>
     /* language before first paint: no RTL/LTR flash */
     (function () {
@@ -157,12 +157,22 @@
           </div>
           <h4 class="lcase__sub" data-i18n="locGalleryTitle">In-game screenshots</h4>
           <div class="lgal" data-loc-gallery="bm"></div>
-          <div class="lcase__boxes lcase__boxes--one">
+          <div class="lcase__boxes">
             <div class="lbox">
               <h4 data-i18n="dlTitle">Download, install and uninstall</h4>
               <p data-i18n="bmCompat"></p>
               <p class="lbox__file"><code>Batman_AA_Arabic_Manager.bat</code><span data-i18n="bmInstall"></span></p>
               <a class="btn btn--light" href="downloads/Batman_AA_Arabic_Patch_v1.0.zip" download data-magnetic><span data-i18n="dlBtn">Download the Arabic pack</span></a>
+            </div>
+            <div class="lbox">
+              <h4 data-i18n="supTitle">Optional support</h4>
+              <p data-i18n="supNote"></p>
+              <dl class="lbox__wallet">
+                <div><dt data-i18n="supNet">Currency and network</dt><dd dir="ltr">USDT (TRC20 · Tron)</dd></div>
+                <div><dt data-i18n="supAddr">Address</dt><dd><code data-wallet dir="ltr">TG1EXDoQEfXFA1Nt4NNkf1Qg1cPUFSBN9j</code></dd></div>
+              </dl>
+              <button type="button" class="btn btn--ghost" data-copy-wallet data-magnetic><span data-i18n="supCopy">Copy address</span></button>
+              <p class="lbox__warn" data-i18n="supWarn"></p>
             </div>
           </div>
         </article>

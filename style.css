@@ -423,4 +423,3 @@ html[dir="rtl"] .ll__prev, html[dir="rtl"] .ll__next { transform: scaleX(-1); }
   .hire__btn { width: 100%; justify-content: center; }
 }
 .lbox__file code { justify-self: start; }
-.lcase__boxes--one { grid-template-columns: 1fr; }
