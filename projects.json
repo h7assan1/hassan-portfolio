@@ -9,8 +9,8 @@
       "ar": "مصمم جرافيك ومعرّب ألعاب"
     },
     "bio": {
-      "en": "Product ads, social media posts, YouTube thumbnails and brand identities, built in Photoshop with a minimal, high-contrast eye. Plus clean Arabic localization for games.",
-      "ar": "إعلانات منتجات، منشورات سوشيال ميديا، ثامنيلات يوتيوب، وهويات بصرية، أصممها في Photoshop بأسلوب بسيط وتباين عالٍ. وتعريب احترافي للألعاب إلى العربية."
+      "en": "Ads, social posts, YouTube thumbnails, logos and brand identities. Company profiles, reports and booklets, plus app and website UI. Clear, high-contrast design in Arabic and English, and Arabic localization for games.",
+      "ar": "إعلانات ومنشورات سوشيال ميديا، ثامنيلات يوتيوب، شعارات وهويات بصرية، بروفايلات شركات وتقارير وكتيبات، وواجهات تطبيقات ومواقع. تصميم واضح عالي التباين بالعربية والإنجليزية، وتعريب ألعاب."
     },
     "contact": {
       "email": "h16334974@gmail.com",
@@ -31,7 +31,8 @@
         "desc": {
           "en": "One custom thumbnail designed for your video.",
           "ar": "ثامنيل مخصص واحد مصمم لفيديو واحد."
-        }
+        },
+        "group": "thumbnails"
       },
       {
         "id": "ab",
@@ -43,12 +44,12 @@
         "desc": {
           "en": "Two different versions of the same thumbnail to test which one gets more clicks.",
           "ar": "نسختان مختلفتان لنفس الثامنيل لتختبر أيهما يجلب نقرات أكثر."
-        }
+        },
+        "group": "thumbnails"
       },
       {
         "id": "pack4",
         "price": 35,
-        "featured": true,
         "title": {
           "en": "Pack of 4",
           "ar": "باقة 4 ثامنيلات"
@@ -56,7 +57,9 @@
         "desc": {
           "en": "Four thumbnails for four videos, $8.75 each instead of $10.",
           "ar": "أربعة ثامنيلات لأربعة فيديوهات، بسعر 8.75$ للواحد بدلاً من 10$."
-        }
+        },
+        "group": "thumbnails",
+        "featured": true
       },
       {
         "id": "monthly",
@@ -72,7 +75,195 @@
         "desc": {
           "en": "Thumbnails for your channel all month long, one designer who knows your style.",
           "ar": "ثامنيلات قناتك طوال الشهر، مع مصمم يعرف أسلوب قناتك."
+        },
+        "group": "thumbnails"
+      },
+      {
+        "id": "ad1",
+        "group": "ads",
+        "price": 15,
+        "title": {
+          "en": "Single Ad",
+          "ar": "إعلان واحد"
+        },
+        "desc": {
+          "en": "One static ad or social post, ready to publish. Two revisions.",
+          "ar": "إعلان ثابت أو منشور واحد جاهز للنشر، مع تعديلين."
         }
+      },
+      {
+        "id": "ad3",
+        "group": "ads",
+        "price": 40,
+        "title": {
+          "en": "Pack of 3 Ads",
+          "ar": "باقة 3 إعلانات"
+        },
+        "desc": {
+          "en": "Three matching designs, $13.3 each instead of $15. Two revisions on the order.",
+          "ar": "ثلاثة تصاميم متناسقة، بسعر 13.3$ للواحد بدلاً من 15$، مع تعديلين على الطلب."
+        }
+      },
+      {
+        "id": "ad6",
+        "group": "ads",
+        "price": 75,
+        "title": {
+          "en": "Pack of 6 Ads",
+          "ar": "باقة 6 إعلانات"
+        },
+        "desc": {
+          "en": "A month of posts in one style, $12.5 each. Two revisions on the order.",
+          "ar": "منشورات تكفي شهراً بأسلوب واحد، بسعر 12.5$ للواحد، مع تعديلين على الطلب."
+        },
+        "featured": true
+      },
+      {
+        "id": "logo",
+        "group": "brand",
+        "price": 45,
+        "title": {
+          "en": "Logo",
+          "ar": "شعار"
+        },
+        "desc": {
+          "en": "Logo for light and dark backgrounds, small icon, SVG and PNG files. Two revisions.",
+          "ar": "شعار للخلفية الفاتحة والداكنة، وأيقونة صغيرة، بملفات SVG وPNG، مع تعديلين."
+        }
+      },
+      {
+        "id": "starter",
+        "group": "brand",
+        "price": 75,
+        "title": {
+          "en": "Launch Pack",
+          "ar": "باقة الانطلاق"
+        },
+        "desc": {
+          "en": "Logo plus three launch posts, $10 less than ordering them separately.",
+          "ar": "شعار مع ثلاثة منشورات إطلاق، أوفر بـ 10$ من طلبها منفصلة."
+        },
+        "featured": true
+      },
+      {
+        "id": "identity",
+        "group": "brand",
+        "price": 95,
+        "title": {
+          "en": "Brand Identity",
+          "ar": "هوية بصرية"
+        },
+        "desc": {
+          "en": "Logo, colours, fonts, pattern, a short guide and three applications. Two revisions.",
+          "ar": "شعار وألوان وخطوط ونقش ودليل استخدام مختصر وثلاثة تطبيقات، مع تعديلين."
+        }
+      },
+      {
+        "id": "sheet",
+        "group": "print",
+        "price": 25,
+        "title": {
+          "en": "Bulletin or Infographic",
+          "ar": "نشرة أو إنفوجرافيك"
+        },
+        "desc": {
+          "en": "Up to two A4 pages, print PDF and PNG. Two revisions.",
+          "ar": "حتى صفحتين A4، بملف PDF للطباعة وPNG للنشر، مع تعديلين."
+        }
+      },
+      {
+        "id": "profile",
+        "group": "print",
+        "price": 50,
+        "title": {
+          "en": "Company Profile",
+          "ar": "بروفايل شركة"
+        },
+        "desc": {
+          "en": "Up to 10 pages with cover, services and projects. Two revisions.",
+          "ar": "حتى 10 صفحات: غلاف وخدمات ومشاريع وتواصل، مع تعديلين."
+        }
+      },
+      {
+        "id": "report",
+        "group": "print",
+        "price": 95,
+        "title": {
+          "en": "Report or Booklet",
+          "ar": "تقرير أو كتيب"
+        },
+        "desc": {
+          "en": "Up to 24 pages with charts and icons, ready for print. Two revisions.",
+          "ar": "حتى 24 صفحة مع رسوم بيانية وأيقونات، جاهز للطباعة، مع تعديلين."
+        },
+        "featured": true
+      },
+      {
+        "id": "page",
+        "group": "uiux",
+        "price": 45,
+        "title": {
+          "en": "Website Home Page",
+          "ar": "صفحة رئيسية لموقع"
+        },
+        "desc": {
+          "en": "One page designed for desktop and phone. Design only, no coding.",
+          "ar": "تصميم صفحة واحدة لسطح المكتب والهاتف. تصميم فقط بلا برمجة."
+        }
+      },
+      {
+        "id": "app5",
+        "group": "uiux",
+        "price": 75,
+        "title": {
+          "en": "5 App Screens",
+          "ar": "5 شاشات تطبيق"
+        },
+        "desc": {
+          "en": "Five main screens with colours, fonts and icons. Design only, no coding.",
+          "ar": "خمس شاشات رئيسية مع الألوان والخطوط والأيقونات. تصميم فقط بلا برمجة."
+        }
+      },
+      {
+        "id": "appweb",
+        "group": "uiux",
+        "price": 110,
+        "title": {
+          "en": "App + Website",
+          "ar": "تطبيق وموقع"
+        },
+        "desc": {
+          "en": "Five app screens and a home page in one style, $10 less than separately.",
+          "ar": "خمس شاشات وصفحة رئيسية بأسلوب واحد، أوفر بـ 10$ من طلبها منفصلة."
+        },
+        "featured": true
+      }
+    ],
+    "packageGroups": [
+      {
+        "id": "thumbnails",
+        "en": "YouTube Thumbnails",
+        "ar": "ثامنيلات يوتيوب"
+      },
+      {
+        "id": "ads",
+        "en": "Ads & Social Media",
+        "ar": "إعلانات وسوشيال ميديا"
+      },
+      {
+        "id": "brand",
+        "en": "Logo & Identity",
+        "ar": "شعار وهوية"
+      },
+      {
+        "id": "print",
+        "en": "Profiles & Reports",
+        "ar": "بروفايلات وتقارير"
+      },
+      {
+        "id": "uiux",
+        "en": "App & Website UI",
+        "ar": "واجهات تطبيقات ومواقع"
       }
     ]
   },
@@ -91,7 +282,17 @@
     "04_Exports/Ad_Shawarma_LAHAB_2026-12-18_Preview_HD.png",
     "04_Exports_EN/Ad_Shawarma_LAHAB_2026-12-18_EN_HD.png",
     "04_Exports/Laguna_BeforeAfter_2026-12-18.jpg",
-    "04_Exports/Laguna_BeforeAfter_2026-12-18.png"
+    "04_Exports/Laguna_BeforeAfter_2026-12-18.png",
+    "04_Exports/Ad_Cookie_Flying_2026-12-21_Preview.png",
+    "04_Exports/Ad_Cookie_Flying_2026-12-21_v1_Preview.png",
+    "04_Exports/Poster_Miniature_Croissant_2026-12-21_Preview.png",
+    "04_Exports/Poster_Miniature_Croissant_2026-12-21_v1_Preview.png",
+    "04_Exports_EN/Ad_Cookie_Flying_2026-12-21_EN.png",
+    "04_Exports_EN/Ad_Cookie_Flying_2026-12-21_EN_v1.png",
+    "04_Exports_EN/Poster_Miniature_Croissant_2026-12-21_EN.png",
+    "04_Exports_EN/Poster_Miniature_Croissant_2026-12-21_EN_v1.png",
+    "04_Exports/Poster_NXR_4K_2026-12-24_Layout.png",
+    "04_Exports/Poster_Cinnamon_4K_2026-12-24_Layout.png"
   ],
   "categories": [
     {
@@ -118,6 +319,16 @@
       "id": "branding",
       "en": "Brand Identity",
       "ar": "هويات بصرية"
+    },
+    {
+      "id": "print",
+      "en": "Profiles & Reports",
+      "ar": "بروفايلات وتقارير"
+    },
+    {
+      "id": "uiux",
+      "en": "UI/UX",
+      "ar": "واجهات UI/UX"
     },
     {
       "id": "localization",
@@ -1383,6 +1594,100 @@
       "featured": 5
     },
     {
+      "id": "shiv-editorial-37",
+      "category": "social",
+      "year": 2026,
+      "format": "1080 × 1350 · Editorial Poster",
+      "title": {
+        "en": "SHIV — Editorial Portrait",
+        "ar": "SHIV — بورتريه تحريري"
+      },
+      "desc": {
+        "en": "A magazine-style B&W portrait with a red strip cutting through the gaze and fine white wireframes.",
+        "ar": "بورتريه أبيض وأسود بأسلوب المجلات، يقطعه شريط أحمر عبر النظرة مع إطارات بيضاء رفيعة."
+      },
+      "case": {
+        "problem": {
+          "en": "A plain portrait photo had no focal point and no editorial voice.",
+          "ar": "صورة بورتريه عادية بلا نقطة تركيز وبلا روح تحريرية."
+        },
+        "idea": {
+          "en": "Pull the eye to the eyes: a red-tinted strip, a magnified eye window and serif magazine type on pure white.",
+          "ar": "توجيه النظر إلى العينين: شريط أحمر، ونافذة مكبّرة للعين، وخط Serif مجلاتي على خلفية بيضاء نقية."
+        }
+      },
+      "image": {
+        "en": "assets/images/shiv-editorial-37-en.png",
+        "ar": "assets/images/shiv-editorial-37-ar.png"
+      },
+      "source": {
+        "assets/images/shiv-editorial-37-ar.png": "04_Exports/Poster_Editorial_SHIV_2026-12-21_Preview.png",
+        "assets/images/shiv-editorial-37-en.png": "04_Exports_EN/Poster_Editorial_SHIV_2026-12-21_EN.png"
+      }
+    },
+    {
+      "id": "nxr-widebody-38",
+      "category": "ads",
+      "year": 2026,
+      "format": "2560 × 1440 · Landscape Poster",
+      "title": {
+        "en": "NXR — Widebody Poster",
+        "ar": "NXR — ملصق سيارة Widebody"
+      },
+      "desc": {
+        "en": "A white widebody coupe in a bright studio, set against giant Japanese-style ink lettering.",
+        "ar": "سيارة Widebody بيضاء في استوديو ساطع أمام حروف حبرية ضخمة بالأسلوب الياباني."
+      },
+      "case": {
+        "problem": {
+          "en": "A white car on a white studio background easily loses its presence.",
+          "ar": "السيارة البيضاء على خلفية استوديو بيضاء تفقد حضورها بسهولة."
+        },
+        "idea": {
+          "en": "Rough black and red brush lettering behind the car supplies the contrast and the energy.",
+          "ar": "حروف فرشاة خشنة بالأسود والأحمر خلف السيارة تمنحها التباين والحركة."
+        }
+      },
+      "image": {
+        "en": "assets/images/nxr-widebody-38-en.png",
+        "ar": "assets/images/nxr-widebody-38-en.png"
+      },
+      "source": {
+        "assets/images/nxr-widebody-38-en.png": "04_Exports/Poster_NXR_2K_2026-12-25.png"
+      }
+    },
+    {
+      "id": "cinnamon-levitation-39",
+      "category": "ads",
+      "year": 2026,
+      "format": "1440 × 2560 · Vertical Poster",
+      "title": {
+        "en": "Cinnamon Rolls — Levitation",
+        "ar": "لفائف القرفة — تصوير طائر"
+      },
+      "desc": {
+        "en": "Three cinnamon rolls frozen in mid-air with flowing caramel, cinnamon sticks and sugar dust.",
+        "ar": "ثلاث لفائف قرفة مجمّدة في الهواء مع كراميل منساب وأعواد قرفة وذرات سكر."
+      },
+      "case": {
+        "problem": {
+          "en": "A static pastry shot does not convey warmth, texture or appetite.",
+          "ar": "صورة المخبوزات الثابتة لا تنقل الدفء ولا الملمس ولا الشهية."
+        },
+        "idea": {
+          "en": "A floating tower tied together by caramel, with warm side light and depth from blurred sticks.",
+          "ar": "برج طائر يربطه الكراميل، بإضاءة جانبية دافئة وعمق تصنعه أعواد ضبابية."
+        }
+      },
+      "image": {
+        "en": "assets/images/cinnamon-levitation-39-en.png",
+        "ar": "assets/images/cinnamon-levitation-39-en.png"
+      },
+      "source": {
+        "assets/images/cinnamon-levitation-39-en.png": "04_Exports/Poster_Cinnamon_2K_2026-12-25.png"
+      }
+    },
+    {
       "id": "recap-wall-40",
       "category": "social",
       "year": 2026,
@@ -1945,6 +2250,259 @@
         "assets/images/silence-headphones-54-ar.png": "04_Exports/Ad_Headphones_SAMT_2026-12-25_IG_Preview.png",
         "assets/images/silence-headphones-54-en.png": "04_Exports_EN/Ad_Headphones_SAMT_2026-12-25_IG_EN.png"
       }
+    },
+    {
+      "id": "kids-booklet-55",
+      "category": "print",
+      "year": 2026,
+      "format": "2000 × 1250 · Booklet Spread",
+      "title": {
+        "en": "Activity Booklet — Kids",
+        "ar": "كتيب أنشطة — أطفال"
+      },
+      "desc": {
+        "en": "Concept: a spread with a maze and a shape cipher, each with its own difficulty level.",
+        "ar": "تصميم تجريبي (Concept): صفحتان فيهما متاهة وشفرة أشكال، ولكل نشاط درجة صعوبة."
+      },
+      "case": {
+        "problem": {
+          "en": "Activity pages often look crowded, and parents cannot tell which one fits their child.",
+          "ar": "صفحات الأنشطة مزدحمة غالباً، ولا يعرف الأهل أيها يناسب طفلهم."
+        },
+        "idea": {
+          "en": "One activity per page, big shapes, and a three-dot level at the top.",
+          "ar": "نشاط واحد في كل صفحة، وأشكال كبيرة، ومستوى من ثلاث نقاط في الأعلى."
+        }
+      },
+      "image": {
+        "ar": "assets/images/kids-booklet-55-ar.png"
+      }
+    },
+    {
+      "id": "diwaniya-logo-56",
+      "category": "branding",
+      "year": 2026,
+      "format": "1600 × 1200 · Logo Presentation",
+      "title": {
+        "en": "Diwaniya — Coffee Pot Logo",
+        "ar": "الديوانية — شعار الدلة"
+      },
+      "desc": {
+        "en": "Concept: an Arabic logo for a gathering place, with seal, icon and Sadu-inspired border.",
+        "ar": "تصميم تجريبي (Concept): شعار عربي لمجلس، مع ختم وأيقونة وشريط مستوحى من نقوش السدو."
+      },
+      "case": {
+        "problem": {
+          "en": "The mark has to work on a wall, a coffee cup and an apron.",
+          "ar": "على الشعار أن ينجح على جدار المجلس والفنجان والمريلة."
+        },
+        "idea": {
+          "en": "A one-colour coffee pot that is easy to print, engrave or embroider.",
+          "ar": "دلة بلون واحد يسهل طباعتها وحفرها وتطريزها."
+        }
+      },
+      "image": {
+        "ar": "assets/images/diwaniya-logo-56-ar.png"
+      }
+    },
+    {
+      "id": "tree-infographic-57",
+      "category": "print",
+      "year": 2026,
+      "format": "1200 × 1600 · Infographic Page",
+      "title": {
+        "en": "12,400 Trees — Infographic",
+        "ar": "12,400 شجرة — إنفوجرافيك"
+      },
+      "desc": {
+        "en": "Concept: a one-page impact report for a planting initiative.",
+        "ar": "تصميم تجريبي (Concept): تقرير أثر من صفحة واحدة لمبادرة تشجير."
+      },
+      "case": {
+        "problem": {
+          "en": "Impact reports bury their best number inside paragraphs.",
+          "ar": "تقارير الأثر تدفن أقوى رقم لديها داخل الفقرات."
+        },
+        "idea": {
+          "en": "Lead with one huge number, then let the trees become the chart.",
+          "ar": "البدء برقم واحد ضخم، ثم تصبح الأشجار نفسها هي الرسم البياني."
+        }
+      },
+      "image": {
+        "en": "assets/images/tree-infographic-57-en.png",
+        "ar": "assets/images/tree-infographic-57-ar.png"
+      }
+    },
+    {
+      "id": "perfume-profile-58",
+      "category": "print",
+      "year": 2026,
+      "format": "1600 × 1200 · Company Profile",
+      "title": {
+        "en": "A Scent Known by Its Trail — Profile",
+        "ar": "عطرٌ يُعرف من أثره — بروفايل"
+      },
+      "desc": {
+        "en": "Concept: cover and two inner pages for a perfume house.",
+        "ar": "تصميم تجريبي (Concept): غلاف وصفحتان داخليتان لشركة عطور."
+      },
+      "case": {
+        "problem": {
+          "en": "Company profiles tend to read like paperwork.",
+          "ar": "بروفايلات الشركات تُقرأ غالباً كأوراق رسمية."
+        },
+        "idea": {
+          "en": "A calm plum and gold palette, with the scent explained as a simple pyramid.",
+          "ar": "ألوان هادئة من البرقوقي والذهبي، وشرح بناء العطر بهرم بسيط."
+        }
+      },
+      "image": {
+        "en": "assets/images/perfume-profile-58-en.png",
+        "ar": "assets/images/perfume-profile-58-ar.png"
+      }
+    },
+    {
+      "id": "charity-report-59",
+      "category": "print",
+      "year": 2026,
+      "format": "2000 × 1125 · Annual Report",
+      "title": {
+        "en": "Ripple Effect — Annual Report",
+        "ar": "أثرٌ يتّسع — تقرير سنوي"
+      },
+      "desc": {
+        "en": "Concept: cover and spread for a charity report.",
+        "ar": "تصميم تجريبي (Concept): غلاف وصفحتان متقابلتان لتقرير جمعية خيرية."
+      },
+      "case": {
+        "problem": {
+          "en": "Donors want to see where the money went, in seconds.",
+          "ar": "المتبرع يريد أن يرى أين ذهب تبرعه خلال ثوانٍ."
+        },
+        "idea": {
+          "en": "One drop makes the ripples on the cover, the charts and the figures.",
+          "ar": "قطرة واحدة تصنع دوائر الغلاف والرسوم البيانية والأرقام."
+        }
+      },
+      "image": {
+        "en": "assets/images/charity-report-59-en.png",
+        "ar": "assets/images/charity-report-59-ar.png"
+      }
+    },
+    {
+      "id": "time-bulletin-60",
+      "category": "print",
+      "year": 2026,
+      "format": "1500 × 2120 · A4 Bulletin",
+      "title": {
+        "en": "Plan the Day — Awareness Bulletin",
+        "ar": "رتّب يومك — نشرة توعوية"
+      },
+      "desc": {
+        "en": "Concept: an awareness page about managing your time.",
+        "ar": "تصميم تجريبي (Concept): صفحة توعوية عن تنظيم الوقت."
+      },
+      "case": {
+        "problem": {
+          "en": "Time advice is usually a long list nobody finishes.",
+          "ar": "نصائح تنظيم الوقت قائمة طويلة لا يكملها أحد عادة."
+        },
+        "idea": {
+          "en": "A giant cropped clock splits the day in two: the key task, then the rest.",
+          "ar": "ساعة ضخمة مقصوصة تقسم اليوم إلى جزأين: المهمة الأهم، ثم الباقي."
+        }
+      },
+      "image": {
+        "en": "assets/images/time-bulletin-60-en.png",
+        "ar": "assets/images/time-bulletin-60-ar.png"
+      }
+    },
+    {
+      "id": "contracting-profile-61",
+      "category": "print",
+      "year": 2026,
+      "format": "1600 × 1200 · Company Profile",
+      "title": {
+        "en": "Built to Last — Contractor Profile",
+        "ar": "نبني ما يبقى — بروفايل مقاولات"
+      },
+      "desc": {
+        "en": "Concept: cover, services and project page for a contractor.",
+        "ar": "تصميم تجريبي (Concept): غلاف وصفحة خدمات وصفحة مشروع لمؤسسة مقاولات."
+      },
+      "case": {
+        "problem": {
+          "en": "Clients scan a contractor profile for proof, not text.",
+          "ar": "العميل يبحث في بروفايل المقاول عن الإثبات، لا عن النص."
+        },
+        "idea": {
+          "en": "Bold yellow cover, and three figures that sum up each project.",
+          "ar": "غلاف أصفر جريء، وثلاثة أرقام تلخص كل مشروع."
+        }
+      },
+      "image": {
+        "en": "assets/images/contracting-profile-61-en.png",
+        "ar": "assets/images/contracting-profile-61-ar.png"
+      },
+      "featured": 5.5
+    },
+    {
+      "id": "sanad-app-62",
+      "category": "uiux",
+      "year": 2026,
+      "format": "2000 × 1250 · App & Website UI",
+      "title": {
+        "en": "Sanad — Home Services App",
+        "ar": "سَنَد — تطبيق خدمات منزلية"
+      },
+      "desc": {
+        "en": "Concept: app screen, website home page and a simplified logo.",
+        "ar": "تصميم تجريبي (Concept): شاشة تطبيق وصفحة رئيسية وشعار مبسّط."
+      },
+      "case": {
+        "problem": {
+          "en": "Service apps show everything at once, so ordering feels slow.",
+          "ar": "تطبيقات الخدمات تعرض كل شيء دفعة واحدة، فيبدو الطلب بطيئاً."
+        },
+        "idea": {
+          "en": "One main step per screen, and four clear services first.",
+          "ar": "خطوة رئيسية واحدة في كل شاشة، وأربع خدمات واضحة أولاً."
+        }
+      },
+      "image": {
+        "en": "assets/images/sanad-app-62-en.png",
+        "ar": "assets/images/sanad-app-62-ar.png"
+      },
+      "featured": 4.5
+    },
+    {
+      "id": "policy-booklets-63",
+      "category": "print",
+      "year": 2026,
+      "format": "2000 × 1500 · Booklet Series",
+      "title": {
+        "en": "16 Policies, One System — Booklets",
+        "ar": "16 سياسة بنظام واحد — كتيبات"
+      },
+      "desc": {
+        "en": "Concept: a series of company policy booklets.",
+        "ar": "تصميم تجريبي (Concept): سلسلة كتيبات لسياسات شركة."
+      },
+      "case": {
+        "problem": {
+          "en": "Policy files look the same, so nobody finds the one they need.",
+          "ar": "ملفات السياسات متشابهة، فلا يجد الموظف ما يبحث عنه."
+        },
+        "idea": {
+          "en": "Each policy gets a number, a colour and a symbol inside one shared layout.",
+          "ar": "لكل سياسة رقم ولون ورمز داخل قالب موحد."
+        }
+      },
+      "image": {
+        "en": "assets/images/policy-booklets-63-en.png",
+        "ar": "assets/images/policy-booklets-63-ar.png"
+      },
+      "featured": 2.5
     }
   ]
 }

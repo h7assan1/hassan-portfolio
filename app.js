@@ -19,9 +19,9 @@
     en: {
       skip: 'Skip to work', navWork: 'Work', navLoc: 'Game Localization', navPackages: 'Packages', navContact: 'Contact',
       eyebrow: 'Portfolio · 2026', ctaWork: 'View work', whatsapp: 'WhatsApp', scroll: 'Scroll',
-      statProjects: 'Projects', statFields: 'Disciplines', statLangs: 'Every design in two languages',
-      marquee: ['Product Ads', 'Social Media', 'YouTube Thumbnails', 'Brand Identity', 'Game Localization'],
-      workTitle: 'Graphic Design', workLead: 'Static design only: product ads, social media posts, YouTube thumbnails and brand identities. Every piece ships in Arabic and English.',
+      statProjects: 'Projects', statFields: 'Disciplines', statLangs: 'Two design languages',
+      marquee: ['Product Ads', 'Social Media', 'YouTube Thumbnails', 'Brand Identity', 'Profiles & Reports', 'UI/UX', 'Game Localization'],
+      workTitle: 'Graphic Design', workLead: 'Static design only: product ads, social media posts, YouTube thumbnails, brand identities, company profiles, reports and app UI. Most pieces come in Arabic and English.',
       empty: 'No projects in this category yet.',
       locTitle: 'Game Localization', locLead: 'Full Arabic localization of PC games: text extraction, Arabic fonts, right-to-left layout and an installer, built as a repeatable pipeline.',
       locCase2Tag: 'Second case study', bmS1: 'Interface and story lines', bmS2: 'Dialogue lines', bmS3: 'Game files patched',
@@ -41,7 +41,7 @@
       locNote: 'Images, painted interfaces and store screenshots can also be localized when needed, thanks to my Photoshop experience.',
       locCta: 'Have a game you want in Arabic? Send me a few screens and the text, and I’ll tell you exactly what the job needs.',
       locBtn: 'Discuss your game', waLoc: 'Hi Hassan, I’d like to talk about localizing a game into Arabic.',
-      pkgTitle: 'YouTube Thumbnail Packages', pkgLead: 'Clear prices, no surprises. Pick a package and message me directly.',
+      pkgTitle: 'Design Packages', pkgLead: 'Clear prices, no surprises. Pick a package and message me directly.',
       pkgBest: 'Best value', pkgOrder: 'Order on WhatsApp', waPkg: (t, p) => `Hi Hassan, I’d like the ${t} package ($${p}).`,
       contactTitle: 'Let’s make something people stop scrolling for.',
       cEmail: 'Email', cPhone: 'WhatsApp / Phone', cInsta: 'Instagram', cTiktok: 'TikTok', cContra: 'Contra', hireContra: 'Hire me on Contra',
@@ -55,9 +55,9 @@
     ar: {
       skip: 'انتقل إلى الأعمال', navWork: 'الأعمال', navLoc: 'تعريب الألعاب', navPackages: 'الباقات', navContact: 'تواصل',
       eyebrow: 'معرض الأعمال · 2026', ctaWork: 'شاهد الأعمال', whatsapp: 'واتساب', scroll: 'مرّر',
-      statProjects: 'مشروع', statFields: 'تخصصات', statLangs: 'كل تصميم بلغتين',
-      marquee: ['إعلانات المنتجات', 'سوشيال ميديا', 'ثامنيلات يوتيوب', 'هويات بصرية', 'تعريب الألعاب'],
-      workTitle: 'التصميم الجرافيكي', workLead: 'تصاميم ثابتة فقط: إعلانات منتجات، منشورات سوشيال ميديا، ثامنيلات يوتيوب، وهويات بصرية. كل عمل بنسختين عربية وإنجليزية.',
+      statProjects: 'مشروع', statFields: 'تخصصات', statLangs: 'تصميم بلغتين',
+      marquee: ['إعلانات المنتجات', 'سوشيال ميديا', 'ثامنيلات يوتيوب', 'هويات بصرية', 'بروفايلات وتقارير', 'واجهات UI/UX', 'تعريب الألعاب'],
+      workTitle: 'التصميم الجرافيكي', workLead: 'تصاميم ثابتة فقط: إعلانات منتجات، منشورات سوشيال ميديا، ثامنيلات يوتيوب، هويات بصرية، بروفايلات شركات وتقارير، وواجهات تطبيقات. معظم الأعمال بنسختين عربية وإنجليزية.',
       empty: 'لا توجد مشاريع في هذا القسم بعد.',
       locTitle: 'تعريب الألعاب', locLead: 'تعريب كامل لألعاب الحاسوب: استخراج النصوص، خطوط عربية، تخطيط من اليمين إلى اليسار ومثبّت جاهز، ضمن خط إنتاج قابل للتكرار.',
       locCase2Tag: 'دراسة الحالة الثانية', bmS1: 'سطر واجهة وسرد', bmS2: 'سطر حوار', bmS3: 'ملف لعبة معدّل',
@@ -77,7 +77,7 @@
       locNote: 'يمكن أيضاً تعريب الصور والواجهات المرسومة ولقطات المتجر عند الحاجة بفضل خبرتي في Photoshop.',
       locCta: 'عندك لعبة تريدها بالعربية؟ أرسل لي بعض الشاشات والنصوص، وأخبرك بالضبط بما يحتاجه العمل.',
       locBtn: 'ناقش لعبتك', waLoc: 'مرحباً حسن، أريد التحدث عن تعريب لعبة إلى العربية.',
-      pkgTitle: 'باقات ثامنيلات اليوتيوب', pkgLead: 'أسعار واضحة بلا مفاجآت. اختر الباقة وراسلني مباشرة.',
+      pkgTitle: 'باقات التصميم', pkgLead: 'أسعار واضحة بلا مفاجآت. اختر الباقة وراسلني مباشرة.',
       pkgBest: 'الأوفر', pkgOrder: 'اطلب عبر واتساب', waPkg: (t, p) => `مرحباً حسن، أريد ${t} (${p}$).`,
       contactTitle: 'لنصنع تصميماً يوقف التمرير.',
       cEmail: 'البريد الإلكتروني', cPhone: 'واتساب / الهاتف', cInsta: 'إنستغرام', cTiktok: 'تيك توك', cContra: 'Contra', hireContra: 'وظّفني عبر Contra',
@@ -282,15 +282,19 @@
   }, true);
 
   function renderPackages() {
-    $('[data-packages]').innerHTML = D.site.packages.map((k, i) => {
+    const card = (k, i) => {
       const title = L(k.title);
       return `<article class="pkg${k.featured ? ' pkg--featured' : ''}" data-reveal style="--d:${i * 90}ms">
         ${k.featured ? `<span class="pkg__tag">${esc(t('pkgBest'))}</span>` : ''}
-        <h3 class="pkg__name">${esc(title)}</h3>
+        <h4 class="pkg__name">${esc(title)}</h4>
         <p class="pkg__price">$${k.price}${k.period ? `<small dir="auto">${esc(L(k.period))}</small>` : ''}</p>
         <p class="pkg__desc">${esc(L(k.desc))}</p>
         <a class="btn ${k.featured ? 'btn--light' : 'btn--ghost'}" href="${esc(LINKS.wa(UI[state.lang].waPkg(title, k.price)))}" target="_blank" rel="noopener" data-magnetic><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>${esc(t('pkgOrder'))}</a>
       </article>`;
+    };
+    $('[data-packages]').innerHTML = D.site.packageGroups.map((g) => {
+      const list = D.site.packages.filter((k) => k.group === g.id);
+      return `<section class="pkgs__group"><h3 class="pkgs__title" data-reveal>${esc(L(g))}</h3><div class="pkgs pkgs--${list.length}">${list.map(card).join('')}</div></section>`;
     }).join('');
   }
 

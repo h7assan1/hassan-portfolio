@@ -207,6 +207,9 @@ html[lang="ar"] .card__badge { direction: rtl; }
 
 /* ---------- Packages ---------- */
 .pkgs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.pkgs--3 { grid-template-columns: repeat(3, 1fr); }
+.pkgs__group + .pkgs__group { margin-top: clamp(48px, 5vw, 72px); }
+.pkgs__title { margin: 0 0 26px; font: 500 clamp(20px, 1.9vw, 27px)/1.3 var(--f-head); }
 .pkg { position: relative; display: flex; flex-direction: column; gap: 14px; padding: 30px 26px 26px; border-radius: var(--r); border: 1px solid var(--line); background: var(--bg-2);
   transition: border-color .4s, transform .6s var(--ease); }
 .pkg:hover { border-color: var(--line-2); transform: translateY(-4px); }
@@ -312,7 +315,7 @@ html[lang="ar"] .cursor__label { font: 500 12px/1 "Alexandria", sans-serif; lett
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1100px) {
-  .pkgs { grid-template-columns: repeat(2, 1fr); }
+  .pkgs, .pkgs--3 { grid-template-columns: repeat(2, 1fr); }
   .modal__box { grid-template-columns: 1fr; grid-template-rows: minmax(0, 55%) minmax(0, 1fr); height: 100%; border-radius: 0; border: 0; }
   .modal__panel { border-inline-start: 0; border-top: 1px solid var(--line); }
   .modal { padding: 0; }
@@ -355,7 +358,7 @@ html[lang="ar"] .cursor__label { font: 500 12px/1 "Alexandria", sans-serif; lett
   .filters { flex-wrap: nowrap; overflow-x: auto; margin-inline: -18px; padding-inline: 18px; scrollbar-width: none; }
   .filters::-webkit-scrollbar { display: none; }
   .filter { flex: none; }
-  .pkgs { grid-template-columns: 1fr; }
+  .pkgs, .pkgs--3 { grid-template-columns: 1fr; }
   .loc__cta { padding: 22px; }
   .loc__cta .btn { width: 100%; }
   .modal__panel { padding: 20px 18px 24px; }
