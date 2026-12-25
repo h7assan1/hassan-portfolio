@@ -28,6 +28,10 @@
       locBF: ['Unreal Engine 3: LZO-compressed .upk and .u packages', 'Interface text in .int files (UTF-16LE); dialogue subtitles inside *_LOC_INT.upk sound packages', 'Scaleform (GFx) menu fonts, engine bitmap subtitle fonts and a .NET launcher'],
       locBT: ['Arabic glyphs added to the Scaleform, HUD and bitmap subtitle fonts while keeping the originals', 'Letter shaping and right-to-left order with protected variables, wrapped to the real text boxes', 'Traced missing subtitles to a second copy of the font that the game actually loads', 'Arabic launcher as an added language file', 'A patch that ships only the differences (under 1 MB), with verified backups and full uninstall'],
       bmCompat: 'Needs your own copy of the game (tested on Steam). Extract the pack, close the game, then run:', bmInstall: 'One menu: install Arabic, restore the original files, or check status.',
+      locCase3Tag: 'Third case study', ptS1: 'Unique texts', ptS2: 'Dialogue and sound captions', ptS3: 'Files in the pack',
+      locPF: ['Source engine: .vpk archives and UTF-16LE text tables', 'Dialogue, sound captions and developer commentary in a compiled .dat caption file', 'Menu and HUD fonts defined in .res scheme files'],
+      locPT: ['Letter shaping and right-to-left order for an engine that supports neither', 'Key hints checked in game so every key matches its action', 'Caption lines right-aligned with the exact glyph widths the game uses, from 720p to 4K', 'Inherited Half-Life 2 sound captions translated too', 'GLaDOS addresses the player as a woman, as in the story; the ending song stays in English', 'A patch that ships only the differences, with verified backup and full uninstall'],
+      ptCompat: 'Needs your own copy of the game (tested on Steam). Extract the pack, close the game, then run:',
       locCaseTag: 'Main case study', locS1: 'Lines translated', locS2: 'Unique texts', locS3: 'Fonts rebuilt', locS4: 'Validation errors',
       locH1: 'Engine & files', locH2: 'Technical work',
       locF: ['Chrome Engine 5: encrypted .pak archives and RP5L resource packs', 'cotexts.bin and covoices.bin text tables (UTF-16LE)', 'All 5,193 translatable strings translated (100%)'],
@@ -60,6 +64,10 @@
       locBF: ['Unreal Engine 3؛ حزم .upk و .u مضغوطة بخوارزمية LZO', 'نصوص الواجهة في ملفات .int (بترميز UTF-16LE)، وترجمات الحوار داخل حزم الصوت \u2066*_LOC_INT.upk\u2069', 'خطوط Scaleform (GFx) للقوائم، وخطوط نقطية لترجمة المحرك، ومشغّل مبني بتقنية .NET'],
       locBT: ['إضافة الحروف العربية إلى خطوط Scaleform وواجهة اللعب وخطوط الترجمة النقطية مع الحفاظ على الأصلية', 'تشكيل الحروف واتجاه RTL مع حماية المتغيرات، والتفاف وفق صناديق النص الفعلية', 'تتبّع اختفاء الترجمة حتى نسخة ثانية من الخط هي التي تحمّلها اللعبة فعلاً', 'تعريب المشغّل بملف لغة مضاف', 'رقعة تحوي الفروق فقط (أقل من 1 ميغابايت) مع نسخ احتياطية موثّقة وإزالة كاملة'],
       bmCompat: 'يلزم أن تملك نسختك من اللعبة (اختُبرت على Steam). فك ضغط الحزمة وأغلق اللعبة ثم شغّل:', bmInstall: 'قائمة واحدة: تثبيت التعريب، أو استعادة الملفات الأصلية، أو فحص الحالة.',
+      locCase3Tag: 'دراسة الحالة الثالثة', ptS1: 'نص فريد', ptS2: 'نص حوار وأوصاف أصوات', ptS3: 'ملفاً في الحزمة',
+      locPF: ['محرك Source؛ أرشيفات .vpk وجداول نصوص بترميز UTF-16LE', 'الحوار وأوصاف الأصوات وتعليق المطورين في ملف ترجمة مجمّع بصيغة .dat', 'خطوط القوائم وواجهة اللعب معرّفة في ملفات .res'],
+      locPT: ['تشكيل الحروف واتجاه RTL في محرك لا يدعم أياً منهما', 'فحص تلميحات الأزرار داخل اللعبة حتى يطابق كل زر وظيفته', 'محاذاة أسطر الترجمة إلى اليمين وفق عرض الحروف الفعلي في اللعبة من 720p إلى 4K', 'تعريب أوصاف الأصوات الموروثة من Half-Life 2', 'غلادوس تخاطب اللاعبة بصيغة المؤنث كما في القصة، وأغنية النهاية بقيت بالإنجليزية', 'رقعة تحوي الفروق فقط مع نسخة احتياطية موثّقة وإزالة كاملة'],
+      ptCompat: 'يلزم أن تملك نسختك من اللعبة (اختُبرت على Steam). فك ضغط الحزمة وأغلق اللعبة ثم شغّل:',
       locCaseTag: 'دراسة الحالة الرئيسية', locS1: 'سطر مترجم', locS2: 'نص فريد', locS3: 'خطوط أُعيد بناؤها', locS4: 'أخطاء فحص',
       locH1: 'المحرك والملفات', locH2: 'العمل التقني',
       locF: ['Chrome Engine 5؛ أرشيفات .pak مشفّرة وحزم موارد RP5L', 'جدولا النصوص cotexts.bin وcovoices.bin (بترميز UTF-16LE)', 'ترجمة 5,193 سطراً قابلاً للترجمة (100%)'],
@@ -222,7 +230,21 @@
     ['12-launcher-video', 'المشغّل: إعدادات العرض', 'Launcher: display settings'],
     ['13-launcher-keys', 'المشغّل: تحكم الحركة', 'Launcher: movement keys']
   ];
-  const GALLERIES = { coj: { dir: 'assets/localization', shots: LOC_SHOTS }, bm: { dir: 'assets/localization/batman', shots: BM_SHOTS } };
+  const PT_SHOTS = [
+    ['01-dialogue-subtitle', 'ترجمة الحوار داخل المرحلة', 'In-game dialogue subtitle'],
+    ['02-main-menu', 'القائمة الرئيسية', 'Main menu'],
+    ['03-movement-keys', 'تلميح أزرار الحركة', 'Movement keys hint'],
+    ['04-portal-hint', 'تلميح البوابة البرتقالية', 'Orange portal hint'],
+    ['05-dialogue-test-chamber', 'غلادوس في غرفة الاختبار', 'GLaDOS in a test chamber'],
+    ['06-developer-commentary', 'تعليق المطورين', 'Developer commentary'],
+    ['07-new-game', 'لعبة جديدة', 'New game'],
+    ['08-options-portals', 'خيارات البوابات', 'Portal options'],
+    ['09-options-keyboard', 'خيارات لوحة المفاتيح', 'Keyboard options'],
+    ['10-options-audio', 'خيارات الصوت', 'Audio options'],
+    ['11-options-video', 'خيارات الفيديو', 'Video options'],
+    ['12-video-advanced', 'خيارات الفيديو المتقدمة', 'Advanced video options']
+  ];
+  const GALLERIES = { coj: { dir: 'assets/localization', shots: LOC_SHOTS }, bm: { dir: 'assets/localization/batman', shots: BM_SHOTS }, pt: { dir: 'assets/localization/portal', shots: PT_SHOTS } };
   const WALLET = 'TG1EXDoQEfXFA1Nt4NNkf1Qg1cPUFSBN9j';
   const shotCap = (s) => (state.lang === 'ar' ? s[1] : s[2]);
   const ll = { i: 0, g: 'coj' };
