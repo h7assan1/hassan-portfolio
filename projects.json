@@ -295,7 +295,9 @@
     "04_Exports_EN/Poster_Miniature_Croissant_2026-12-21_EN.png",
     "04_Exports_EN/Poster_Miniature_Croissant_2026-12-21_EN_v1.png",
     "04_Exports/Poster_NXR_4K_2026-12-24_Layout.png",
-    "04_Exports/Poster_Cinnamon_4K_2026-12-24_Layout.png"
+    "04_Exports/Poster_Cinnamon_4K_2026-12-24_Layout.png",
+    "04_Exports/Ad_Armchair_RUKN_2026-12-25_Preview_HD.png",
+    "04_Exports_EN/Ad_Armchair_RUKN_2026-12-25_EN_HD.png"
   ],
   "categories": [
     {
@@ -2506,6 +2508,50 @@
         "ar": "assets/images/policy-booklets-63-ar.png"
       },
       "featured": 2.5
+    },
+    {
+      "id": "rukn-armchair-64",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "RUKN — Leather Armchair Ad",
+        "ar": "رُكن — إعلان كرسي جلد"
+      },
+      "desc": {
+        "en": "Concept for a fictional brand: an armchair ad where the giant word \"sit\" sags under the chair's weight.",
+        "ar": "تصميم تجريبي (Concept) لعلامة افتراضية: إعلان كرسي جلد تنحني فيه كلمة «راحة» تحت وزن الكرسي."
+      },
+      "case": {
+        "problem": {
+          "en": "Furniture ads show the chair but rarely make you feel the comfort.",
+          "ar": "إعلانات الأثاث تعرض الكرسي، لكنها نادراً ما تجعلك تشعر بالراحة."
+        },
+        "idea": {
+          "en": "The word itself becomes the seat: its stroke stretches and sags to carry the chair.",
+          "ar": "الكلمة نفسها تصبح المقعد: يمتد حرفها وينحني ليحمل الكرسي."
+        }
+      },
+      "image": {
+        "en": "assets/images/rukn-armchair-64-en.png",
+        "ar": "assets/images/rukn-armchair-64-ar.png"
+      },
+      "before": {
+        "image": "assets/images/rukn-armchair-64-before.jpg",
+        "source": "03_Assets_Images/Armchair_Leather_Pexels-11112727_2400.jpg",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "label": {
+          "en": "Raw photo",
+          "ar": "الصورة الخام"
+        }
+      },
+      "source": {
+        "assets/images/rukn-armchair-64-ar.png": "04_Exports/Ad_Armchair_RUKN_2026-12-25_Preview.png",
+        "assets/images/rukn-armchair-64-en.png": "04_Exports_EN/Ad_Armchair_RUKN_2026-12-25_EN.png"
+      }
     }
   ]
 }
