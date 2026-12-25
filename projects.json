@@ -2552,6 +2552,258 @@
         "assets/images/rukn-armchair-64-ar.png": "04_Exports/Ad_Armchair_RUKN_2026-12-25_Preview.png",
         "assets/images/rukn-armchair-64-en.png": "04_Exports_EN/Ad_Armchair_RUKN_2026-12-25_EN.png"
       }
+    },
+    {
+      "id": "tayyar-delivery-65",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "TAYYAR — Burger Delivery Ad",
+        "ar": "طيّار — إعلان توصيل برغر"
+      },
+      "desc": {
+        "en": "Concept for a fictional brand: a delivery ad where the burger bursts out of the phone screen.",
+        "ar": "تصميم تجريبي (Concept) لعلامة افتراضية: إعلان توصيل يخرج فيه البرغر من شاشة الهاتف."
+      },
+      "case": {
+        "problem": {
+          "en": "Delivery apps all look alike, and the food gets lost behind the interface.",
+          "ar": "تطبيقات التوصيل تتشابه، والطعام يضيع خلف الواجهة."
+        },
+        "idea": {
+          "en": "From tap to bite: the burger breaks out of the screen, joining the order and the meal in one image.",
+          "ar": "من النقرة إلى القضمة: البرغر يخرج من الشاشة، فيجتمع الطلب والوجبة في صورة واحدة."
+        }
+      },
+      "image": {
+        "en": "assets/images/tayyar-delivery-65-en.png",
+        "ar": "assets/images/tayyar-delivery-65-ar.png"
+      },
+      "before": {
+        "image": "assets/images/tayyar-delivery-65-before.jpg",
+        "source": "03_Assets_Images/DoubleBurger_Pickles_Pexels-6896381.jpg",
+        "focus": [
+          0.565,
+          0.5
+        ],
+        "label": {
+          "en": "Raw photo",
+          "ar": "الصورة الخام"
+        }
+      },
+      "source": {
+        "assets/images/tayyar-delivery-65-ar.png": "04_Exports/Ad_Delivery_TAYYAR_2026-12-18_Preview.png",
+        "assets/images/tayyar-delivery-65-en.png": "04_Exports_EN/Ad_Delivery_TAYYAR_2026-12-18_EN.png"
+      }
+    },
+    {
+      "id": "sukar-boba-66",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "SUKAR — Brown Sugar Boba Ad",
+        "ar": "SUKAR — إعلان بوبا السكر البني"
+      },
+      "desc": {
+        "en": "Concept for a fictional brand: a boba ad with a ribbon of milk wrapping the cup among tapioca pearls.",
+        "ar": "تصميم تجريبي (Concept) لعلامة افتراضية: إعلان بوبا يلتف فيه شريط حليب حول الكوب وسط لآلئ التابيوكا."
+      },
+      "case": {
+        "problem": {
+          "en": "A still cup on a plain background says little about how the drink tastes.",
+          "ar": "كوب ثابت على خلفية سادة لا يقول الكثير عن طعم المشروب."
+        },
+        "idea": {
+          "en": "A milk ribbon wraps the tilted cup while the pearls float around it, so the ingredients tell the taste.",
+          "ar": "شريط حليب يلتف حول الكوب المائل وتطفو اللآلئ حوله، فتحكي المكونات الطعم."
+        }
+      },
+      "image": {
+        "en": "assets/images/sukar-boba-66-en.png",
+        "ar": "assets/images/sukar-boba-66-ar.png"
+      },
+      "before": {
+        "image": "assets/images/sukar-boba-66-before.jpg",
+        "source": "03_Assets_Images/Boba_TallCup_Pexels-12666754_full.jpg",
+        "focus": [
+          0.5,
+          0.6
+        ],
+        "label": {
+          "en": "Raw photo",
+          "ar": "الصورة الخام"
+        }
+      },
+      "source": {
+        "assets/images/sukar-boba-66-ar.png": "04_Exports/Ad_Boba_SUKAR_2026-12-19_Preview.png",
+        "assets/images/sukar-boba-66-en.png": "04_Exports_EN/Ad_Boba_SUKAR_2026-12-19_EN.png"
+      }
+    },
+    {
+      "id": "marea-perfume-67",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "MAREA — Sea Breeze Perfume Ad",
+        "ar": "MAREA — إعلان عطر نسيم البحر"
+      },
+      "desc": {
+        "en": "Concept for a fictional brand: a perfume ad where the bottle floats on a wave of light.",
+        "ar": "تصميم تجريبي (Concept) لعلامة افتراضية: إعلان عطر تطفو فيه الزجاجة على موجة ضوء."
+      },
+      "case": {
+        "problem": {
+          "en": "A fresh scent is invisible, and listing its notes often clutters the ad.",
+          "ar": "العطر المنعش لا يُرى، وسرد نفحاته غالباً ما يزحم الإعلان."
+        },
+        "idea": {
+          "en": "The bottle rests on a wave of light, and the notes sit beside it in one quiet list.",
+          "ar": "الزجاجة تستقر على موجة ضوء، والنفحات بجانبها في قائمة هادئة واحدة."
+        }
+      },
+      "image": {
+        "en": "assets/images/marea-perfume-67-en.png",
+        "ar": "assets/images/marea-perfume-67-ar.png"
+      },
+      "before": {
+        "image": "assets/images/marea-perfume-67-before.jpg",
+        "source": "03_Assets_Images/Perfume_BlueClear_Pexels-3640668_1600.jpg",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "label": {
+          "en": "Raw photo",
+          "ar": "الصورة الخام"
+        }
+      },
+      "source": {
+        "assets/images/marea-perfume-67-ar.png": "04_Exports/Ad_Perfume_MAREA_2026-12-19_Preview.png",
+        "assets/images/marea-perfume-67-en.png": "04_Exports_EN/Ad_Perfume_MAREA_2026-12-19_EN.png"
+      }
+    },
+    {
+      "id": "rihla-travel-68",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "RIHLA — Travel Agency Ad",
+        "ar": "RIHLA — إعلان وكالة سفر"
+      },
+      "desc": {
+        "en": "Concept for a fictional brand: a travel ad that gathers every service in one card beside the luggage.",
+        "ar": "تصميم تجريبي (Concept) لعلامة افتراضية: إعلان سفر يجمع كل الخدمات في بطاقة واحدة بجانب الحقائب."
+      },
+      "case": {
+        "problem": {
+          "en": "Travel agencies offer many services, and their ads turn into crowded lists.",
+          "ar": "وكالات السفر تقدّم خدمات كثيرة، فتتحول إعلاناتها إلى قوائم مزدحمة."
+        },
+        "idea": {
+          "en": "One glass card holds all five services, next to the suitcases and the boarding pass.",
+          "ar": "بطاقة زجاجية واحدة تضم الخدمات الخمس، بجانب الحقائب وبطاقة الصعود."
+        }
+      },
+      "image": {
+        "en": "assets/images/rihla-travel-68-en.png",
+        "ar": "assets/images/rihla-travel-68-ar.png"
+      },
+      "before": {
+        "image": "assets/images/rihla-travel-68-before.jpg",
+        "source": "03_Assets_Images/Suitcases_White_Pexels-7368312_1600.jpg",
+        "focus": [
+          0.5,
+          0.8
+        ],
+        "label": {
+          "en": "Raw photo",
+          "ar": "الصورة الخام"
+        }
+      },
+      "source": {
+        "assets/images/rihla-travel-68-ar.png": "04_Exports/Ad_Travel_RIHLA_2026-12-19_Preview.png",
+        "assets/images/rihla-travel-68-en.png": "04_Exports_EN/Ad_Travel_RIHLA_2026-12-19_EN.png"
+      }
+    },
+    {
+      "id": "noor-umrah-69",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "NOOR — Umrah Trips Ad",
+        "ar": "NOOR — إعلان رحلات عمرة"
+      },
+      "desc": {
+        "en": "Concept for a fictional brand: an Umrah ad with the Kaaba inside an Islamic arch. Dates and numbers are fictional.",
+        "ar": "تصميم تجريبي (Concept) لعلامة افتراضية: إعلان عمرة يضع الكعبة داخل قوس إسلامي. المواعيد والأرقام افتراضية."
+      },
+      "case": {
+        "problem": {
+          "en": "Umrah ads often bury the departure dates under too much text.",
+          "ar": "إعلانات العمرة كثيراً ما تدفن مواعيد الرحلات تحت نصوص كثيرة."
+        },
+        "idea": {
+          "en": "The Kaaba leads inside the arch, and the departure dates are grouped by city.",
+          "ar": "الكعبة تتصدر المشهد داخل القوس، والمواعيد مرتبة حسب المدينة."
+        }
+      },
+      "image": {
+        "en": "assets/images/noor-umrah-69-en.png",
+        "ar": "assets/images/noor-umrah-69-ar.png"
+      },
+      "before": {
+        "image": "assets/images/noor-umrah-69-before.jpg",
+        "source": "03_Assets_Images/Kaaba_Night_Pexels-38789865_1600.jpg",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "label": {
+          "en": "Raw photo",
+          "ar": "الصورة الخام"
+        }
+      },
+      "source": {
+        "assets/images/noor-umrah-69-ar.png": "04_Exports/Ad_Umrah_NOOR_2026-12-19_Preview.png",
+        "assets/images/noor-umrah-69-en.png": "04_Exports_EN/Ad_Umrah_NOOR_2026-12-19_EN.png"
+      }
+    },
+    {
+      "id": "raseed-wallet-70",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "RASEED — Digital Wallet Ad",
+        "ar": "RASEED — إعلان محفظة رقمية"
+      },
+      "desc": {
+        "en": "Concept for a fictional brand: a wallet app ad that sets the interface and banknotes in one tilted scene.",
+        "ar": "تصميم تجريبي (Concept) لعلامة افتراضية: إعلان محفظة رقمية يجمع واجهة التطبيق والأوراق النقدية في مشهد مائل واحد."
+      },
+      "case": {
+        "problem": {
+          "en": "Wallet apps feel abstract: a screen alone does not say \"money\".",
+          "ar": "تطبيقات المحافظ تبدو مجردة: الشاشة وحدها لا تقول «مال»."
+        },
+        "idea": {
+          "en": "Cash fans out from behind the app, and the headline tilts with the phone as one scene.",
+          "ar": "الأوراق النقدية تنفتح من خلف التطبيق، والعنوان يميل مع الهاتف في مشهد واحد."
+        }
+      },
+      "image": {
+        "en": "assets/images/raseed-wallet-70-en.png",
+        "ar": "assets/images/raseed-wallet-70-ar.png"
+      },
+      "source": {
+        "assets/images/raseed-wallet-70-ar.png": "04_Exports/Ad_Wallet_RASEED_2026-12-19_Preview.png",
+        "assets/images/raseed-wallet-70-en.png": "04_Exports_EN/Ad_Wallet_RASEED_2026-12-19_EN.png"
+      }
     }
   ]
 }
