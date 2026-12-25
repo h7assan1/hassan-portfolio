@@ -426,3 +426,15 @@ html[dir="rtl"] .ll__prev, html[dir="rtl"] .ll__next { transform: scaleX(-1); }
   .hire__btn { width: 100%; justify-content: center; }
 }
 .lbox__file code { justify-self: start; }
+
+/* entry to the games menu (games.html) */
+.gentry{display:block;text-decoration:none;color:inherit;margin-bottom:48px}
+.gentry__art{display:flex;gap:8px;height:clamp(240px,38vw,520px)}
+.gentry__art img{flex:1 1 0;min-width:0;height:100%;object-fit:cover;border-radius:4px;filter:grayscale(1);transition:flex-grow .5s cubic-bezier(.2,.8,.2,1),filter .4s}
+.gentry:hover .gentry__art img{flex-grow:.8}
+.gentry .gentry__art img:hover{flex-grow:1.9;filter:none}
+.gentry__row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;padding-top:22px}
+.gentry__names{display:flex;flex-wrap:wrap;gap:4px 28px;font-weight:500}
+.gentry:focus-visible{outline:2px solid #FAFAFA;outline-offset:8px}
+@media (max-width:700px){.gentry__art{gap:5px;height:300px}.gentry__names{flex-direction:column;gap:2px}}
+@media (prefers-reduced-motion:reduce){.gentry__art img{transition:none}}

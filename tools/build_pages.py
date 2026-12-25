@@ -83,7 +83,7 @@ def page(p, css, img, og):
 def main():
     projects = json.loads(read('projects.json'))['projects']
     css = re.search(r'<style>.*?</style>', read('work/rukn-armchair-64.html'), re.S).group(0)
-    made, urls = [], [BASE]
+    made, urls = [], [BASE, BASE + 'games.html']
     for p in projects:
         if p['id'].startswith(SKIP): continue
         img = p['image'].get('en') or p['image'].get('ar')

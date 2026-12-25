@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;700;800&amp;family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=16">
+  <link rel="stylesheet" href="style.css?v=17">
   <script>
     /* language before first paint: no RTL/LTR flash */
     (function () {
@@ -41,7 +41,7 @@
       <a class="brand" href="#top" data-magnetic aria-label="Hassan Kurdi"><span>HK</span><i></i></a>
       <nav class="nav" aria-label="Main">
         <a href="#work" data-i18n="navWork">الأعمال</a>
-        <a href="#localization" data-i18n="navLoc">تعريب الألعاب</a>
+        <a href="games.html" data-i18n="navLoc">تعريب الألعاب</a>
         <a href="#packages" data-i18n="navPackages">الباقات</a>
         <a href="#contact" data-i18n="navContact">تواصل</a>
       </nav>
@@ -108,116 +108,17 @@
           <h2 class="section__title" id="locTitle" data-split data-i18n="locTitle">تعريب الألعاب</h2>
           <p class="section__lead" data-reveal data-i18n="locLead"></p>
         </header>
-        <article class="lcase" data-reveal>
-          <header class="lcase__head">
-            <p class="lcase__tag" data-i18n="locCaseTag">Main case study</p>
-            <h3 class="lcase__name" dir="ltr">Call of Juarez: Gunslinger</h3>
-          </header>
-          <dl class="lcase__stats">
-            <div><dt data-i18n="locS1">Lines translated</dt><dd>5,193</dd></div>
-            <div><dt data-i18n="locS2">Unique texts</dt><dd>4,564</dd></div>
-            <div><dt data-i18n="locS3">Fonts rebuilt</dt><dd>5</dd></div>
-            <div><dt data-i18n="locS4">Validation errors</dt><dd>0</dd></div>
-          </dl>
-          <div class="lcase__cols">
-            <div><h4 data-i18n="locH1">Engine &amp; files</h4><ul data-loc-ul="F"></ul></div>
-            <div><h4 data-i18n="locH2">Technical work</h4><ul data-loc-ul="T"></ul></div>
-          </div>
-          <h4 class="lcase__sub" data-i18n="locGalleryTitle">In-game screenshots</h4>
-          <div class="lgal" data-loc-gallery="coj"></div>
-          <div class="lcase__boxes">
-            <div class="lbox">
-              <h4 data-i18n="dlTitle">Download, install and uninstall</h4>
-              <p data-i18n="dlCompat"></p>
-              <p class="lbox__file"><code>install_ar.bat</code><span data-i18n="dlInstall"></span></p>
-              <p class="lbox__file"><code>uninstall_ar.bat</code><span data-i18n="dlUninstall"></span></p>
-              <a class="btn btn--light" href="downloads/CoJ_Gunslinger_Arabic_v1.zip" download data-magnetic><span data-i18n="dlBtn">Download the Arabic pack</span></a>
-            </div>
-            <div class="lbox">
-              <h4 data-i18n="supTitle">Optional support</h4>
-              <p data-i18n="supNote"></p>
-              <dl class="lbox__wallet">
-                <div><dt data-i18n="supNet">Currency and network</dt><dd dir="ltr">USDT (TRC20 · Tron)</dd></div>
-                <div><dt data-i18n="supAddr">Address</dt><dd><code data-wallet dir="ltr">TG1EXDoQEfXFA1Nt4NNkf1Qg1cPUFSBN9j</code></dd></div>
-              </dl>
-              <button type="button" class="btn btn--ghost" data-copy-wallet data-magnetic><span data-i18n="supCopy">Copy address</span></button>
-              <p class="lbox__warn" data-i18n="supWarn"></p>
-            </div>
-          </div>
-        </article>
-        <article class="lcase" data-reveal>
-          <header class="lcase__head">
-            <p class="lcase__tag" data-i18n="locCase2Tag">Second case study</p>
-            <h3 class="lcase__name" dir="ltr">Batman: Arkham Asylum GOTY</h3>
-          </header>
-          <dl class="lcase__stats">
-            <div><dt data-i18n="bmS1">Interface and story lines</dt><dd>3,603</dd></div>
-            <div><dt data-i18n="bmS2">Dialogue lines</dt><dd>3,022</dd></div>
-            <div><dt data-i18n="bmS3">Game files patched</dt><dd>329</dd></div>
-            <div><dt data-i18n="locS4">Validation errors</dt><dd>0</dd></div>
-          </dl>
-          <div class="lcase__cols">
-            <div><h4 data-i18n="locH1">Engine &amp; files</h4><ul data-loc-ul="BF"></ul></div>
-            <div><h4 data-i18n="locH2">Technical work</h4><ul data-loc-ul="BT"></ul></div>
-          </div>
-          <h4 class="lcase__sub" data-i18n="locGalleryTitle">In-game screenshots</h4>
-          <div class="lgal" data-loc-gallery="bm"></div>
-          <div class="lcase__boxes">
-            <div class="lbox">
-              <h4 data-i18n="dlTitle">Download, install and uninstall</h4>
-              <p data-i18n="bmCompat"></p>
-              <p class="lbox__file"><code>Batman_AA_Arabic_Manager.bat</code><span data-i18n="bmInstall"></span></p>
-              <a class="btn btn--light" href="downloads/Batman_AA_Arabic_Patch_v1.0.zip" download data-magnetic><span data-i18n="dlBtn">Download the Arabic pack</span></a>
-            </div>
-            <div class="lbox">
-              <h4 data-i18n="supTitle">Optional support</h4>
-              <p data-i18n="supNote"></p>
-              <dl class="lbox__wallet">
-                <div><dt data-i18n="supNet">Currency and network</dt><dd dir="ltr">USDT (TRC20 · Tron)</dd></div>
-                <div><dt data-i18n="supAddr">Address</dt><dd><code data-wallet dir="ltr">TG1EXDoQEfXFA1Nt4NNkf1Qg1cPUFSBN9j</code></dd></div>
-              </dl>
-              <button type="button" class="btn btn--ghost" data-copy-wallet data-magnetic><span data-i18n="supCopy">Copy address</span></button>
-              <p class="lbox__warn" data-i18n="supWarn"></p>
-            </div>
-          </div>
-        </article>
-        <article class="lcase" data-reveal>
-          <header class="lcase__head">
-            <p class="lcase__tag" data-i18n="locCase3Tag">Third case study</p>
-            <h3 class="lcase__name" dir="ltr">Portal</h3>
-          </header>
-          <dl class="lcase__stats">
-            <div><dt data-i18n="ptS1">Unique texts</dt><dd>2,284</dd></div>
-            <div><dt data-i18n="ptS2">Dialogue and sound captions</dt><dd>570</dd></div>
-            <div><dt data-i18n="ptS3">Files in the pack</dt><dd>11</dd></div>
-            <div><dt data-i18n="locS4">Validation errors</dt><dd>0</dd></div>
-          </dl>
-          <div class="lcase__cols">
-            <div><h4 data-i18n="locH1">Engine &amp; files</h4><ul data-loc-ul="PF"></ul></div>
-            <div><h4 data-i18n="locH2">Technical work</h4><ul data-loc-ul="PT"></ul></div>
-          </div>
-          <h4 class="lcase__sub" data-i18n="locGalleryTitle">In-game screenshots</h4>
-          <div class="lgal" data-loc-gallery="pt"></div>
-          <div class="lcase__boxes">
-            <div class="lbox">
-              <h4 data-i18n="dlTitle">Download, install and uninstall</h4>
-              <p data-i18n="ptCompat"></p>
-              <p class="lbox__file"><code>Portal_Arabic_Manager.bat</code><span data-i18n="bmInstall"></span></p>
-              <a class="btn btn--light" href="downloads/Portal_Arabic_Patch_v1.0.zip" download data-magnetic><span data-i18n="dlBtn">Download the Arabic pack</span></a>
-            </div>
-            <div class="lbox">
-              <h4 data-i18n="supTitle">Optional support</h4>
-              <p data-i18n="supNote"></p>
-              <dl class="lbox__wallet">
-                <div><dt data-i18n="supNet">Currency and network</dt><dd dir="ltr">USDT (TRC20 · Tron)</dd></div>
-                <div><dt data-i18n="supAddr">Address</dt><dd><code data-wallet dir="ltr">TG1EXDoQEfXFA1Nt4NNkf1Qg1cPUFSBN9j</code></dd></div>
-              </dl>
-              <button type="button" class="btn btn--ghost" data-copy-wallet data-magnetic><span data-i18n="supCopy">Copy address</span></button>
-              <p class="lbox__warn" data-i18n="supWarn"></p>
-            </div>
-          </div>
-        </article>
-        <p class="loc__note" data-reveal data-i18n="locNote"></p>
+        <a class="gentry" href="games.html" data-reveal>
+          <span class="gentry__art" aria-hidden="true">
+            <img src="assets/localization/06-gameplay-bounty.webp" alt="" width="1600" height="900" loading="lazy" decoding="async" style="object-position:72% 50%">
+            <img src="assets/localization/batman/02-title-screen.webp" alt="" width="1600" height="900" loading="lazy" decoding="async" style="object-position:92% 50%">
+            <img src="assets/localization/portal/02-main-menu.webp" alt="" width="1600" height="900" loading="lazy" decoding="async" style="object-position:62% 50%">
+          </span>
+          <span class="gentry__row">
+            <span class="gentry__names" dir="ltr"><span>Call of Juarez: Gunslinger</span><span>Batman: Arkham Asylum</span><span>Portal</span></span>
+            <span class="btn btn--light" data-i18n="locEnter">ادخل واجهة الألعاب</span>
+          </span>
+        </a>
         <div class="loc__cta" data-reveal>
           <p data-i18n="locCta"></p>
           <a class="btn btn--light" data-wa-link data-wa-msg="waLoc" target="_blank" rel="noopener" data-magnetic><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="locBtn"></span></a>
@@ -320,6 +221,6 @@
 
   <!-- projects.data.js is generated from projects.json by tools/build_images.py -->
   <script src="projects.data.js?v=18" defer></script>
-  <script src="app.js?v=16" defer></script>
+  <script src="app.js?v=17" defer></script>
 </body>
 </html>
