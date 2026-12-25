@@ -410,7 +410,7 @@ html[dir="rtl"] [data-m-format] { text-align: right; }
 .ll__btn:hover { border-color: var(--silver); }
 .ll__x { position: absolute; top: 18px; inset-inline-end: 18px; font-size: 16px; }
 html[dir="rtl"] .ll__prev, html[dir="rtl"] .ll__next { transform: scaleX(-1); }
-.hire { display: flex; justify-content: center; margin-top: 28px; }
+.hire { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 28px; }
 .hire[hidden] { display: none; }
 .hire--contact { justify-content: flex-start; margin: 0 0 28px; }
 .hire__btn { gap: 10px; }

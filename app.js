@@ -44,7 +44,7 @@
       pkgTitle: 'Design Packages', pkgLead: 'Clear prices, no surprises. Pick a package and message me directly.',
       pkgBest: 'Best value', pkgOrder: 'Order on WhatsApp', waPkg: (t, p) => `Hi Hassan, I’d like the ${t} package ($${p}).`,
       contactTitle: 'Let’s make something people stop scrolling for.',
-      cEmail: 'Email', cPhone: 'WhatsApp / Phone', cInsta: 'Instagram', cTiktok: 'TikTok', cContra: 'Contra', hireContra: 'Hire me on Contra',
+      cEmail: 'Email', cPhone: 'WhatsApp / Phone', cInsta: 'Instagram', cTiktok: 'TikTok', cContra: 'Contra', hireContra: 'Hire me on Contra', hireMostaql: 'Hire me on Mostaql', hireLibyan: 'Hire me on LibyanJobs',
       footerNote: 'Designed & built by Hassan Kurdi', backTop: 'Back to top ↑',
       metaFormat: 'Format', metaYear: 'Year', version: 'Design language', slides: 'Slides', openFull: 'Open original',
       viewLabel: 'View', viewBA: 'Before & After', viewFinal: 'Final design',
@@ -80,7 +80,7 @@
       pkgTitle: 'باقات التصميم', pkgLead: 'أسعار واضحة بلا مفاجآت. اختر الباقة وراسلني مباشرة.',
       pkgBest: 'الأوفر', pkgOrder: 'اطلب عبر واتساب', waPkg: (t, p) => `مرحباً حسن، أريد ${t} (${p}$).`,
       contactTitle: 'لنصنع تصميماً يوقف التمرير.',
-      cEmail: 'البريد الإلكتروني', cPhone: 'واتساب / الهاتف', cInsta: 'إنستغرام', cTiktok: 'تيك توك', cContra: 'Contra', hireContra: 'وظّفني عبر Contra',
+      cEmail: 'البريد الإلكتروني', cPhone: 'واتساب / الهاتف', cInsta: 'إنستغرام', cTiktok: 'تيك توك', cContra: 'Contra', hireContra: 'وظّفني عبر Contra', hireMostaql: 'وظّفني عبر مستقل', hireLibyan: 'وظّفني عبر موقع التوظيف الليبي',
       footerNote: 'تصميم وتطوير حسن كردي', backTop: 'للأعلى ↑',
       metaFormat: 'المقاس', metaYear: 'السنة', version: 'لغة التصميم', slides: 'الشرائح', openFull: 'فتح الملف الأصلي',
       viewLabel: 'العرض', viewBA: 'قبل وبعد', viewFinal: 'التصميم النهائي',
@@ -166,7 +166,7 @@
     $('[data-stat="projects"]').textContent = pad(D.projects.length);
     $('[data-stat="fields"]').textContent = pad(D.categories.filter((c) => c.id !== 'all').length);
 
-    renderFilters(); renderGrids(); renderLoc(); renderPackages(); renderContra(); renderContact();
+    renderFilters(); renderGrids(); renderLoc(); renderPackages(); renderHire(); renderContact();
     if (!first) { observeReveals(); if (window.Hero3D) window.Hero3D.setSide(state.lang === 'ar' ? -1 : 1); }
     if (!$('[data-modal]').hidden) renderModal();
   }
@@ -298,10 +298,15 @@
     }).join('');
   }
 
-  function renderContra() {
+  function renderHire() {
     $$('[data-contra-slot]').forEach((el) => {
-      el.hidden = !C.contra;
-      el.innerHTML = C.contra ? `<a class="btn btn--light hire__btn" href="${esc(C.contra)}" target="_blank" rel="noopener" data-magnetic><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-contra"/></svg><span>${esc(t('hireContra'))}</span><span aria-hidden="true">↗</span></a>` : '';
+      const links = [
+        [C.contra, 'hireContra', 'i-contra', 'btn--light'],
+        [C.mostaql, 'hireMostaql', 'i-pen', 'btn--ghost'],
+        [C.libyanjobs, 'hireLibyan', 'i-work', 'btn--ghost'],
+      ].filter(([href]) => href);
+      el.hidden = !links.length;
+      el.innerHTML = links.map(([href, label, icon, style]) => `<a class="btn ${style} hire__btn" href="${esc(href)}" target="_blank" rel="noopener" data-magnetic><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#${icon}"/></svg><span>${esc(t(label))}</span><span aria-hidden="true">↗</span></a>`).join('');
     });
   }
 
