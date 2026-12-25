@@ -1381,6 +1381,570 @@
         "assets/images/laguna-tacos-36-en.png": "04_Exports_EN/Laguna_CheeseTacos_2026-12-18_EN.png"
       },
       "featured": 5
+    },
+    {
+      "id": "recap-wall-40",
+      "category": "social",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "Which One Wins? — Recap Wall",
+        "ar": "أي رقم هو الأقوى؟ — لوحة الشهر"
+      },
+      "desc": {
+        "en": "Concept post: six self-initiated designs hung as numbered prints on a sage wall.",
+        "ar": "منشور تجريبي (Concept): ستة تصاميم ذاتية معلّقة كمطبوعات مرقّمة على جدار أخضر هادئ."
+      },
+      "case": {
+        "problem": {
+          "en": "Six designs with six different palettes clash when they share one post.",
+          "ar": "ستة تصاميم بستّ لوحات ألوان تتنافر حين تجتمع في منشور واحد."
+        },
+        "idea": {
+          "en": "A calm wall, equal paper frames and one number each, so the viewer can answer with a single digit.",
+          "ar": "جدار هادئ وإطارات ورقية موحّدة ورقم لكل تصميم، فيجيب المشاهد برقم واحد."
+        }
+      },
+      "image": {
+        "en": "assets/images/recap-wall-40-en.png",
+        "ar": "assets/images/recap-wall-40-ar.png"
+      },
+      "source": {
+        "assets/images/recap-wall-40-ar.png": "04_Exports/Recap_Month_2026-12-25_IG_Preview.png",
+        "assets/images/recap-wall-40-en.png": "04_Exports_EN/Recap_Month_2026-12-25_IG_EN.png"
+      }
+    },
+    {
+      "id": "velvet-before-after-41",
+      "category": "social",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "VELVET Nº7 — Before / After Post",
+        "ar": "VELVET Nº7 — منشور قبل / بعد"
+      },
+      "desc": {
+        "en": "Concept post showing the raw stock photo next to the finished VELVET ad.",
+        "ar": "منشور تجريبي (Concept) يضع الصورة الخام بجانب إعلان VELVET النهائي."
+      },
+      "case": {
+        "problem": {
+          "en": "A finished ad alone does not show how much design work is in it.",
+          "ar": "الإعلان النهائي وحده لا يُظهر حجم العمل التصميمي فيه."
+        },
+        "idea": {
+          "en": "A diagonal split in the brand color leads the eye from the plain print to the finished ad.",
+          "ar": "تقسيم مائل بلون العلامة يقود العين من الصورة العادية إلى الإعلان النهائي."
+        }
+      },
+      "image": {
+        "en": "assets/images/velvet-before-after-41-en.png",
+        "ar": "assets/images/velvet-before-after-41-ar.png"
+      },
+      "source": {
+        "assets/images/velvet-before-after-41-ar.png": "04_Exports/Ad_Perfume_VELVET_BeforeAfter_IG_2026-12-25_Preview.png",
+        "assets/images/velvet-before-after-41-en.png": "04_Exports_EN/Ad_Perfume_VELVET_BeforeAfter_IG_2026-12-25_EN.png"
+      }
+    },
+    {
+      "id": "phone-test-42",
+      "category": "social",
+      "year": 2026,
+      "format": "3 × 1080 × 1350 · Instagram Carousel",
+      "title": {
+        "en": "The Phone Test — Thumbnail Carousel",
+        "ar": "اختبار الهاتف — كاروسيل الثامنيل"
+      },
+      "desc": {
+        "en": "Concept carousel on why a thumbnail must read at phone size.",
+        "ar": "كاروسيل تجريبي (Concept) يشرح لماذا يجب أن يُقرأ الثامنيل بحجم الهاتف."
+      },
+      "case": {
+        "problem": {
+          "en": "Thumbnails are designed on a big screen and seen on a tiny one.",
+          "ar": "الثامنيل يُصمَّم على شاشة كبيرة ويُشاهَد على شاشة صغيرة."
+        },
+        "idea": {
+          "en": "A real-size tiny thumbnail and a magnifier that travels across the slides.",
+          "ar": "ثامنيل صغير بحجمه الواقعي وعدسة مكبّرة تنتقل بين الشرائح."
+        }
+      },
+      "image": {
+        "en": "assets/images/phone-test-42-en.png",
+        "ar": "assets/images/phone-test-42-ar.png"
+      },
+      "slides": {
+        "en": [
+          "assets/images/phone-test-42-en-s2.png",
+          "assets/images/phone-test-42-en-s3.png"
+        ],
+        "ar": [
+          "assets/images/phone-test-42-ar-s2.png",
+          "assets/images/phone-test-42-ar-s3.png"
+        ]
+      },
+      "source": {
+        "assets/images/phone-test-42-ar.png": "04_Exports/Social_PhoneTest_2026-12-25_IG_01_Preview.png",
+        "assets/images/phone-test-42-en.png": "04_Exports_EN/Social_PhoneTest_2026-12-25_IG_01_EN.png",
+        "assets/images/phone-test-42-ar-s2.png": "04_Exports/Social_PhoneTest_2026-12-25_IG_02_Preview.png",
+        "assets/images/phone-test-42-en-s2.png": "04_Exports_EN/Social_PhoneTest_2026-12-25_IG_02_EN.png",
+        "assets/images/phone-test-42-ar-s3.png": "04_Exports/Social_PhoneTest_2026-12-25_IG_03_Preview.png",
+        "assets/images/phone-test-42-en-s3.png": "04_Exports_EN/Social_PhoneTest_2026-12-25_IG_03_EN.png"
+      }
+    },
+    {
+      "id": "color-shift-43",
+      "category": "social",
+      "year": 2026,
+      "format": "3 × 1080 × 1350 · Instagram Carousel",
+      "title": {
+        "en": "Only the Color Changed — Juice Carousel",
+        "ar": "غيّرت اللون فقط — كاروسيل عصير"
+      },
+      "desc": {
+        "en": "Concept carousel: the same juice ad twice, with only the background color changed.",
+        "ar": "كاروسيل تجريبي (Concept): إعلان العصير نفسه مرتين، ولم يتغير سوى لون الخلفية."
+      },
+      "case": {
+        "problem": {
+          "en": "A good product shot can look lifeless on the wrong background.",
+          "ar": "صورة منتج جيدة قد تبدو باهتة على خلفية خاطئة."
+        },
+        "idea": {
+          "en": "Keep layout, light and type identical, change one Hex value and show both codes.",
+          "ar": "تثبيت التكوين والإضاءة والخط، وتغيير كود Hex واحد مع عرض الكودين."
+        }
+      },
+      "image": {
+        "en": "assets/images/color-shift-43-en.png",
+        "ar": "assets/images/color-shift-43-ar.png"
+      },
+      "slides": {
+        "en": [
+          "assets/images/color-shift-43-en-s2.png",
+          "assets/images/color-shift-43-en-s3.png"
+        ],
+        "ar": [
+          "assets/images/color-shift-43-ar-s2.png",
+          "assets/images/color-shift-43-ar-s3.png"
+        ]
+      },
+      "source": {
+        "assets/images/color-shift-43-ar.png": "04_Exports/Social_ColorShift_2026-12-25_IG_01_Preview.png",
+        "assets/images/color-shift-43-en.png": "04_Exports_EN/Social_ColorShift_2026-12-25_IG_01_EN.png",
+        "assets/images/color-shift-43-ar-s2.png": "04_Exports/Social_ColorShift_2026-12-25_IG_02_Preview.png",
+        "assets/images/color-shift-43-en-s2.png": "04_Exports_EN/Social_ColorShift_2026-12-25_IG_02_EN.png",
+        "assets/images/color-shift-43-ar-s3.png": "04_Exports/Social_ColorShift_2026-12-25_IG_03_Preview.png",
+        "assets/images/color-shift-43-en-s3.png": "04_Exports_EN/Social_ColorShift_2026-12-25_IG_03_EN.png"
+      }
+    },
+    {
+      "id": "one-more-page-44",
+      "category": "social",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "One More Page — Reading Poster",
+        "ar": "صفحة واحدة بعد — ملصق قراءة"
+      },
+      "desc": {
+        "en": "Concept poster: a desk lamp lights an open book, and the line lives inside the light.",
+        "ar": "ملصق تجريبي (Concept): مصباح مكتب يضيء كتاباً مفتوحاً، والجملة داخل الضوء."
+      },
+      "case": {
+        "problem": {
+          "en": "Reading campaigns often preach instead of showing the feeling.",
+          "ar": "حملات القراءة كثيراً ما تعظ بدل أن تنقل الشعور."
+        },
+        "idea": {
+          "en": "The familiar late-night promise, told with one lamp, one book and three words.",
+          "ar": "وعد آخر الليل المألوف، بمصباح واحد وكتاب واحد وثلاث كلمات."
+        }
+      },
+      "image": {
+        "en": "assets/images/one-more-page-44-en.png",
+        "ar": "assets/images/one-more-page-44-ar.png"
+      },
+      "source": {
+        "assets/images/one-more-page-44-ar.png": "04_Exports/Poster_Book_OnePage_2026-12-25_IG_Preview.png",
+        "assets/images/one-more-page-44-en.png": "04_Exports_EN/Poster_Book_OnePage_2026-12-25_IG_EN.png"
+      }
+    },
+    {
+      "id": "watch-retouch-45",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "Vintage Watch — Half-and-Half Retouch",
+        "ar": "ساعة قديمة — ريتوش نصف بنصف"
+      },
+      "desc": {
+        "en": "Concept retouch of a stock photo: scratches cleaned, color graded, and the numerals redrawn in the \"after\" half.",
+        "ar": "ريتوش تجريبي (Concept) لصورة من بنك صور: إزالة الخدوش وضبط الألوان، مع إعادة رسم الأرقام في نصف \"بعد\"."
+      },
+      "case": {
+        "problem": {
+          "en": "A worn dial hides the metal and the shape of the watch.",
+          "ar": "الميناء المتآكل يُخفي لمعان المعدن وشكل الساعة."
+        },
+        "idea": {
+          "en": "One photo split down the middle, so every fix can be compared in place.",
+          "ar": "صورة واحدة مقسومة من المنتصف، فتُقارَن كل معالجة في مكانها."
+        }
+      },
+      "image": {
+        "en": "assets/images/watch-retouch-45-en.png",
+        "ar": "assets/images/watch-retouch-45-ar.png"
+      },
+      "source": {
+        "assets/images/watch-retouch-45-ar.png": "04_Exports/Retouch_Watch_HalfHalf_2026-12-25_IG_v2_Preview.png",
+        "assets/images/watch-retouch-45-en.png": "04_Exports_EN/Retouch_Watch_HalfHalf_2026-12-25_IG_v2_EN.png"
+      }
+    },
+    {
+      "id": "keyhole-46",
+      "category": "thumbnails",
+      "year": 2026,
+      "format": "1080 × 1350 + 1280 × 720 · Post and Thumbnail",
+      "title": {
+        "en": "Don't Open — Story Thumbnail",
+        "ar": "لا تفتح — ثامنيل قصة"
+      },
+      "desc": {
+        "en": "Concept thumbnail for a suspense story: someone is standing behind the door.",
+        "ar": "ثامنيل تجريبي (Concept) لقصة تشويق: شخص يقف خلف الباب."
+      },
+      "case": {
+        "problem": {
+          "en": "Suspense thumbnails often show too much and kill the curiosity.",
+          "ar": "ثامنيلات التشويق كثيراً ما تكشف أكثر مما يجب فتقتل الفضول."
+        },
+        "idea": {
+          "en": "A dark door, one lit keyhole and a two-word warning.",
+          "ar": "باب مظلم، وثقب مفتاح مضيء، وتحذير من كلمتين."
+        }
+      },
+      "image": {
+        "en": "assets/images/keyhole-46-en.png",
+        "ar": "assets/images/keyhole-46-ar.png"
+      },
+      "slides": {
+        "en": [
+          "assets/images/keyhole-46-en-s2.png"
+        ],
+        "ar": [
+          "assets/images/keyhole-46-ar-s2.png"
+        ]
+      },
+      "source": {
+        "assets/images/keyhole-46-ar.png": "04_Exports/YT_Keyhole_LaTaftah_2026-12-25_IG_Preview.png",
+        "assets/images/keyhole-46-en.png": "04_Exports_EN/YT_Keyhole_LaTaftah_2026-12-25_IG_EN.png",
+        "assets/images/keyhole-46-ar-s2.png": "04_Exports/YT_Keyhole_LaTaftah_2026-12-25_Preview.png",
+        "assets/images/keyhole-46-en-s2.png": "04_Exports_EN/YT_Keyhole_LaTaftah_2026-12-25_EN.png"
+      }
+    },
+    {
+      "id": "ab-phone-47",
+      "category": "thumbnails",
+      "year": 2026,
+      "format": "3 × 1080 × 1350 · Instagram Carousel",
+      "title": {
+        "en": "A or B? — Phone Review Thumbnails",
+        "ar": "A أو B؟ — ثامنيل مراجعة هاتف"
+      },
+      "desc": {
+        "en": "Concept A/B pair for one phone video: a price tag against a cracked screen.",
+        "ar": "نسختان تجريبيتان (Concept) لفيديو هاتف واحد: بطاقة سعر مقابل شاشة مكسورة."
+      },
+      "case": {
+        "problem": {
+          "en": "One video can be sold by price or by regret, and it is hard to guess which works.",
+          "ar": "الفيديو نفسه قد يجذب بالسعر أو بالندم، ويصعب تخمين الأنجح."
+        },
+        "idea": {
+          "en": "Same hand and same angle, with one variable changed per version.",
+          "ar": "نفس اليد ونفس الزاوية، مع تغيير عنصر واحد في كل نسخة."
+        }
+      },
+      "image": {
+        "en": "assets/images/ab-phone-47-en.png",
+        "ar": "assets/images/ab-phone-47-ar.png"
+      },
+      "slides": {
+        "en": [
+          "assets/images/ab-phone-47-en-s2.png",
+          "assets/images/ab-phone-47-en-s3.png"
+        ],
+        "ar": [
+          "assets/images/ab-phone-47-ar-s2.png",
+          "assets/images/ab-phone-47-ar-s3.png"
+        ]
+      },
+      "source": {
+        "assets/images/ab-phone-47-ar.png": "04_Exports/YT_AB_Phone_2026-12-25_IG_01_Preview.png",
+        "assets/images/ab-phone-47-en.png": "04_Exports_EN/YT_AB_Phone_2026-12-25_IG_01_EN.png",
+        "assets/images/ab-phone-47-ar-s2.png": "04_Exports/YT_AB_Phone_2026-12-25_IG_02_Preview.png",
+        "assets/images/ab-phone-47-en-s2.png": "04_Exports_EN/YT_AB_Phone_2026-12-25_IG_02_EN.png",
+        "assets/images/ab-phone-47-ar-s3.png": "04_Exports/YT_AB_Phone_2026-12-25_IG_03_Preview.png",
+        "assets/images/ab-phone-47-en-s3.png": "04_Exports_EN/YT_AB_Phone_2026-12-25_IG_03_EN.png"
+      }
+    },
+    {
+      "id": "design-by-subtraction-48",
+      "category": "social",
+      "year": 2026,
+      "format": "4 × 1080 × 1350 · Instagram Carousel",
+      "title": {
+        "en": "Design by Subtraction — Shawarma Carousel",
+        "ar": "التصميم بالحذف — كاروسيل شاورما"
+      },
+      "desc": {
+        "en": "Concept carousel: one cluttered shawarma ad cleaned in four passes. The food never changes.",
+        "ar": "كاروسيل تجريبي (Concept): إعلان شاورما مزدحم يُنظَّف على أربع مراحل، والطعام لا يتغير."
+      },
+      "case": {
+        "problem": {
+          "en": "Restaurant ads pile up offers, stickers and fonts until nothing is read.",
+          "ar": "إعلانات المطاعم تكدّس العروض والملصقات والخطوط حتى لا يُقرأ شيء."
+        },
+        "idea": {
+          "en": "Remove one layer of noise per slide until only the name, the price and the food remain.",
+          "ar": "حذف طبقة من الضجيج في كل شريحة حتى يبقى الاسم والسعر والطعام."
+        }
+      },
+      "image": {
+        "en": "assets/images/design-by-subtraction-48-en.png",
+        "ar": "assets/images/design-by-subtraction-48-ar.png"
+      },
+      "slides": {
+        "en": [
+          "assets/images/design-by-subtraction-48-en-s2.png",
+          "assets/images/design-by-subtraction-48-en-s3.png",
+          "assets/images/design-by-subtraction-48-en-s4.png"
+        ],
+        "ar": [
+          "assets/images/design-by-subtraction-48-ar-s2.png",
+          "assets/images/design-by-subtraction-48-ar-s3.png",
+          "assets/images/design-by-subtraction-48-ar-s4.png"
+        ]
+      },
+      "source": {
+        "assets/images/design-by-subtraction-48-ar.png": "04_Exports/Social_Tahdhif_2026-12-25_IG_04_Preview.png",
+        "assets/images/design-by-subtraction-48-en.png": "04_Exports_EN/Social_Tahdhif_2026-12-25_IG_04_EN.png",
+        "assets/images/design-by-subtraction-48-ar-s2.png": "04_Exports/Social_Tahdhif_2026-12-25_IG_01_Preview.png",
+        "assets/images/design-by-subtraction-48-en-s2.png": "04_Exports_EN/Social_Tahdhif_2026-12-25_IG_01_EN.png",
+        "assets/images/design-by-subtraction-48-ar-s3.png": "04_Exports/Social_Tahdhif_2026-12-25_IG_02_Preview.png",
+        "assets/images/design-by-subtraction-48-en-s3.png": "04_Exports_EN/Social_Tahdhif_2026-12-25_IG_02_EN.png",
+        "assets/images/design-by-subtraction-48-ar-s4.png": "04_Exports/Social_Tahdhif_2026-12-25_IG_03_Preview.png",
+        "assets/images/design-by-subtraction-48-en-s4.png": "04_Exports_EN/Social_Tahdhif_2026-12-25_IG_03_EN.png"
+      }
+    },
+    {
+      "id": "coffee-full-charge-49",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "Full Charge — Coffee Ad",
+        "ar": "شحن كامل — إعلان قهوة"
+      },
+      "desc": {
+        "en": "Concept ad: the long shadow of a coffee cup is a fully charged battery.",
+        "ar": "إعلان تجريبي (Concept): ظل فنجان القهوة الطويل هو بطارية مشحونة بالكامل."
+      },
+      "case": {
+        "problem": {
+          "en": "Coffee ads tend to repeat the same steam and beans.",
+          "ar": "إعلانات القهوة تكرر البخار وحبوب البن نفسها."
+        },
+        "idea": {
+          "en": "Turn the shadow into the message, on one flat color with two words.",
+          "ar": "تحويل الظل نفسه إلى رسالة، على لون واحد مسطح وبكلمتين."
+        }
+      },
+      "image": {
+        "en": "assets/images/coffee-full-charge-49-en.png",
+        "ar": "assets/images/coffee-full-charge-49-ar.png"
+      },
+      "source": {
+        "assets/images/coffee-full-charge-49-ar.png": "04_Exports/Ad_Coffee_FullCharge_2026-12-25_IG_Preview.png",
+        "assets/images/coffee-full-charge-49-en.png": "04_Exports_EN/Ad_Coffee_FullCharge_2026-12-25_IG_EN.png"
+      }
+    },
+    {
+      "id": "solido-suitcase-50",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "SOLIDO — Suitcase Ad",
+        "ar": "SOLIDO — إعلان حقيبة سفر"
+      },
+      "desc": {
+        "en": "Concept ad for a fictional luggage brand: a 20 kg kettlebell standing on the case.",
+        "ar": "إعلان تجريبي (Concept) لعلامة حقائب خيالية: كرة حديدية بوزن 20 كغ فوق الحقيبة."
+      },
+      "case": {
+        "problem": {
+          "en": "Every suitcase claims to be strong, and few show it.",
+          "ar": "كل حقيبة تدّعي المتانة، وقليل منها يُظهرها."
+        },
+        "idea": {
+          "en": "Make the weight visible, then point at it with a single callout.",
+          "ar": "جعل الوزن مرئياً ثم الإشارة إليه بخط توضيحي واحد."
+        }
+      },
+      "image": {
+        "en": "assets/images/solido-suitcase-50-en.png",
+        "ar": "assets/images/solido-suitcase-50-ar.png"
+      },
+      "source": {
+        "assets/images/solido-suitcase-50-ar.png": "04_Exports/Ad_Luggage_SOLIDO_2026-12-25_IG_v2_Preview.png",
+        "assets/images/solido-suitcase-50-en.png": "04_Exports_EN/Ad_Luggage_SOLIDO_2026-12-25_IG_v2_EN.png"
+      }
+    },
+    {
+      "id": "no-rush-honey-51",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "No Rush — Honey Ad",
+        "ar": "بلا استعجال — إعلان عسل"
+      },
+      "desc": {
+        "en": "Concept ad built around one long, slow thread of honey in daylight.",
+        "ar": "إعلان تجريبي (Concept) محوره خيط عسل طويل وبطيء في ضوء النهار."
+      },
+      "case": {
+        "problem": {
+          "en": "Honey jars look alike on the shelf.",
+          "ar": "عبوات العسل تتشابه على الرف."
+        },
+        "idea": {
+          "en": "Sell the slowness: stretch the pour and let two words sit beside it.",
+          "ar": "إبراز البطء: إطالة خيط العسل ووضع كلمتين بجانبه."
+        }
+      },
+      "image": {
+        "en": "assets/images/no-rush-honey-51-en.png",
+        "ar": "assets/images/no-rush-honey-51-ar.png"
+      },
+      "source": {
+        "assets/images/no-rush-honey-51-ar.png": "04_Exports/Ad_Honey_BILA_2026-12-25_IG_Preview.png",
+        "assets/images/no-rush-honey-51-en.png": "04_Exports_EN/Ad_Honey_BILA_2026-12-25_IG_EN.png"
+      }
+    },
+    {
+      "id": "sunrise-serum-52",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "Sunrise in a Bottle — Serum Ad",
+        "ar": "شروق في زجاجة — إعلان سيروم"
+      },
+      "desc": {
+        "en": "Concept skincare ad: a citrus slice rises over the water like a sun behind the bottle.",
+        "ar": "إعلان عناية تجريبي (Concept): شريحة حمضيات تشرق فوق الماء كالشمس خلف الزجاجة."
+      },
+      "case": {
+        "problem": {
+          "en": "A small amber bottle disappears in a busy skincare feed.",
+          "ar": "زجاجة صغيرة داكنة تضيع وسط منشورات العناية المزدحمة."
+        },
+        "idea": {
+          "en": "Use the ingredient as the sun and light the glass from behind.",
+          "ar": "استعمال المكوّن نفسه كشمس وإضاءة الزجاج من الخلف."
+        }
+      },
+      "image": {
+        "en": "assets/images/sunrise-serum-52-en.png",
+        "ar": "assets/images/sunrise-serum-52-ar.png"
+      },
+      "source": {
+        "assets/images/sunrise-serum-52-ar.png": "04_Exports/Ad_Serum_SHUROUQ_2026-12-25_IG_Preview.png",
+        "assets/images/sunrise-serum-52-en.png": "04_Exports_EN/Ad_Serum_SHUROUQ_2026-12-25_IG_EN.png"
+      }
+    },
+    {
+      "id": "burger-5-vs-50-53",
+      "category": "thumbnails",
+      "year": 2026,
+      "format": "3 × 1080 × 1350 · Instagram Carousel",
+      "title": {
+        "en": "5 vs 50 LYD — Burger Thumbnail",
+        "ar": "5 مقابل 50 د.ل — ثامنيل برغر"
+      },
+      "desc": {
+        "en": "Concept thumbnail redesign: from a long title to two numbers and one huge burger.",
+        "ar": "إعادة تصميم ثامنيل تجريبية (Concept): من عنوان طويل إلى رقمين وبرغر ضخم."
+      },
+      "case": {
+        "problem": {
+          "en": "The first version explains everything, so there is nothing left to click for.",
+          "ar": "النسخة الأولى تشرح كل شيء، فلا يبقى سبب للنقر."
+        },
+        "idea": {
+          "en": "Let the price gap and the size gap ask the question.",
+          "ar": "ترك فرق السعر وفرق الحجم يطرحان السؤال."
+        }
+      },
+      "image": {
+        "en": "assets/images/burger-5-vs-50-53-en.png",
+        "ar": "assets/images/burger-5-vs-50-53-ar.png"
+      },
+      "slides": {
+        "en": [
+          "assets/images/burger-5-vs-50-53-en-s2.png",
+          "assets/images/burger-5-vs-50-53-en-s3.png"
+        ],
+        "ar": [
+          "assets/images/burger-5-vs-50-53-ar-s2.png",
+          "assets/images/burger-5-vs-50-53-ar-s3.png"
+        ]
+      },
+      "source": {
+        "assets/images/burger-5-vs-50-53-ar.png": "04_Exports/YT_BeforeAfter_Burger_2026-12-25_IG_01_Preview.png",
+        "assets/images/burger-5-vs-50-53-en.png": "04_Exports_EN/YT_BeforeAfter_Burger_2026-12-25_IG_01_EN.png",
+        "assets/images/burger-5-vs-50-53-ar-s2.png": "04_Exports/YT_BeforeAfter_Burger_2026-12-25_IG_02_Preview.png",
+        "assets/images/burger-5-vs-50-53-en-s2.png": "04_Exports_EN/YT_BeforeAfter_Burger_2026-12-25_IG_02_EN.png",
+        "assets/images/burger-5-vs-50-53-ar-s3.png": "04_Exports/YT_BeforeAfter_Burger_2026-12-25_IG_03_Preview.png",
+        "assets/images/burger-5-vs-50-53-en-s3.png": "04_Exports_EN/YT_BeforeAfter_Burger_2026-12-25_IG_03_EN.png"
+      }
+    },
+    {
+      "id": "silence-headphones-54",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "SILENCE — Headphones Ad",
+        "ar": "صمت — إعلان سماعات"
+      },
+      "desc": {
+        "en": "Concept ad: one giant word threaded through the headphones in a red studio.",
+        "ar": "إعلان تجريبي (Concept): كلمة ضخمة واحدة تتشابك مع السماعة في استوديو أحمر."
+      },
+      "case": {
+        "problem": {
+          "en": "Noise-cancelling ads usually explain the feature instead of making it felt.",
+          "ar": "إعلانات عزل الضجيج تشرح الميزة غالباً بدل أن تجعلها محسوسة."
+        },
+        "idea": {
+          "en": "Weave the word through the product, so the headphones literally hold the silence.",
+          "ar": "تمرير الكلمة داخل المنتج، فتحمل السماعة الصمت حرفياً."
+        }
+      },
+      "image": {
+        "en": "assets/images/silence-headphones-54-en.png",
+        "ar": "assets/images/silence-headphones-54-ar.png"
+      },
+      "source": {
+        "assets/images/silence-headphones-54-ar.png": "04_Exports/Ad_Headphones_SAMT_2026-12-25_IG_Preview.png",
+        "assets/images/silence-headphones-54-en.png": "04_Exports_EN/Ad_Headphones_SAMT_2026-12-25_IG_EN.png"
+      }
     }
   ]
 }
