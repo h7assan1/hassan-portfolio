@@ -44,7 +44,7 @@
       pkgTitle: 'Design Packages', pkgLead: 'Clear prices, no surprises. Pick a package and message me directly.',
       pkgBest: 'Best value', pkgOrder: 'Order on WhatsApp', waPkg: (t, p) => `Hi Hassan, I’d like the ${t} package ($${p}).`,
       contactTitle: 'Let’s make something people stop scrolling for.',
-      cEmail: 'Email', cPhone: 'WhatsApp / Phone', cInsta: 'Instagram', cTiktok: 'TikTok', cContra: 'Contra', hireContra: 'Hire me on Contra', hireMostaql: 'Hire me on Mostaql', hireLibyan: 'Hire me on LibyanJobs',
+      cEmail: 'Email', cPhone: 'WhatsApp / Phone', cInsta: 'Instagram', cTiktok: 'TikTok', cContra: 'Contra', hireContra: 'Hire me on Contra', hireMostaql: 'Hire me on Mostaql', hireLinkedin: 'Hire me on LinkedIn', hireLibyan: 'Hire me on LibyanJobs',
       footerNote: 'Designed & built by Hassan Kurdi', backTop: 'Back to top ↑',
       metaFormat: 'Format', metaYear: 'Year', version: 'Design language', slides: 'Slides', openFull: 'Open original',
       viewLabel: 'View', viewBA: 'Before & After', viewFinal: 'Final design',
@@ -80,7 +80,7 @@
       pkgTitle: 'باقات التصميم', pkgLead: 'أسعار واضحة بلا مفاجآت. اختر الباقة وراسلني مباشرة.',
       pkgBest: 'الأوفر', pkgOrder: 'اطلب عبر واتساب', waPkg: (t, p) => `مرحباً حسن، أريد ${t} (${p}$).`,
       contactTitle: 'لنصنع تصميماً يوقف التمرير.',
-      cEmail: 'البريد الإلكتروني', cPhone: 'واتساب / الهاتف', cInsta: 'إنستغرام', cTiktok: 'تيك توك', cContra: 'Contra', hireContra: 'وظّفني عبر Contra', hireMostaql: 'وظّفني عبر مستقل', hireLibyan: 'وظّفني عبر موقع التوظيف الليبي',
+      cEmail: 'البريد الإلكتروني', cPhone: 'واتساب / الهاتف', cInsta: 'إنستغرام', cTiktok: 'تيك توك', cContra: 'Contra', hireContra: 'وظّفني عبر Contra', hireMostaql: 'وظّفني عبر مستقل', hireLinkedin: 'وظّفني عبر LinkedIn', hireLibyan: 'وظّفني عبر موقع التوظيف الليبي',
       footerNote: 'تصميم وتطوير حسن كردي', backTop: 'للأعلى ↑',
       metaFormat: 'المقاس', metaYear: 'السنة', version: 'لغة التصميم', slides: 'الشرائح', openFull: 'فتح الملف الأصلي',
       viewLabel: 'العرض', viewBA: 'قبل وبعد', viewFinal: 'التصميم النهائي',
@@ -303,6 +303,7 @@
       const links = [
         [C.contra, 'hireContra', 'i-contra', 'btn--light'],
         [C.mostaql, 'hireMostaql', 'i-pen', 'btn--ghost'],
+        [C.linkedin, 'hireLinkedin', 'i-linkedin', 'btn--ghost'],
         [C.libyanjobs, 'hireLibyan', 'i-work', 'btn--ghost'],
       ].filter(([href]) => href);
       el.hidden = !links.length;
