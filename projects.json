@@ -8,9 +8,13 @@
       "en": "Graphic Designer & Game Localizer",
       "ar": "مصمم جرافيك ومعرّب ألعاب"
     },
+    "headline": {
+      "en": "Your product is good. Let its picture say so.",
+      "ar": "منتجك جيد. خلّ صورته تقول ذلك."
+    },
     "bio": {
-      "en": "Ads, social posts, YouTube thumbnails, logos and brand identities. Company profiles, reports and booklets, plus app and website UI. Clear, high-contrast design in Arabic and English, and Arabic localization for games.",
-      "ar": "إعلانات ومنشورات سوشيال ميديا، ثامنيلات يوتيوب، شعارات وهويات بصرية، بروفايلات شركات وتقارير وكتيبات، وواجهات تطبيقات ومواقع. تصميم واضح عالي التباين بالعربية والإنجليزية، وتعريب ألعاب."
+      "en": "Static ads and posts for small shops, restaurants and small businesses, readable on a phone. Send your product photo with the word “AD”, then we agree on price and date.",
+      "ar": "إعلانات ومنشورات ثابتة للمتاجر الصغيرة والمطاعم والمشاريع الصغيرة، تُقرأ بوضوح على شاشة الهاتف. أرسل صورة منتجك مع كلمة «إعلان»، ثم نتفق على السعر والموعد."
     },
     "contact": {
       "email": "h16334974@gmail.com",
@@ -32,8 +36,8 @@
           "ar": "ثامنيل واحد"
         },
         "desc": {
-          "en": "One custom thumbnail designed for your video.",
-          "ar": "ثامنيل مخصص واحد مصمم لفيديو واحد."
+          "en": "One thumbnail made for your video, with a title that reads at small size.",
+          "ar": "ثامنيل واحد مصمم لفيديو واحد، بعنوان يُقرأ بالحجم الصغير."
         },
         "group": "thumbnails"
       },
@@ -45,8 +49,8 @@
           "ar": "نسختان A/B"
         },
         "desc": {
-          "en": "Two different versions of the same thumbnail to test which one gets more clicks.",
-          "ar": "نسختان مختلفتان لنفس الثامنيل لتختبر أيهما يجلب نقرات أكثر."
+          "en": "Two different versions of one thumbnail, so you can test both on your video.",
+          "ar": "نسختان مختلفتان لنفس الثامنيل، لتجرّب الاثنتين على الفيديو."
         },
         "group": "thumbnails"
       },
@@ -76,8 +80,8 @@
           "ar": "الباقة الشهرية"
         },
         "desc": {
-          "en": "Thumbnails for your channel all month long, one designer who knows your style.",
-          "ar": "ثامنيلات قناتك طوال الشهر، مع مصمم يعرف أسلوب قناتك."
+          "en": "Your channel’s thumbnails all month, in one consistent style.",
+          "ar": "ثامنيلات قناتك طوال الشهر، بأسلوب واحد ثابت."
         },
         "group": "thumbnails"
       },
@@ -90,8 +94,8 @@
           "ar": "إعلان واحد"
         },
         "desc": {
-          "en": "One static ad or social post, ready to publish. Two revisions.",
-          "ar": "إعلان ثابت أو منشور واحد جاهز للنشر، مع تعديلين."
+          "en": "One static ad or post for your product, ready to publish. Two revisions.",
+          "ar": "إعلان ثابت أو منشور واحد لمنتجك، جاهز للنشر، مع تعديلين."
         }
       },
       {
@@ -103,8 +107,8 @@
           "ar": "باقة 3 إعلانات"
         },
         "desc": {
-          "en": "Three matching designs, $13.3 each instead of $15. Two revisions on the order.",
-          "ar": "ثلاثة تصاميم متناسقة، بسعر 13.3$ للواحد بدلاً من 15$، مع تعديلين على الطلب."
+          "en": "Three matching designs for your page, $13.3 each instead of $15. Two revisions on the order.",
+          "ar": "ثلاثة تصاميم متناسقة لصفحتك، بسعر 13.3$ للواحد بدلاً من 15$، مع تعديلين على الطلب."
         }
       },
       {
@@ -116,8 +120,8 @@
           "ar": "باقة 6 إعلانات"
         },
         "desc": {
-          "en": "A month of posts in one style, $12.5 each. Two revisions on the order.",
-          "ar": "منشورات تكفي شهراً بأسلوب واحد، بسعر 12.5$ للواحد، مع تعديلين على الطلب."
+          "en": "Six posts for your page in one style, $12.5 each. Two revisions on the order.",
+          "ar": "ستة منشورات لصفحتك بأسلوب واحد، بسعر 12.5$ للواحد، مع تعديلين على الطلب."
         },
         "featured": true
       },
@@ -130,8 +134,8 @@
           "ar": "شعار"
         },
         "desc": {
-          "en": "Logo for light and dark backgrounds, small icon, SVG and PNG files. Two revisions.",
-          "ar": "شعار للخلفية الفاتحة والداكنة، وأيقونة صغيرة، بملفات SVG وPNG، مع تعديلين."
+          "en": "Your logo for light and dark backgrounds, plus a small icon, as SVG and PNG. Two revisions.",
+          "ar": "شعارك للخلفية الفاتحة والداكنة مع أيقونة صغيرة، بملفات SVG وPNG، مع تعديلين."
         }
       },
       {
@@ -143,8 +147,8 @@
           "ar": "باقة الانطلاق"
         },
         "desc": {
-          "en": "Logo plus three launch posts, $10 less than ordering them separately.",
-          "ar": "شعار مع ثلاثة منشورات إطلاق، أوفر بـ 10$ من طلبها منفصلة."
+          "en": "Your logo and three launch posts, $10 less than ordering them separately.",
+          "ar": "شعارك مع ثلاثة منشورات إطلاق، أوفر بـ 10$ من طلبها منفصلة."
         },
         "featured": true
       },
@@ -157,8 +161,8 @@
           "ar": "هوية بصرية"
         },
         "desc": {
-          "en": "Logo, colours, fonts, pattern, a short guide and three applications. Two revisions.",
-          "ar": "شعار وألوان وخطوط ونقش ودليل استخدام مختصر وثلاثة تطبيقات، مع تعديلين."
+          "en": "Logo, colours, fonts, pattern, a short guide and three applications for your brand. Two revisions.",
+          "ar": "شعار وألوان وخطوط ونقش ودليل مختصر وثلاثة تطبيقات لعلامتك، مع تعديلين."
         }
       },
       {
@@ -170,8 +174,8 @@
           "ar": "نشرة أو إنفوجرافيك"
         },
         "desc": {
-          "en": "Up to two A4 pages, print PDF and PNG. Two revisions.",
-          "ar": "حتى صفحتين A4، بملف PDF للطباعة وPNG للنشر، مع تعديلين."
+          "en": "Your information on up to two A4 pages, as print PDF and PNG. Two revisions.",
+          "ar": "معلوماتك في صفحتين A4 كحد أقصى، بملف PDF للطباعة وPNG للنشر، مع تعديلين."
         }
       },
       {
@@ -183,8 +187,8 @@
           "ar": "بروفايل شركة"
         },
         "desc": {
-          "en": "Up to 10 pages with cover, services and projects. Two revisions.",
-          "ar": "حتى 10 صفحات: غلاف وخدمات ومشاريع وتواصل، مع تعديلين."
+          "en": "Your company in up to 10 pages: cover, services, projects and contact. Two revisions.",
+          "ar": "شركتك في 10 صفحات كحد أقصى: غلاف وخدمات ومشاريع وتواصل، مع تعديلين."
         }
       },
       {
@@ -196,8 +200,8 @@
           "ar": "تقرير أو كتيب"
         },
         "desc": {
-          "en": "Up to 24 pages with charts and icons, ready for print. Two revisions.",
-          "ar": "حتى 24 صفحة مع رسوم بيانية وأيقونات، جاهز للطباعة، مع تعديلين."
+          "en": "Your report in up to 24 pages with charts and icons, ready for print. Two revisions.",
+          "ar": "تقريرك في 24 صفحة كحد أقصى مع رسوم بيانية وأيقونات، جاهز للطباعة، مع تعديلين."
         },
         "featured": true
       },
@@ -210,8 +214,8 @@
           "ar": "صفحة رئيسية لموقع"
         },
         "desc": {
-          "en": "One page designed for desktop and phone. Design only, no coding.",
-          "ar": "تصميم صفحة واحدة لسطح المكتب والهاتف. تصميم فقط بلا برمجة."
+          "en": "Your home page designed for desktop and phone. Design only, no coding.",
+          "ar": "تصميم صفحتك الرئيسية لسطح المكتب والهاتف. تصميم فقط بلا برمجة."
         }
       },
       {
@@ -223,8 +227,8 @@
           "ar": "5 شاشات تطبيق"
         },
         "desc": {
-          "en": "Five main screens with colours, fonts and icons. Design only, no coding.",
-          "ar": "خمس شاشات رئيسية مع الألوان والخطوط والأيقونات. تصميم فقط بلا برمجة."
+          "en": "Your app’s five main screens with colours, fonts and icons. Design only, no coding.",
+          "ar": "خمس شاشات رئيسية لتطبيقك مع الألوان والخطوط والأيقونات. تصميم فقط بلا برمجة."
         }
       },
       {

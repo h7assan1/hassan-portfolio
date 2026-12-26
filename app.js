@@ -18,7 +18,7 @@
   const UI = {
     en: {
       skip: 'Skip to work', navWork: 'Work', navLoc: 'Game Localization', navPackages: 'Packages', navContact: 'Contact',
-      eyebrow: 'Portfolio · 2026', ctaWork: 'View work', whatsapp: 'WhatsApp', scroll: 'Scroll',
+      eyebrow: 'Design & Game Localization', ctaWork: 'View work', whatsapp: 'Send your product photo', waAd: 'AD\nHi Hassan, here is my product photo:', scroll: 'Scroll',
       statProjects: 'Projects', statFields: 'Disciplines', statLangs: 'Two design languages',
       marquee: ['Product Ads', 'Social Media', 'YouTube Thumbnails', 'Brand Identity', 'Profiles & Reports', 'UI/UX', 'Game Localization'],
       workTitle: 'Graphic Design', workLead: 'Static design only: product ads, social media posts, YouTube thumbnails, brand identities, company profiles, reports and app UI. Most pieces come in Arabic and English.',
@@ -41,10 +41,10 @@
       locNote: 'Images, painted interfaces and store screenshots can also be localized when needed, thanks to my Photoshop experience.',
       locCta: 'Have a game you want in Arabic? Send me a few screens and the text, and I’ll tell you exactly what the job needs.',
       locEnter: 'Open the games menu', locBtn: 'Discuss your game', waLoc: 'Hi Hassan, I’d like to talk about localizing a game into Arabic.',
-      pkgTitle: 'Design Packages', pkgLead: 'Clear prices, no surprises. Pick a package and message me directly.',
+      pkgTitle: 'Design Packages', pkgLead: 'Pick a package, or send your product photo with the word “AD”. We agree on price and date before work starts.',
       howTitle: 'How we work', how1: 'We learn what you need and who it is for.', how2: 'We agree in writing on scope, price and deadline.', how3: 'A deposit before work starts.', how4: 'Design, with two revisions.', how5: 'Files delivered once the balance is paid.',
       pkgBest: 'Best value', pkgOrder: 'Order on WhatsApp', waPkg: (t, p) => `Hi Hassan, I’d like the ${t} package ($${p}).`,
-      contactTitle: 'Let’s make something people stop scrolling for.',
+      contactTitle: 'It starts with your product photo.',
       cEmail: 'Email', cPhone: 'WhatsApp / Phone', cInsta: 'Instagram', cTiktok: 'TikTok', cContra: 'Contra', hireContra: 'Hire me on Contra', hireMostaql: 'Hire me on Mostaql', hireLinkedin: 'Hire me on LinkedIn', hireLibyan: 'Hire me on LibyanJobs',
       footerNote: 'Designed & built by Hassan Kurdi', backTop: 'Back to top ↑',
       metaFormat: 'Format', metaYear: 'Year', version: 'Design language', slides: 'Slides', openFull: 'Open original',
@@ -55,7 +55,7 @@
     },
     ar: {
       skip: 'انتقل إلى الأعمال', navWork: 'الأعمال', navLoc: 'تعريب الألعاب', navPackages: 'الباقات', navContact: 'تواصل',
-      eyebrow: 'معرض الأعمال · 2026', ctaWork: 'شاهد الأعمال', whatsapp: 'واتساب', scroll: 'مرّر',
+      eyebrow: 'مصمم جرافيك ومعرّب ألعاب', ctaWork: 'شاهد الأعمال', whatsapp: 'أرسل صورة منتجك', waAd: 'إعلان\nمرحباً حسن، هذه صورة منتجي:', scroll: 'مرّر',
       statProjects: 'مشروع', statFields: 'تخصصات', statLangs: 'تصميم بلغتين',
       marquee: ['إعلانات المنتجات', 'سوشيال ميديا', 'ثامنيلات يوتيوب', 'هويات بصرية', 'بروفايلات وتقارير', 'واجهات UI/UX', 'تعريب الألعاب'],
       workTitle: 'التصميم الجرافيكي', workLead: 'تصاميم ثابتة فقط: إعلانات منتجات، منشورات سوشيال ميديا، ثامنيلات يوتيوب، هويات بصرية، بروفايلات شركات وتقارير، وواجهات تطبيقات. معظم الأعمال بنسختين عربية وإنجليزية.',
@@ -78,10 +78,10 @@
       locNote: 'يمكن أيضاً تعريب الصور والواجهات المرسومة ولقطات المتجر عند الحاجة بفضل خبرتي في Photoshop.',
       locCta: 'عندك لعبة تريدها بالعربية؟ أرسل لي بعض الشاشات والنصوص، وأخبرك بالضبط بما يحتاجه العمل.',
       locEnter: 'ادخل واجهة الألعاب', locBtn: 'ناقش لعبتك', waLoc: 'مرحباً حسن، أريد التحدث عن تعريب لعبة إلى العربية.',
-      pkgTitle: 'باقات التصميم', pkgLead: 'أسعار واضحة بلا مفاجآت. اختر الباقة وراسلني مباشرة.',
+      pkgTitle: 'باقات التصميم', pkgLead: 'اختر باقة، أو أرسل صورة منتجك مع كلمة «إعلان». نتفق على السعر والموعد قبل البدء.',
       howTitle: 'كيف نعمل', how1: 'نفهم طلبك ومن تريد أن تصل إليه.', how2: 'نتفق كتابةً على النطاق والسعر والموعد.', how3: 'دفعة مقدمة قبل البدء.', how4: 'التصميم مع تعديلين.', how5: 'تسليم الملفات بعد سداد الباقي.',
       pkgBest: 'الأوفر', pkgOrder: 'اطلب عبر واتساب', waPkg: (t, p) => `مرحباً حسن، أريد ${t} (${p}$).`,
-      contactTitle: 'لنصنع تصميماً يوقف التمرير.',
+      contactTitle: 'البداية: صورة منتجك.',
       cEmail: 'البريد الإلكتروني', cPhone: 'واتساب / الهاتف', cInsta: 'إنستغرام', cTiktok: 'تيك توك', cContra: 'Contra', hireContra: 'وظّفني عبر Contra', hireMostaql: 'وظّفني عبر مستقل', hireLinkedin: 'وظّفني عبر LinkedIn', hireLibyan: 'وظّفني عبر موقع التوظيف الليبي',
       footerNote: 'تصميم وتطوير حسن كردي', backTop: 'للأعلى ↑',
       metaFormat: 'المقاس', metaYear: 'السنة', version: 'لغة التصميم', slides: 'الشرائح', openFull: 'فتح الملف الأصلي',
@@ -156,7 +156,7 @@
     $('[data-site="first"]').textContent = t('first');
     $('[data-site="last"]').textContent = t('last');
     $$('[data-site="owner"]').forEach((el) => { el.textContent = L(s.owner); });
-    $('[data-site="role"]').textContent = L(s.role);
+    $('[data-site="headline"]').textContent = L(s.headline);
     $('[data-site="bio"]').textContent = L(s.bio);
     document.title = `${L(s.owner)} — ${L(s.role)}`;
 
@@ -287,7 +287,7 @@
     const card = (k, i) => {
       const title = L(k.title);
       return `<article class="pkg${k.featured ? ' pkg--featured' : ''}" data-reveal style="--d:${i * 90}ms">
-        ${k.featured ? `<span class="pkg__tag">${esc(t('pkgBest'))}</span>` : ''}
+        ${k.featured && k.id !== 'report' ? `<span class="pkg__tag">${esc(t('pkgBest'))}</span>` : ''}
         <h4 class="pkg__name">${esc(title)}</h4>
         <p class="pkg__price">$${k.price}${k.period ? `<small dir="auto">${esc(L(k.period))}</small>` : ''}</p>
         <p class="pkg__desc">${esc(L(k.desc))}</p>
