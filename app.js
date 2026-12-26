@@ -609,7 +609,7 @@
     const go = async () => {
       try {
         await loadScript(CDN.three);
-        await loadScript('hero3d.js?v=11');
+        await loadScript('hero3d.js?v=12');
         const textures = location.protocol === 'file:' ? [] :
           ORDER.filter((p) => p.featured).slice(0, 7).map((p) => thumb(p, imgOf(p, state.lang)));
         window.Hero3D.init($('[data-hero-canvas]'), { textures, side: state.lang === 'ar' ? -1 : 1, hero: $('[data-hero]') });

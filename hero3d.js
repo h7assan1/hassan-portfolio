@@ -96,6 +96,7 @@
             var ar = tex.image.width / tex.image.height;
             m.material.map = tex; m.material.color.set(0xd4d4d8); m.material.needsUpdate = true;
             m.scale.x = ar / 0.8;
+            fit();
           });
         })(card, opts.textures[i]);
       }
@@ -116,8 +117,41 @@
         var w = canvas.clientWidth, h = canvas.clientHeight;
         renderer.setSize(w, h, false);
         camera.aspect = w / h; camera.updateProjectionMatrix();
+        fit();
+      }
+
+      // keep the orbiting cards clear of the hero copy: shrink the rig, then push it outwards
+      var fitS = 1, fitX = 3.6, fitSNow = 0, fitXNow = 3.6;
+      // nearest point to the copy that any card reaches over a full orbit (NDC x, object on the right)
+      function reach(x, s) {
+        var min = 9, tan = Math.tan(camera.fov * Math.PI / 360) * camera.aspect;
+        var tx = x * 0.35, n = 48;
+        cards.forEach(function (c) {
+          var R = Math.hypot(c.position.x, c.position.z) * s, W = 0.52 * c.scale.x * s;
+          for (var i = 0; i < n; i++) {
+            var a = i / n * Math.PI * 2, px = x + Math.cos(a) * R, pz = Math.sin(a) * R;
+            var yaw = Math.atan2(px, 17 - pz);
+            var qx = px - W * Math.cos(yaw), qz = pz - W * Math.sin(yaw) - 11;
+            min = Math.min(min, (qx * 11 + qz * tx) / (qx * tx - qz * 11) / tan);
+          }
+        });
+        return min;
+      }
+      function fit() {
+        var b = canvas.getBoundingClientRect(), edge = 0, r = document.createRange();
+        if (!b.width) return;
+        hero.querySelectorAll('.hero__role, .hero__bio, .hero__actions').forEach(function (el) {
+          r.selectNodeContents(el); var q = r.getBoundingClientRect();
+          edge = Math.max(edge, side > 0 ? q.right - b.left : b.right - q.left);
+        });
+        var limit = (edge + 20) / b.width * 2 - 1;             // 20px of air after the text
+        fitS = 1; fitX = 3.6;
+        while (fitS > 0.72 && reach(fitX, fitS) < limit) fitS -= 0.02;
+        while (fitX < 5.2 && reach(fitX, fitS) < limit) fitX += 0.05;
+        if (!fitSNow) { fitSNow = fitS; fitXNow = fitX; }
       }
       size();
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
       new ResizeObserver(size).observe(canvas);
 
       addEventListener('pointermove', function (e) {
@@ -134,9 +168,11 @@
 
         m2.x += (mouse.x - m2.x) * 0.05; m2.y += (mouse.y - m2.y) * 0.05;
         sideNow += (side - sideNow) * 0.06;
+        fitSNow += (fitS - fitSNow) * 0.06; fitXNow += (fitX - fitXNow) * 0.06;
 
         // composition: object on the side opposite the text; camera dollies in + tilts down on scroll
-        rig.position.x = sideNow * (3.6 - e * 2.1);
+        rig.position.x = sideNow * (fitXNow - e * (fitXNow - 1.5));
+        rig.scale.setScalar(fitSNow);
         rig.position.y = 0.15 + e * 0.9;
         rig.rotation.y = m2.x * 0.35 + e * 0.9;
         rig.rotation.x = m2.y * 0.18 + e * 0.25;
@@ -165,7 +201,7 @@
       document.addEventListener('visibilitychange', function () { document.hidden ? stop() : start(); });
       start();
 
-      api.setSide = function (s) { side = s; };
+      api.setSide = function (s) { side = s; requestAnimationFrame(fit); };
     },
     setSide: function () {}
   };
