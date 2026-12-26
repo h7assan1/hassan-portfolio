@@ -222,6 +222,19 @@ html[dir="rtl"] .pkg__price { justify-content: flex-end; }
 .pkg__desc { margin: 0 0 auto; color: var(--silver); font-size: 14.5px; }
 .pkg .btn { margin-top: 18px; width: 100%; }
 
+/* ---------- How we work ---------- */
+.how { margin-top: clamp(56px, 6vw, 88px); }
+.how__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0 24px; counter-reset: how; }
+.how__step { counter-increment: how; padding: 20px 0 0; border-top: 1px solid var(--line-2); }
+.how__step::before { content: counter(how); display: block; margin-bottom: 14px; font: 500 28px/1 var(--f-num); color: var(--muted); }
+html[lang="ar"] .how__step::before { content: counter(how, arabic-indic); font-family: var(--f-head); }
+.how__step p { margin: 0; font-size: 16px; line-height: 1.6; color: var(--text); }
+@media (max-width: 1100px) {
+  .how__list { grid-template-columns: 1fr; }
+  .how__step { display: flex; align-items: baseline; gap: 20px; padding: 18px 0; }
+  .how__step::before { flex: 0 0 28px; margin: 0; }
+}
+
 /* ---------- Contact ---------- */
 .contact__title { margin: 0 0 clamp(40px, 5vw, 72px); max-width: 15ch; font: 600 clamp(44px, 7.4vw, 120px)/1 var(--f-head); letter-spacing: -.04em; }
 html[lang="ar"] .contact__title { letter-spacing: -.01em; line-height: 1.2; max-width: 16ch; }

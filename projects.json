@@ -1340,7 +1340,7 @@
           "ar": "شريط مخملي مائل، اسم بخط Serif، وانعكاس حقيقي يمنحها مظهر دار أزياء."
         }
       },
-      "featured": 6
+      "featured": 0.05
     },
     {
       "id": "anime-poster-sjw-31",
@@ -2055,6 +2055,7 @@
     {
       "id": "coffee-full-charge-49",
       "category": "ads",
+      "featured": 0.01,
       "year": 2026,
       "format": "1080 × 1350 · Instagram Portrait",
       "title": {
@@ -2087,6 +2088,7 @@
     {
       "id": "solido-suitcase-50",
       "category": "ads",
+      "featured": 0.04,
       "year": 2026,
       "format": "1080 × 1350 · Instagram Portrait",
       "title": {
@@ -2119,6 +2121,7 @@
     {
       "id": "no-rush-honey-51",
       "category": "ads",
+      "featured": 0.03,
       "year": 2026,
       "format": "1080 × 1350 · Instagram Portrait",
       "title": {
@@ -2151,6 +2154,7 @@
     {
       "id": "sunrise-serum-52",
       "category": "ads",
+      "featured": 0.02,
       "year": 2026,
       "format": "1080 × 1350 · Instagram Portrait",
       "title": {
@@ -2288,6 +2292,7 @@
     {
       "id": "diwaniya-logo-56",
       "category": "branding",
+      "featured": 0.06,
       "year": 2026,
       "format": "1600 × 1200 · Logo Presentation",
       "title": {
@@ -2371,6 +2376,7 @@
     {
       "id": "charity-report-59",
       "category": "print",
+      "featured": 0.07,
       "year": 2026,
       "format": "2000 × 1125 · Annual Report",
       "title": {
@@ -2480,7 +2486,7 @@
         "en": "assets/images/sanad-app-62-en.png",
         "ar": "assets/images/sanad-app-62-ar.png"
       },
-      "featured": 4.5
+      "featured": 0.08
     },
     {
       "id": "policy-booklets-63",

@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;700;800&amp;family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=17">
+  <link rel="stylesheet" href="style.css?v=18">
   <script>
     /* language before first paint: no RTL/LTR flash */
     (function () {
@@ -136,6 +136,16 @@
         </header>
         <div data-packages></div>
         <div class="hire" data-contra-slot="pkg" hidden></div>
+        <div class="how" id="how">
+          <h3 class="pkgs__title" data-reveal data-i18n="howTitle">كيف نعمل</h3>
+          <ol class="how__list">
+            <li class="how__step" data-reveal style="--d:0ms"><p data-i18n="how1">نفهم طلبك ومن تريد أن تصل إليه.</p></li>
+            <li class="how__step" data-reveal style="--d:90ms"><p data-i18n="how2">نتفق كتابةً على النطاق والسعر والموعد.</p></li>
+            <li class="how__step" data-reveal style="--d:180ms"><p data-i18n="how3">دفعة مقدمة قبل البدء.</p></li>
+            <li class="how__step" data-reveal style="--d:270ms"><p data-i18n="how4">التصميم مع تعديلين.</p></li>
+            <li class="how__step" data-reveal style="--d:360ms"><p data-i18n="how5">تسليم الملفات بعد سداد الباقي.</p></li>
+          </ol>
+        </div>
       </div>
     </section>
 
@@ -220,7 +230,7 @@
   </svg>
 
   <!-- projects.data.js is generated from projects.json by tools/build_images.py -->
-  <script src="projects.data.js?v=19" defer></script>
-  <script src="app.js?v=17" defer></script>
+  <script src="projects.data.js?v=20" defer></script>
+  <script src="app.js?v=18" defer></script>
 </body>
 </html>
