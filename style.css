@@ -192,6 +192,7 @@ html[lang="ar"] .card__badge { direction: rtl; }
 .card__n { font-size: 12px; color: var(--muted); letter-spacing: .05em; }
 .card__title { display: block; font: 500 16px/1.4 var(--f-head); }
 .card__cat { display: block; margin-top: 2px; font-size: 13px; color: var(--muted); }
+.card__tag { display: none; }
 .empty { color: var(--muted); text-align: center; padding: 60px 0; }
 
 /* ---------- Localization ---------- */
@@ -367,7 +368,8 @@ html[lang="ar"] .cursor__label { font: 500 12px/1 "Alexandria", sans-serif; lett
   .card__frame { border-radius: 12px; }
   .card__title { font-size: 14px; }
   .card__info { gap: 8px; padding-top: 10px; }
-  .card__badge { top: 8px; left: 8px; height: 24px; font-size: 11px; padding: 0 8px; }
+  .card__badge { display: none; }
+  .card__tag { display: inline-flex; align-items: center; height: 22px; margin-top: 8px; padding: 0 9px; border: 1px solid var(--line-2); border-radius: 999px; font-size: 11px; white-space: nowrap; color: var(--text); }
   .filters { flex-wrap: nowrap; overflow-x: auto; margin-inline: -18px; padding-inline: 18px; scrollbar-width: none; }
   .filters::-webkit-scrollbar { display: none; }
   .filter { flex: none; }

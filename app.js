@@ -194,7 +194,7 @@
         ${b ? `<span class="card__ba"><img src="${esc(thumb(p, b.image))}" alt="" loading="lazy" decoding="async"></span><span class="card__ba-line"></span><span class="card__badge">${esc(t('ba'))}</span>` : ''}
         <span class="card__sheen"></span>
       </span>
-      <span class="card__info"><span class="card__n">${pad(idx + 1)}</span><span><span class="card__title">${esc(title)}</span><span class="card__cat">${esc(L(catOf(p.category)))}</span></span></span>
+      <span class="card__info"><span class="card__n">${pad(idx + 1)}</span><span><span class="card__title">${esc(title)}</span><span class="card__cat">${esc(L(catOf(p.category)))}</span>${b ? `<span class="card__tag">${esc(t('ba'))}</span>` : ''}</span></span>
     </button>`;
   }
 
