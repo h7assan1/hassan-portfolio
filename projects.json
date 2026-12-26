@@ -275,6 +275,10 @@
     ]
   },
   "ignoredExports": [
+    "04_Exports/Ad_HotSauce_SHARARA_2026-12-26_Preview_HD.png",
+    "04_Exports_EN/Ad_HotSauce_SHARARA_2026-12-26_EN_HD.png",
+    "04_Exports/Ad_HotSauce_SHARARA_2026-12-26_Preview.jpg",
+    "04_Exports_EN/Ad_HotSauce_SHARARA_2026-12-26_EN.jpg",
     "04_Exports/Identity_NASAQ_2026-12-26_Preview_HD.png",
     "04_Exports_EN/Identity_NASAQ_2026-12-26_EN_HD.png",
     "04_Exports/Ad_Smartwatch_01_Preview.png",
@@ -2848,6 +2852,50 @@
       "source": {
         "assets/images/nasaq-identity-71-ar.png": "04_Exports/Identity_NASAQ_2026-12-26_Preview.png",
         "assets/images/nasaq-identity-71-en.png": "04_Exports_EN/Identity_NASAQ_2026-12-26_EN.png"
+      }
+    },
+    {
+      "id": "sharara-hot-sauce-72",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "SHARARA: Hot Sauce Ad",
+        "ar": "شرارة: إعلان صلصة حارة"
+      },
+      "desc": {
+        "en": "Concept project for a fictional brand: a real chili pepper becomes the head of a lit match.",
+        "ar": "تصميم تجريبي لعلامة افتراضية: فلفل حقيقي يصبح رأس عود ثقاب مشتعل."
+      },
+      "case": {
+        "problem": {
+          "en": "Hot sauce ads usually pile up flames, splashes and red backgrounds, so they blend together. The goal here is to say one thing at a glance: it is very hot.",
+          "ar": "إعلانات الصلصة الحارة تكدّس اللهب والرذاذ والخلفيات الحمراء فتتشابه. الهدف هنا قول شيء واحد من أول نظرة: حارة جداً."
+        },
+        "idea": {
+          "en": "One match with a chili for a head, on calm teal paper that makes the red stand out, and a short line: One strike is enough.",
+          "ar": "عود ثقاب واحد رأسه فلفل، على ورق أخضر مزرقّ هادئ يُبرز الأحمر، وجملة قصيرة: عود واحد يكفي."
+        }
+      },
+      "image": {
+        "en": "assets/images/sharara-hot-sauce-72-en.png",
+        "ar": "assets/images/sharara-hot-sauce-72-ar.png"
+      },
+      "before": {
+        "image": "assets/images/sharara-hot-sauce-72-before.jpg",
+        "source": "03_Assets_Images/HotSauce_SHARARA/Chili_Raw_Pexels-11659382_1600.jpg",
+        "focus": [
+          0.48,
+          0.5
+        ],
+        "label": {
+          "en": "Raw photo",
+          "ar": "الصورة الخام"
+        }
+      },
+      "source": {
+        "assets/images/sharara-hot-sauce-72-ar.png": "04_Exports/Ad_HotSauce_SHARARA_2026-12-26_Preview.png",
+        "assets/images/sharara-hot-sauce-72-en.png": "04_Exports_EN/Ad_HotSauce_SHARARA_2026-12-26_EN.png"
       }
     }
   ]
