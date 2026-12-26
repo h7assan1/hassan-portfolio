@@ -271,6 +271,8 @@
     ]
   },
   "ignoredExports": [
+    "04_Exports/Identity_NASAQ_2026-12-26_Preview_HD.png",
+    "04_Exports_EN/Identity_NASAQ_2026-12-26_EN_HD.png",
     "04_Exports/Ad_Smartwatch_01_Preview.png",
     "04_Exports/Portfolio_Drink_12_v1_Preview.png",
     "04_Exports/Ad_Perfume_VELVET_2026-12-17_v1_Preview.png",
@@ -2803,6 +2805,39 @@
       "source": {
         "assets/images/raseed-wallet-70-ar.png": "04_Exports/Ad_Wallet_RASEED_2026-12-19_Preview.png",
         "assets/images/raseed-wallet-70-en.png": "04_Exports_EN/Ad_Wallet_RASEED_2026-12-19_EN.png"
+      }
+    },
+    {
+      "id": "nasaq-identity-71",
+      "category": "branding",
+      "featured": 0.5,
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "Nasaq: identity for a multi-business group",
+        "ar": "نسق: هوية شركة متعددة النشاطات"
+      },
+      "desc": {
+        "en": "A custom-drawn wordmark in one even stroke. Three shapes sit inside the letters, one for each business, and move onto the parcel, the property sign and the door hanger. Concept project, fictional brand.",
+        "ar": "شعار مرسوم حرفاً حرفاً: خط واحد متصل يمثل الشركة، ونقاطه الثلاث بأشكال مختلفة، لكل نشاط نقطته. تنتقل النقطة إلى الصندوق ولوحة العقار وبطاقة الغرفة. فكرة وتصميم، والعلامة افتراضية."
+      },
+      "case": {
+        "problem": {
+          "en": "A group with three different businesses needs one identity that still tells them apart.",
+          "ar": "شركة بثلاثة نشاطات مختلفة تحتاج هوية واحدة تميز كل نشاط دون أن تتفرق."
+        },
+        "idea": {
+          "en": "One stroke draws the name, and each business gets its own shape and colour taken from the letters.",
+          "ar": "خط واحد يرسم الاسم، ولكل نشاط شكل ولون مأخوذ من نقاط الحروف."
+        }
+      },
+      "image": {
+        "en": "assets/images/nasaq-identity-71-en.png",
+        "ar": "assets/images/nasaq-identity-71-ar.png"
+      },
+      "source": {
+        "assets/images/nasaq-identity-71-ar.png": "04_Exports/Identity_NASAQ_2026-12-26_Preview.png",
+        "assets/images/nasaq-identity-71-en.png": "04_Exports_EN/Identity_NASAQ_2026-12-26_EN.png"
       }
     }
   ]
