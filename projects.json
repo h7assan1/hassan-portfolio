@@ -307,7 +307,9 @@
     "04_Exports/Poster_NXR_4K_2026-12-24_Layout.png",
     "04_Exports/Poster_Cinnamon_4K_2026-12-24_Layout.png",
     "04_Exports/Ad_Armchair_RUKN_2026-12-25_Preview_HD.png",
-    "04_Exports_EN/Ad_Armchair_RUKN_2026-12-25_EN_HD.png"
+    "04_Exports_EN/Ad_Armchair_RUKN_2026-12-25_EN_HD.png",
+    "04_Exports/Ad_Athar_Perfume_2026-12-27_HD.png",
+    "04_Exports_EN/Ad_Athar_Perfume_2026-12-27_EN_HD.png"
   ],
   "categories": [
     {
@@ -2929,6 +2931,66 @@
       "source": {
         "assets/images/rakiza-hiring-73-ar.png": "04_Exports/Campaign_Hiring_RAKIZA_2026-12-27_Preview.png",
         "assets/images/rakiza-hiring-73-en.png": "04_Exports_EN/Campaign_Hiring_RAKIZA_2026-12-27_EN.png"
+      }
+    },
+    {
+      "id": "athar-perfume-74",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "Athar: Perfume Ad",
+        "ar": "أثر: إعلان عطر"
+      },
+      "desc": {
+        "en": "Concept project for a fictional brand: the bottle has moved, but its imprint stays in the sand.",
+        "ar": "مشروع تجريبي لعلامة افتراضية: تحركت الزجاجة وبقي أثرها في الرمل."
+      },
+      "case": {
+        "problem": {
+          "en": "Perfume ads cannot show a scent, so many settle for a pretty bottle and say nothing about how it lasts.",
+          "ar": "إعلان العطر لا يستطيع أن يُظهر الرائحة، فيكتفي كثير منها بزجاجة جميلة دون أن يقول شيئاً عن ثباتها."
+        },
+        "idea": {
+          "en": "Turn lasting scent into something you can see: the bottle's imprint and the brand name pressed into sand, with one line: It stays after you.",
+          "ar": "تحويل ثبات العطر إلى شيء يُرى: أثر الزجاجة واسم العلامة مضغوطان في الرمل، مع جملة واحدة: عطر يبقى بعدك."
+        }
+      },
+      "image": {
+        "en": "assets/images/athar-perfume-74-en.png",
+        "ar": "assets/images/athar-perfume-74-ar.png"
+      },
+      "source": {
+        "assets/images/athar-perfume-74-ar.png": "04_Exports/Ad_Athar_Perfume_2026-12-27.png",
+        "assets/images/athar-perfume-74-en.png": "04_Exports_EN/Ad_Athar_Perfume_2026-12-27_EN.png"
+      }
+    },
+    {
+      "id": "emu-war-thumb-75",
+      "category": "thumbnails",
+      "year": 2026,
+      "format": "1280 × 720 · YouTube Thumbnail",
+      "title": {
+        "en": "They Beat the Army: YouTube Thumbnail",
+        "ar": "هزموا الجيش: ثامنيل يوتيوب"
+      },
+      "desc": {
+        "en": "Concept project about the 1932 Emu War in Australia: a giant emu stares down a soldier hiding behind sandbags with a HELP flag.",
+        "ar": "مشروع تجريبي عن حرب الإيمو في أستراليا عام 1932: طائر عملاق يحدّق في جندي يختبئ خلف أكياس الرمل ويرفع راية «النجدة»."
+      },
+      "case": {
+        "problem": {
+          "en": "A strange history story is easy to scroll past when the thumbnail only shows two sides facing each other.",
+          "ar": "قصة تاريخية غريبة يسهل تجاوزها إذا اكتفى الثامنيل بعرض طرفين متقابلين."
+        },
+        "idea": {
+          "en": "Flip the roles: the bird fills the frame, the soldier hides and calls for help, and a short title says who won.",
+          "ar": "قلب الأدوار: الطائر يملأ المشهد، والجندي يختبئ ويطلب النجدة، وعنوان قصير يقول من انتصر."
+        }
+      },
+      "image": {
+        "en": "assets/images/emu-war-thumb-75-en.png",
+        "ar": "assets/images/emu-war-thumb-75-ar.png"
       }
     }
   ]
