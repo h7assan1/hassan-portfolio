@@ -309,7 +309,9 @@
     "04_Exports/Ad_Armchair_RUKN_2026-12-25_Preview_HD.png",
     "04_Exports_EN/Ad_Armchair_RUKN_2026-12-25_EN_HD.png",
     "04_Exports/Ad_Athar_Perfume_2026-12-27_HD.png",
-    "04_Exports_EN/Ad_Athar_Perfume_2026-12-27_EN_HD.png"
+    "04_Exports_EN/Ad_Athar_Perfume_2026-12-27_EN_HD.png",
+    "04_Exports/Ad_Shot_Coffee_2026-12-27_HD.png",
+    "04_Exports_EN/Ad_Shot_Coffee_2026-12-27_EN_HD.png"
   ],
   "categories": [
     {
@@ -2991,6 +2993,38 @@
       "image": {
         "en": "assets/images/emu-war-thumb-75-en.png",
         "ar": "assets/images/emu-war-thumb-75-ar.png"
+      }
+    },
+    {
+      "id": "shot-coffee-76",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "SHOT Café: Coffee 3 – 2 Milk",
+        "ar": "مقهى شوط: قهوة 3 – 2 حليب"
+      },
+      "desc": {
+        "en": "A café ad that reads like a match result: three coffees, two milks, one winner. Fictional brand, concept design.",
+        "ar": "إعلان مقهى يُقرأ كنتيجة مباراة: ثلاثة أكواب قهوة وكوبا حليب وفائز واحد. علامة افتراضية، مشروع تجريبي."
+      },
+      "case": {
+        "problem": {
+          "en": "Café ads often show a nice cup and a generic line, so nothing makes people stop.",
+          "ar": "إعلانات المقاهي غالباً كوب جميل وجملة عامة، فلا شيء يوقف المتصفح."
+        },
+        "idea": {
+          "en": "Count the glasses on the table and present them as a score everyone understands at a glance.",
+          "ar": "عدّ الأكواب على الطاولة وعرضها كنتيجة مباراة يفهمها الجميع من نظرة."
+        }
+      },
+      "image": {
+        "en": "assets/images/shot-coffee-76-en.png",
+        "ar": "assets/images/shot-coffee-76-ar.png"
+      },
+      "source": {
+        "assets/images/shot-coffee-76-ar.png": "04_Exports/Ad_Shot_Coffee_2026-12-27.png",
+        "assets/images/shot-coffee-76-en.png": "04_Exports_EN/Ad_Shot_Coffee_2026-12-27_EN.png"
       }
     }
   ]
