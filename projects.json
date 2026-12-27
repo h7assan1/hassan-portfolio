@@ -2898,6 +2898,38 @@
         "assets/images/sharara-hot-sauce-72-ar.png": "04_Exports/Ad_HotSauce_SHARARA_2026-12-26_Preview.png",
         "assets/images/sharara-hot-sauce-72-en.png": "04_Exports_EN/Ad_HotSauce_SHARARA_2026-12-26_EN.png"
       }
+    },
+    {
+      "id": "rakiza-hiring-73",
+      "category": "social",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "Rakiza: hiring ad series",
+        "ar": "ركيزة: سلسلة إعلانات توظيف"
+      },
+      "desc": {
+        "en": "Four ads, one idea: a single empty spot waiting for the right person. A calculator key for the accountant, a parking space for the driver, a pencil for the designer. Fictional brand, concept design.",
+        "ar": "أربعة إعلانات بفكرة واحدة: مكان واحد ناقص ينتظر صاحبه. زر في آلة حاسبة للمحاسب، وموقف سيارة للسائق، وقلم للمصمم. علامة افتراضية، تصميم تجريبي."
+      },
+      "case": {
+        "problem": {
+          "en": "Hiring posts are often long lists of requirements that look alike, so the job itself gets lost.",
+          "ar": "إعلانات التوظيف غالباً قوائم شروط طويلة ومتشابهة، فتضيع الوظيفة نفسها."
+        },
+        "idea": {
+          "en": "Each job is drawn with its own tools, and one missing piece marks the place of the person they need.",
+          "ar": "تُرسم كل وظيفة بأدواتها، وقطعة واحدة ناقصة تحدد مكان الشخص المطلوب."
+        }
+      },
+      "image": {
+        "en": "assets/images/rakiza-hiring-73-en.png",
+        "ar": "assets/images/rakiza-hiring-73-ar.png"
+      },
+      "source": {
+        "assets/images/rakiza-hiring-73-ar.png": "04_Exports/Campaign_Hiring_RAKIZA_2026-12-27_Preview.png",
+        "assets/images/rakiza-hiring-73-en.png": "04_Exports_EN/Campaign_Hiring_RAKIZA_2026-12-27_EN.png"
+      }
     }
   ]
 }
