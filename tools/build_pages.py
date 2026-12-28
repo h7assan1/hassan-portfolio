@@ -72,7 +72,6 @@ def page(p, css, img, og):
 </dl>
 <div class="cta">
 <a class="btn btn--light" href="../#work">See the full portfolio</a>
-<a class="btn" href="https://contra.com/hassan_mohammed_snqlu1hi" target="_blank" rel="noopener">Hire me on Contra</a>
 </div>
 </main>
 </body>

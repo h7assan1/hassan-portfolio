@@ -45,7 +45,7 @@
       howTitle: 'How we work', how1: 'We learn what you need and who it is for.', how2: 'We agree in writing on scope, price and deadline.', how3: 'A deposit before work starts.', how4: 'Design, with two revisions.', how5: 'Files delivered once the balance is paid.',
       pkgBest: 'Best value', pkgOrder: 'Order on WhatsApp', waPkg: (t, p) => `Hi Hassan, I’d like the ${t} package ($${p}).`,
       contactTitle: 'It starts with your product photo.',
-      cEmail: 'Email', cPhone: 'WhatsApp / Phone', cInsta: 'Instagram', cTiktok: 'TikTok', cContra: 'Contra', hireContra: 'Hire me on Contra', hireMostaql: 'Hire me on Mostaql', hireLinkedin: 'Hire me on LinkedIn', hireLibyan: 'Hire me on LibyanJobs',
+      cEmail: 'Email', cPhone: 'WhatsApp / Phone', cInsta: 'Instagram', cTiktok: 'TikTok', hireMostaql: 'Hire me on Mostaql', hireLinkedin: 'Hire me on LinkedIn', hireLibyan: 'Hire me on LibyanJobs',
       footerNote: 'Designed & built by Hassan Kurdi', backTop: 'Back to top ↑',
       metaFormat: 'Format', metaYear: 'Year', version: 'Design language', slides: 'Slides', openFull: 'Open original',
       viewLabel: 'View', viewBA: 'Before & After', viewFinal: 'Final design',
@@ -82,7 +82,7 @@
       howTitle: 'كيف نعمل', how1: 'نفهم طلبك ومن تريد أن تصل إليه.', how2: 'نتفق كتابةً على النطاق والسعر والموعد.', how3: 'دفعة مقدمة قبل البدء.', how4: 'التصميم مع تعديلين.', how5: 'تسليم الملفات بعد سداد الباقي.',
       pkgBest: 'الأوفر', pkgOrder: 'اطلب عبر واتساب', waPkg: (t, p) => `مرحباً حسن، أريد ${t} (${p}$).`,
       contactTitle: 'البداية: صورة منتجك.',
-      cEmail: 'البريد الإلكتروني', cPhone: 'واتساب / الهاتف', cInsta: 'إنستغرام', cTiktok: 'تيك توك', cContra: 'Contra', hireContra: 'وظّفني عبر Contra', hireMostaql: 'وظّفني عبر مستقل', hireLinkedin: 'وظّفني عبر LinkedIn', hireLibyan: 'وظّفني عبر موقع التوظيف الليبي',
+      cEmail: 'البريد الإلكتروني', cPhone: 'واتساب / الهاتف', cInsta: 'إنستغرام', cTiktok: 'تيك توك', hireMostaql: 'وظّفني عبر مستقل', hireLinkedin: 'وظّفني عبر LinkedIn', hireLibyan: 'وظّفني عبر موقع التوظيف الليبي',
       footerNote: 'تصميم وتطوير حسن كردي', backTop: 'للأعلى ↑',
       metaFormat: 'المقاس', metaYear: 'السنة', version: 'لغة التصميم', slides: 'الشرائح', openFull: 'فتح الملف الأصلي',
       viewLabel: 'العرض', viewBA: 'قبل وبعد', viewFinal: 'التصميم النهائي',
@@ -301,10 +301,9 @@
   }
 
   function renderHire() {
-    $$('[data-contra-slot]').forEach((el) => {
+    $$('[data-hire-slot]').forEach((el) => {
       const links = [
-        [C.contra, 'hireContra', 'i-contra', 'btn--light'],
-        [C.mostaql, 'hireMostaql', 'i-pen', 'btn--ghost'],
+        [C.mostaql, 'hireMostaql', 'i-pen', 'btn--light'],
         [C.linkedin, 'hireLinkedin', 'i-linkedin', 'btn--ghost'],
         [C.libyanjobs, 'hireLibyan', 'i-work', 'btn--ghost'],
       ].filter(([href]) => href);
