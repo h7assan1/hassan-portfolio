@@ -311,7 +311,17 @@
     "04_Exports/Ad_Athar_Perfume_2026-12-27_HD.png",
     "04_Exports_EN/Ad_Athar_Perfume_2026-12-27_EN_HD.png",
     "04_Exports/Ad_Shot_Coffee_2026-12-27_HD.png",
-    "04_Exports_EN/Ad_Shot_Coffee_2026-12-27_EN_HD.png"
+    "04_Exports_EN/Ad_Shot_Coffee_2026-12-27_EN_HD.png",
+    "04_Exports/Identity_MIFTAH_2026-12-28_Thumb_net.png",
+    "04_Exports/Identity_MIFTAH_2026-12-28_Thumb_sec.png",
+    "04_Exports/Identity_MIFTAH_2026-12-28_Thumb_lin.png",
+    "04_Exports/Identity_MIFTAH_2026-12-28_YouTube_Cover.png",
+    "04_Exports/Identity_MIFTAH_2026-12-28_LinkedIn_Cover.png",
+    "04_Exports_EN/Identity_MIFTAH_2026-12-28_Thumb_net_EN.png",
+    "04_Exports_EN/Identity_MIFTAH_2026-12-28_Thumb_sec_EN.png",
+    "04_Exports_EN/Identity_MIFTAH_2026-12-28_Thumb_lin_EN.png",
+    "04_Exports_EN/Identity_MIFTAH_2026-12-28_YouTube_Cover_EN.png",
+    "04_Exports_EN/Identity_MIFTAH_2026-12-28_LinkedIn_Cover_EN.png"
   ],
   "categories": [
     {
@@ -3025,6 +3035,38 @@
       "source": {
         "assets/images/shot-coffee-76-ar.png": "04_Exports/Ad_Shot_Coffee_2026-12-27.png",
         "assets/images/shot-coffee-76-en.png": "04_Exports_EN/Ad_Shot_Coffee_2026-12-27_EN.png"
+      }
+    },
+    {
+      "id": "miftah-channel-77",
+      "category": "branding",
+      "year": 2026,
+      "format": "2560 × 1440 · YouTube Cover + Thumbnails",
+      "title": {
+        "en": "Miftah: identity for a tech channel",
+        "ar": "مفتاح: هوية قناة تقنية"
+      },
+      "desc": {
+        "en": "One keyboard, three courses: each subject gets its own key, colour and object across the channel cover and thumbnails. Concept project, fictional channel.",
+        "ar": "لوحة مفاتيح واحدة وثلاث دورات: لكل مادة زرّها ولونها وعنصرها في غلاف القناة والصور المصغرة. مشروع تجريبي لقناة افتراضية."
+      },
+      "case": {
+        "problem": {
+          "en": "When every lesson has a different style, viewers cannot tell which course a video belongs to.",
+          "ar": "حين يختلف شكل كل درس، لا يعرف المشاهد إلى أي دورة ينتمي الفيديو."
+        },
+        "idea": {
+          "en": "Keep one scene and one title spot, and change only the colour and the object on the key.",
+          "ar": "تثبيت المشهد ومكان العنوان، وتغيير اللون والعنصر الموجود على الزر فقط."
+        }
+      },
+      "image": {
+        "en": "assets/images/miftah-channel-77-en.png",
+        "ar": "assets/images/miftah-channel-77-ar.png"
+      },
+      "source": {
+        "assets/images/miftah-channel-77-ar.png": "04_Exports/Identity_MIFTAH_2026-12-28_Board.png",
+        "assets/images/miftah-channel-77-en.png": "04_Exports_EN/Identity_MIFTAH_2026-12-28_Board_EN.png"
       }
     }
   ]
