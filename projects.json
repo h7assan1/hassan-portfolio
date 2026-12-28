@@ -274,6 +274,10 @@
     ]
   },
   "ignoredExports": [
+    "04_Exports/Post_PhotoToAd_2026-12-28.png",
+    "04_Exports/Post_PhotoToAd_2026-12-28_HD.png",
+    "04_Exports_EN/Post_PhotoToAd_2026-12-28_EN.png",
+    "04_Exports_EN/Post_PhotoToAd_2026-12-28_EN_HD.png",
     "04_Exports/Ad_HotSauce_SHARARA_2026-12-26_Preview_HD.png",
     "04_Exports_EN/Ad_HotSauce_SHARARA_2026-12-26_EN_HD.png",
     "04_Exports/Ad_HotSauce_SHARARA_2026-12-26_Preview.jpg",
@@ -3066,6 +3070,38 @@
       "source": {
         "assets/images/miftah-channel-77-ar.png": "04_Exports/Identity_MIFTAH_2026-12-28_Board.png",
         "assets/images/miftah-channel-77-en.png": "04_Exports_EN/Identity_MIFTAH_2026-12-28_Board_EN.png"
+      }
+    },
+    {
+      "id": "eiffel-scrap-thumb-78",
+      "category": "thumbnails",
+      "year": 2026,
+      "format": "1280 × 720 · YouTube Thumbnail",
+      "title": {
+        "en": "Sold as Scrap: YouTube Thumbnail",
+        "ar": "بيع خردة: ثامنيل يوتيوب"
+      },
+      "desc": {
+        "en": "Concept project about the con man who sold the Eiffel Tower to a scrap dealer in 1925: a red price tag tied to the tower.",
+        "ar": "مشروع تجريبي عن المحتال الذي باع برج إيفل لتاجر خردة عام 1925: بطاقة سعر حمراء مربوطة بالبرج."
+      },
+      "case": {
+        "problem": {
+          "en": "Viewers have seen the Eiffel Tower thousands of times, so a photo of it alone gives no reason to click.",
+          "ar": "رأى المشاهد برج إيفل آلاف المرات، فصورته وحدها لا تعطيه سبباً للضغط."
+        },
+        "idea": {
+          "en": "Treat the tower like an item in a shop: one tag carries both the title and the question of who sold it.",
+          "ar": "معاملة البرج كسلعة في متجر: بطاقة واحدة تحمل العنوان وتثير السؤال: من باعه؟"
+        }
+      },
+      "image": {
+        "en": "assets/images/eiffel-scrap-thumb-78-en.png",
+        "ar": "assets/images/eiffel-scrap-thumb-78-ar.png"
+      },
+      "source": {
+        "assets/images/eiffel-scrap-thumb-78-ar.png": "04_Exports/Thumb_Eiffel_2026-12-28.png",
+        "assets/images/eiffel-scrap-thumb-78-en.png": "04_Exports_EN/Thumb_Eiffel_2026-12-28_EN.png"
       }
     }
   ]
