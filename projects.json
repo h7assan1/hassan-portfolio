@@ -330,7 +330,15 @@
     "04_Exports_EN/Identity_MIFTAH_2026-12-28_Thumb_sec_EN.png",
     "04_Exports_EN/Identity_MIFTAH_2026-12-28_Thumb_lin_EN.png",
     "04_Exports_EN/Identity_MIFTAH_2026-12-28_YouTube_Cover_EN.png",
-    "04_Exports_EN/Identity_MIFTAH_2026-12-28_LinkedIn_Cover_EN.png"
+    "04_Exports_EN/Identity_MIFTAH_2026-12-28_LinkedIn_Cover_EN.png",
+    "04_Exports/Portfolio_Drink_12_Preview.png",
+    "04_Exports/Ad_Travel_RIHLA_2026-12-19_Preview.png",
+    "04_Exports_EN/Portfolio_Drink_12_EN.png",
+    "04_Exports_EN/Ad_Travel_RIHLA_2026-12-19_EN.png",
+    "04_Exports/Ad_Zest_LemonCan_2026-12-29_HD.png",
+    "04_Exports_EN/Ad_Zest_LemonCan_2026-12-29_EN_HD.png",
+    "04_Exports/Ad_Rihla_PoolCase_2026-12-29_HD.png",
+    "04_Exports_EN/Ad_Rihla_PoolCase_2026-12-29_EN_HD.png"
   ],
   "categories": [
     {
@@ -735,34 +743,34 @@
     },
     {
       "id": "drink-zest-12",
-      "v": 2,
+      "v": 3,
       "category": "ads",
       "year": 2026,
       "format": "1080 × 1350 · Instagram Portrait",
       "title": {
-        "en": "ZEST — Lemon Mint Soda",
-        "ar": "ZEST — مشروب ليمون ونعناع"
+        "en": "ZEST — Open a Lemon",
+        "ar": "ZEST — افتح ليمونة"
       },
       "desc": {
-        "en": "Concept project for a fictional brand: fresh beverage ad: one short headline, the can with a custom wrap label that follows its curvature, then the price and the order button.",
-        "ar": "مشروع تجريبي لعلامة افتراضية: إعلان مشروب منعش: عنوان قصير، ثم العلبة بملصق مخصص يتبع انحناءها، ثم السعر وزر الطلب."
+        "en": "Concept project for a fictional brand: a lemon and mint drink ad where the lid of the can is a slice of lemon with a pull tab. The can is a 3D model we made, not a photo of a real product.",
+        "ar": "مشروع تجريبي لعلامة افتراضية: إعلان مشروب ليمون ونعناع، غطاء علبته شريحة ليمون عليها حلقة الفتح. العلبة مجسم 3D من تصميمنا، وليست صورة لمنتج حقيقي."
       },
       "image": {
         "en": "assets/images/drink-zest-12-en.png",
         "ar": "assets/images/drink-zest-12-ar.png"
       },
       "source": {
-        "assets/images/drink-zest-12-ar.png": "04_Exports/Portfolio_Drink_12_Preview.png",
-        "assets/images/drink-zest-12-en.png": "04_Exports_EN/Portfolio_Drink_12_EN.png"
+        "assets/images/drink-zest-12-ar.png": "04_Exports/Ad_Zest_LemonCan_2026-12-29.png",
+        "assets/images/drink-zest-12-en.png": "04_Exports_EN/Ad_Zest_LemonCan_2026-12-29_EN.png"
       },
       "case": {
         "problem": {
-          "en": "A blank stock can had to become a believable branded product.",
-          "ar": "علبة فارغة من بنك صور يجب أن تتحول إلى منتج حقيقي مقنع."
+          "en": "Drink ads often place a can beside some fruit, so the flavour stays a decoration.",
+          "ar": "كثير من إعلانات المشروبات تضع العلبة بجانب الفاكهة، فتبقى النكهة مجرد زينة."
         },
         "idea": {
-          "en": "A tilted can with a custom label that follows its curvature, on lemon yellow, read in one line from top to bottom.",
-          "ar": "علبة مائلة وملصق مخصص يتبع انحناءها، على أصفر ليموني، تُقرأ من الأعلى إلى الأسفل."
+          "en": "The can and the lemon become one object, so the headline “Open a lemon” and the picture say the same thing, followed by the price and the order button.",
+          "ar": "العلبة والليمونة شيء واحد، فيقول العنوان «افتح ليمونة» ما تقوله الصورة، ثم يأتي السعر وزر الطلب."
         }
       },
       "featured": 11
@@ -2727,17 +2735,17 @@
     },
     {
       "id": "rihla-travel-68",
-      "v": 2,
+      "v": 3,
       "category": "ads",
       "year": 2026,
       "format": "1080 × 1350 · Instagram Portrait",
       "title": {
-        "en": "RIHLA — Travel Agency Ad",
-        "ar": "RIHLA — إعلان وكالة سفر"
+        "en": "RIHLA — Pack Summer",
+        "ar": "رحلة — احزم صيفك"
       },
       "desc": {
-        "en": "Concept project for a fictional brand: a travel ad with one promise, the luggage, and a single line that sums up the services.",
-        "ar": "مشروع تجريبي لعلامة افتراضية: إعلان سفر بوعد واحد، ثم الحقائب، ثم سطر واحد يلخص الخدمات."
+        "en": "Concept project for a fictional brand: a travel agency ad where a suitcase holds a swimming pool. The suitcase is a 3D model we made, not a photo of a real product.",
+        "ar": "مشروع تجريبي لعلامة افتراضية: إعلان وكالة سفر، حقيبته بداخلها مسبح. الحقيبة مجسم 3D من تصميمنا، وليست صورة لمنتج حقيقي."
       },
       "case": {
         "problem": {
@@ -2745,29 +2753,17 @@
           "ar": "وكالات السفر تقدّم خدمات كثيرة، فتتحول إعلاناتها إلى قوائم مزدحمة."
         },
         "idea": {
-          "en": "One short promise above the suitcases, one line for the services, then the booking button, read from top to bottom.",
-          "ar": "وعد قصير فوق الحقائب، وسطر واحد للخدمات، ثم زر الحجز، وتُقرأ من الأعلى إلى الأسفل."
+          "en": "The suitcase becomes the holiday itself: its handle is the pool ladder. One line sums up visa, flight and hotel, then the booking button.",
+          "ar": "الحقيبة هي الإجازة نفسها، ومقبضها سلّم المسبح. سطر واحد يجمع التأشيرة والطيران والفندق، ثم زر الحجز."
         }
       },
       "image": {
         "en": "assets/images/rihla-travel-68-en.png",
         "ar": "assets/images/rihla-travel-68-ar.png"
       },
-      "before": {
-        "image": "assets/images/rihla-travel-68-before.jpg",
-        "source": "03_Assets_Images/Suitcases_White_Pexels-7368312_1600.jpg",
-        "focus": [
-          0.5,
-          0.8
-        ],
-        "label": {
-          "en": "Raw photo",
-          "ar": "الصورة الخام"
-        }
-      },
       "source": {
-        "assets/images/rihla-travel-68-ar.png": "04_Exports/Ad_Travel_RIHLA_2026-12-19_Preview.png",
-        "assets/images/rihla-travel-68-en.png": "04_Exports_EN/Ad_Travel_RIHLA_2026-12-19_EN.png"
+        "assets/images/rihla-travel-68-ar.png": "04_Exports/Ad_Rihla_PoolCase_2026-12-29.png",
+        "assets/images/rihla-travel-68-en.png": "04_Exports_EN/Ad_Rihla_PoolCase_2026-12-29_EN.png"
       }
     },
     {
