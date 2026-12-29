@@ -274,6 +274,8 @@
     ]
   },
   "ignoredExports": [
+    "04_Exports/Ad_Tabaqat_LastPiece_2026-12-29_HD.png",
+    "04_Exports_EN/Ad_Tabaqat_LastPiece_2026-12-29_EN_HD.png",
     "04_Exports/Post_PhotoToAd_2026-12-28.png",
     "04_Exports/Post_PhotoToAd_2026-12-28_HD.png",
     "04_Exports_EN/Post_PhotoToAd_2026-12-28_EN.png",
@@ -3102,6 +3104,38 @@
       "source": {
         "assets/images/eiffel-scrap-thumb-78-ar.png": "04_Exports/Thumb_Eiffel_2026-12-28.png",
         "assets/images/eiffel-scrap-thumb-78-en.png": "04_Exports_EN/Thumb_Eiffel_2026-12-28_EN.png"
+      }
+    },
+    {
+      "id": "tabaqat-last-piece-79",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "Tabaqat: Last Piece?",
+        "ar": "طبقات: آخر قطعة؟"
+      },
+      "desc": {
+        "en": "Concept project for a fictional sweets brand: one slice left on the plate, and an ad that tells you to take it.",
+        "ar": "مشروع تجريبي لعلامة حلويات افتراضية: قطعة واحدة بقيت في الصحن، وإعلان يقول لك خذها."
+      },
+      "case": {
+        "problem": {
+          "en": "Sweets ads usually show a full, perfect cake, so they look alike and say nothing about the people eating it.",
+          "ar": "إعلانات الحلويات تعرض غالباً كيكة كاملة ومثالية، فتتشابه ولا تقول شيئاً عن الناس الذين يأكلونها."
+        },
+        "idea": {
+          "en": "Show the moment everyone knows: the last piece nobody dares to take. The answer sells the next box: Don't be polite, we have more.",
+          "ar": "عرض لحظة يعرفها الجميع: آخر قطعة لا يجرؤ أحد على أخذها. والرد يبيع الصندوق التالي: لا تجامل، عندنا غيرها."
+        }
+      },
+      "image": {
+        "en": "assets/images/tabaqat-last-piece-79-en.png",
+        "ar": "assets/images/tabaqat-last-piece-79-ar.png"
+      },
+      "source": {
+        "assets/images/tabaqat-last-piece-79-ar.png": "04_Exports/Ad_Tabaqat_LastPiece_2026-12-29.png",
+        "assets/images/tabaqat-last-piece-79-en.png": "04_Exports_EN/Ad_Tabaqat_LastPiece_2026-12-29_EN.png"
       }
     }
   ]
