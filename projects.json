@@ -274,6 +274,8 @@
     ]
   },
   "ignoredExports": [
+    "04_Exports/Ad_Mukaab_IceIceWater_2026-12-29_HD.png",
+    "04_Exports_EN/Ad_Mukaab_IceIceWater_2026-12-29_EN_HD.png",
     "04_Exports/Ad_Tabaqat_LastPiece_2026-12-29_HD.png",
     "04_Exports_EN/Ad_Tabaqat_LastPiece_2026-12-29_EN_HD.png",
     "04_Exports/Post_PhotoToAd_2026-12-28.png",
@@ -3136,6 +3138,38 @@
       "source": {
         "assets/images/tabaqat-last-piece-79-ar.png": "04_Exports/Ad_Tabaqat_LastPiece_2026-12-29.png",
         "assets/images/tabaqat-last-piece-79-en.png": "04_Exports_EN/Ad_Tabaqat_LastPiece_2026-12-29_EN.png"
+      }
+    },
+    {
+      "id": "mukaab-ice-water-80",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "Mukaab: Ice. Ice. Water.",
+        "ar": "مكعّب: ثلج. ثلج. ماء."
+      },
+      "desc": {
+        "en": "Concept project for a fictional cafe: an iced coffee ad whose headline shrinks like melting ice.",
+        "ar": "مشروع تجريبي لمقهى افتراضي: إعلان قهوة باردة يصغر عنوانه كلمة بعد كلمة كأنه ثلج يذوب."
+      },
+      "case": {
+        "problem": {
+          "en": "Iced coffee ads tend to look the same: a cup, some ice and the word refreshing, with no reason to order now.",
+          "ar": "إعلانات القهوة الباردة تتشابه: كوب وثلج وكلمة «منعش»، بلا سبب يدفعك للطلب الآن."
+        },
+        "idea": {
+          "en": "Turn the melting ice into the message: three words, each smaller than the last, so the clock is running before you reach the button.",
+          "ar": "تحويل ذوبان الثلج إلى رسالة: ثلاث كلمات، كل واحدة أصغر من التي قبلها، فتشعر أن الوقت يمضي قبل أن تصل إلى الزر."
+        }
+      },
+      "image": {
+        "en": "assets/images/mukaab-ice-water-80-en.png",
+        "ar": "assets/images/mukaab-ice-water-80-ar.png"
+      },
+      "source": {
+        "assets/images/mukaab-ice-water-80-ar.png": "04_Exports/Ad_Mukaab_IceIceWater_2026-12-29.png",
+        "assets/images/mukaab-ice-water-80-en.png": "04_Exports_EN/Ad_Mukaab_IceIceWater_2026-12-29_EN.png"
       }
     }
   ]
