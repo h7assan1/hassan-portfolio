@@ -1,7 +1,7 @@
 /* Game localization menu. Copy and numbers for each game live in TXT; screenshots in SHOTS. */
 (function () {
   'use strict';
-  const SHOTS = {"coj":[["01-main-menu","القائمة الرئيسية","Main menu"],["02-campaign-menu","قائمة اللعب","Play menu"],["03-difficulty","اختيار الصعوبة","Difficulty selection"],["04-memories","الذكريات (فصول القصة)","Memories (story chapters)"],["05-arcade-mode","طور الأركيد","Arcade mode"],["06-gameplay-bounty","داخل اللعبة: مطلوب بمكافأة","In game: a bounty target"],["07-leaderboards","لوائح الصدارة","Leaderboards"],["08-how-to-play","طريقة اللعب","How to play"],["09-controls","إعدادات التحكم","Controls settings"],["10-game-options","إعدادات اللعبة","Game settings"],["11-video-options","إعدادات الفيديو","Video settings"],["12-audio-options","إعدادات الصوت","Audio settings"],["13-truths-collectibles","شذرات الحقيقة (المقتنيات)","Nuggets of truth (collectibles)"],["14-cutscene-subtitle","مشهد سينمائي مع ترجمة","Cutscene with subtitle"],["15-cutscene-skip-hint","تلميح تخطي المقطع","Cutscene skip hint"],["16-dialogue-dwight","حوار: دوايت","Dialogue: Dwight"],["17-dialogue-dwight-2","حوار: دوايت (2)","Dialogue: Dwight (2)"],["18-narration-subtitle","سرد مترجَم","Narration subtitle"],["19-skills-screen","شاشة المهارات","Skills screen"]],"bm":[["01-dialogue-subtitle","ترجمة الحوار في المشاهد","Cutscene dialogue subtitle"],["02-title-screen","شاشة البداية","Title screen"],["03-character-bio","سيرة باتمان","Character biography"],["04-character-bios","سير الشخصيات","Character bios"],["05-character-trophies","مجسمات الشخصيات","Character trophies"],["06-challenge-mode","وضع التحديات","Challenge mode"],["07-audio-options","خيارات الصوت","Audio options"],["08-controls-movement","أزرار التحكم: الحركة","Controls: movement"],["09-controls-actions","أزرار التحكم: الإجراءات","Controls: actions"],["10-gamepad","وحدة التحكم","Gamepad layout"],["11-launcher","مشغّل اللعبة","Game launcher"],["12-launcher-video","المشغّل: إعدادات العرض","Launcher: display settings"],["13-launcher-keys","المشغّل: تحكم الحركة","Launcher: movement keys"]],"pt":[["01-dialogue-subtitle","ترجمة الحوار داخل المرحلة","In-game dialogue subtitle"],["02-main-menu","القائمة الرئيسية","Main menu"],["03-movement-keys","تلميح أزرار الحركة","Movement keys hint"],["04-portal-hint","تلميح البوابة البرتقالية","Orange portal hint"],["05-dialogue-test-chamber","غلادوس في غرفة الاختبار","GLaDOS in a test chamber"],["06-developer-commentary","تعليق المطورين","Developer commentary"],["07-new-game","لعبة جديدة","New game"],["08-options-portals","خيارات البوابات","Portal options"],["09-options-keyboard","خيارات لوحة المفاتيح","Keyboard options"],["10-options-audio","خيارات الصوت","Audio options"],["11-options-video","خيارات الفيديو","Video options"],["12-video-advanced","خيارات الفيديو المتقدمة","Advanced video options"]]};
+  const SHOTS = {"coj":[["01-main-menu","القائمة الرئيسية","Main menu"],["02-campaign-menu","قائمة اللعب","Play menu"],["03-difficulty","اختيار الصعوبة","Difficulty selection"],["04-memories","الذكريات (فصول القصة)","Memories (story chapters)"],["05-arcade-mode","طور الأركيد","Arcade mode"],["06-gameplay-bounty","داخل اللعبة: مطلوب بمكافأة","In game: a bounty target"],["07-leaderboards","لوائح الصدارة","Leaderboards"],["08-how-to-play","طريقة اللعب","How to play"],["09-controls","إعدادات التحكم","Controls settings"],["10-game-options","إعدادات اللعبة","Game settings"],["11-video-options","إعدادات الفيديو","Video settings"],["12-audio-options","إعدادات الصوت","Audio settings"],["13-truths-collectibles","شذرات الحقيقة (المقتنيات)","Nuggets of truth (collectibles)"],["14-cutscene-subtitle","مشهد سينمائي مع ترجمة","Cutscene with subtitle"],["15-cutscene-skip-hint","تلميح تخطي المقطع","Cutscene skip hint"],["16-dialogue-dwight","حوار: دوايت","Dialogue: Dwight"],["17-dialogue-dwight-2","حوار: دوايت (2)","Dialogue: Dwight (2)"],["18-narration-subtitle","سرد مترجَم","Narration subtitle"],["19-skills-screen","شاشة المهارات","Skills screen"]],"bm":[["01-dialogue-subtitle","ترجمة الحوار في المشاهد","Cutscene dialogue subtitle"],["02-title-screen","شاشة البداية","Title screen"],["03-character-bio","سيرة باتمان","Character biography"],["04-character-bios","سير الشخصيات","Character bios"],["05-character-trophies","مجسمات الشخصيات","Character trophies"],["06-challenge-mode","وضع التحديات","Challenge mode"],["07-audio-options","خيارات الصوت","Audio options"],["08-controls-movement","أزرار التحكم: الحركة","Controls: movement"],["09-controls-actions","أزرار التحكم: الإجراءات","Controls: actions"],["10-gamepad","وحدة التحكم","Gamepad layout"],["11-launcher","مشغّل اللعبة","Game launcher"],["12-launcher-video","المشغّل: إعدادات العرض","Launcher: display settings"],["13-launcher-keys","المشغّل: تحكم الحركة","Launcher: movement keys"]],"pt":[["01-dialogue-subtitle","ترجمة الحوار داخل المرحلة","In-game dialogue subtitle"],["02-main-menu","القائمة الرئيسية","Main menu"],["03-movement-keys","تلميح أزرار الحركة","Movement keys hint"],["04-portal-hint","تلميح البوابة البرتقالية","Orange portal hint"],["05-dialogue-test-chamber","غلادوس في غرفة الاختبار","GLaDOS in a test chamber"],["06-developer-commentary","تعليق المطورين","Developer commentary"],["07-new-game","لعبة جديدة","New game"],["08-options-portals","خيارات البوابات","Portal options"],["09-options-keyboard","خيارات لوحة المفاتيح","Keyboard options"],["10-options-audio","خيارات الصوت","Audio options"],["11-options-video","خيارات الفيديو","Video options"],["12-video-advanced","خيارات الفيديو المتقدمة","Advanced video options"]],"dlg":[["01-dialogue-subtitle","ترجمة الحوار أثناء اللعب","In-game dialogue subtitle"],["02-main-menu","القائمة الرئيسية","Main menu"],["03-skills","المهارات","Skills"],["04-skill-tree","شجرة المهارات","Skill tree"],["05-inventory","الحقيبة","Inventory"],["06-options","الخيارات","Options"]]};
   const TXT = { ar: {
  "coj": {
   "facts": [
@@ -121,6 +121,46 @@
   "files": [
    [
     "Portal_Arabic_Manager.bat",
+    "قائمة واحدة: تثبيت التعريب، أو استعادة الملفات الأصلية، أو فحص الحالة."
+   ]
+  ]
+ },
+ "dlg": {
+  "facts": [
+   [
+    "نص معرّب",
+    "23,965"
+   ],
+   [
+    "نص فريد",
+    "19,085"
+   ],
+   [
+    "مقاس خط أُعيد بناؤه",
+    "18"
+   ],
+   [
+    "ملفات معدّلة",
+    "6"
+   ]
+  ],
+  "F": [
+   "محرك Chrome Engine 6؛ أرشيفات .pak وحزم موارد .rpack",
+   "النصوص في جداول .bin بترميز UTF-16LE",
+   "الخطوط أطالس صور داخل .rpack مع ملفات قياس .fm"
+  ],
+  "T": [
+   "إضافة حروف خط Cairo العربية إلى أطالس خطوط اللعبة",
+   "تشكيل الحروف واتجاه RTL والتفاف الأسطر وفق عرض كل مربع نص، في محرك لا يدعم أياً منها",
+   "حماية رموز الأزرار والألوان والمتغيرات داخل النصوص",
+   "تعديل صغير في ملف اللعبة البرمجي ليظهر اسم المتكلم فوق كلامه",
+   "اختُبرت القوائم والحقيبة والمهارات وبداية القصة داخل اللعبة، وفُحصت ملفات البقية آلياً",
+   "رقعة تحوي التعديلات فقط (2 ميغابايت) مع نسخة احتياطية موثّقة وإزالة كاملة"
+  ],
+  "compat": "يلزم أن تملك نسختك من اللعبة (اختُبرت على Steam). يعدّل التعريب ملفاً برمجياً للعبة، واللعب الجماعي متاح فقط مع من ثبّت التعريب نفسه. فك ضغط الحزمة وأغلق اللعبة ثم شغّل:",
+  "files": [
+   [
+    "DyingLight_Arabic_Manager.bat",
     "قائمة واحدة: تثبيت التعريب، أو استعادة الملفات الأصلية، أو فحص الحالة."
    ]
   ]
@@ -260,6 +300,46 @@
    ]
   ]
  },
+ "dlg": {
+  "facts": [
+   [
+    "Translated texts",
+    "23,965"
+   ],
+   [
+    "Unique texts",
+    "19,085"
+   ],
+   [
+    "Font sizes rebuilt",
+    "18"
+   ],
+   [
+    "Files changed",
+    "6"
+   ]
+  ],
+  "F": [
+   "Chrome Engine 6: .pak archives and .rpack resource packs",
+   "Text in UTF-16LE .bin tables",
+   "Fonts stored as image atlases in .rpack, with .fm metric files"
+  ],
+  "T": [
+   "Arabic letters from the Cairo font added to the game’s font atlases",
+   "Letter shaping, right-to-left order and line wrapping to the width of each text box, in an engine that supports none of them",
+   "Key hints, colors and variables protected inside the text",
+   "A small change to a game code file so the speaker’s name sits above the line",
+   "Menus, inventory, skills and the start of the story tested in game; files for the rest checked automatically",
+   "A patch that ships only the changes (2 MB), with verified backup and full uninstall"
+  ],
+  "compat": "Needs your own copy of the game (tested on Steam). The patch changes one game code file, and co-op works only with players who have the same patch. Extract the pack, close the game, then run:",
+  "files": [
+   [
+    "DyingLight_Arabic_Manager.bat",
+    "One menu: install Arabic, restore the original files, or check status."
+   ]
+  ]
+ },
  "H1": "Engine & files",
  "H2": "Technical work",
  "dl": "Download the Arabic pack",
@@ -274,18 +354,18 @@
  "wa": "Hi Hassan, I’d like to talk about localizing a game into Arabic."
 } };
   Object.assign(TXT.ar, {
-    back: 'العودة إلى معرض الأعمال', title: 'تعريب الألعاب', lead: 'ثلاث ألعاب حاسوب عرّبتها كاملة. اختر لعبة لترى لقطاتها وتحمّل تعريبها مجاناً.',
+    back: 'العودة إلى معرض الأعمال', title: 'تعريب الألعاب', lead: 'أربع ألعاب حاسوب عرّبتها كاملة. اختر لعبة لترى لقطاتها وتحمّل تعريبها مجاناً.',
     lab: 'جرّب النص العربي', ask: 'اطلب تعريب لعبتك',
-    about: { coj: 'غرب أمريكي بأسلوب القصص المصورة. 5,193 سطراً وخمسة خطوط أُعيد بناؤها.', bm: 'القوائم والحوار ومشغّل اللعبة، مع بقاء الخطوط الأصلية.', pt: 'حوار غلادوس وأوصاف الأصوات وتعليق المطورين.', lab: 'اكتب جملة وشاهدها كما تظهر في لعبة لا تدعم العربية، ثم بعد المعالجة.', ask: 'أرسل بعض الشاشات والنصوص عبر واتساب.' },
+    about: { coj: 'غرب أمريكي بأسلوب القصص المصورة. 5,193 سطراً وخمسة خطوط أُعيد بناؤها.', bm: 'القوائم والحوار ومشغّل اللعبة، مع بقاء الخطوط الأصلية.', pt: 'حوار غلادوس وأوصاف الأصوات وتعليق المطورين.', dlg: 'أكبرها: نحو 24 ألف نص للقصة والمهام والمهارات والقوائم.', lab: 'اكتب جملة وشاهدها كما تظهر في لعبة لا تدعم العربية، ثم بعد المعالجة.', ask: 'أرسل بعض الشاشات والنصوص عبر واتساب.' },
     legal: 'تعريبات مجانية غير رسمية. أسماء الألعاب وصورها ملك لأصحابها.',
     tabs: { shots: 'اللقطات', work: 'العمل التقني', get: 'التحميل' }, tabsLabel: 'أقسام اللعبة', zoom: 'تكبير اللقطة', close: 'إغلاق',
     kMove: 'تنقّل', kEnter: 'اختيار', kBack: 'رجوع', kShots: 'اللقطة التالية',
     labLead: 'كثير من محركات الألعاب لا تصل الحروف العربية ولا تكتبها من اليمين. لذلك تظهر الجملة مقطّعة ومقلوبة، ومعالجتها جزء من كل تعريب.', labIn: 'اكتب جملة عربية', labText: 'أهلاً بك في اللعبة', labBad: 'قبل المعالجة', labGood: 'بعد المعالجة'
   });
   Object.assign(TXT.en, {
-    back: 'Back to portfolio', title: 'Games in Arabic', lead: 'Three PC games I translated into Arabic in full. Pick one to see it running and download the Arabic pack for free.',
+    back: 'Back to portfolio', title: 'Games in Arabic', lead: 'Four PC games I translated into Arabic in full. Pick one to see it running and download the Arabic pack for free.',
     lab: 'Try the Arabic text fix', ask: 'Get your game in Arabic',
-    about: { coj: 'A comic-book western. 5,193 lines and five rebuilt fonts.', bm: 'Menus, dialogue and the launcher, with the original fonts kept.', pt: 'GLaDOS, sound captions and the developer commentary.', lab: 'Type a line and see it as a game without Arabic support shows it, then after the fix.', ask: 'Send a few screens and the text on WhatsApp.' },
+    about: { coj: 'A comic-book western. 5,193 lines and five rebuilt fonts.', bm: 'Menus, dialogue and the launcher, with the original fonts kept.', pt: 'GLaDOS, sound captions and the developer commentary.', dlg: 'The biggest one: about 24,000 texts across story, quests, skills and menus.', lab: 'Type a line and see it as a game without Arabic support shows it, then after the fix.', ask: 'Send a few screens and the text on WhatsApp.' },
     legal: 'Free, unofficial translations. Game names and images belong to their owners.',
     tabs: { shots: 'Screenshots', work: 'Technical work', get: 'Download' }, tabsLabel: 'Game sections', zoom: 'Enlarge screenshot', close: 'Close',
     kMove: 'Move', kEnter: 'Select', kBack: 'Back', kShots: 'Next screenshot',
@@ -294,11 +374,12 @@
   const GAMES = {
     coj: { hash: 'gunslinger', name: 'Call of Juarez: Gunslinger', dir: 'assets/localization', art: '06-gameplay-bounty', pos: '70% 50%', first: 0, zip: 'CoJ_Gunslinger_Arabic_v1.zip' },
     bm: { hash: 'batman', name: 'Batman: Arkham Asylum', dir: 'assets/localization/batman', art: '02-title-screen', pos: '88% 40%', first: 1, zip: 'Batman_AA_Arabic_Patch_v1.0.zip' },
-    pt: { hash: 'portal', name: 'Portal', dir: 'assets/localization/portal', art: '02-main-menu', pos: '72% 50%', first: 1, zip: 'Portal_Arabic_Patch_v1.0.zip' }
+    pt: { hash: 'portal', name: 'Portal', dir: 'assets/localization/portal', art: '02-main-menu', pos: '72% 50%', first: 1, zip: 'Portal_Arabic_Patch_v1.0.zip' },
+    dlg: { hash: 'dying-light', name: 'Dying Light', dir: 'assets/localization/dyinglight', art: '02-main-menu', pos: '85% 40%', first: 1, zip: 'DyingLight_Arabic_Patch_v1.0.zip' }
   };
-  const ART = { coj: GAMES.coj, bm: GAMES.bm, pt: GAMES.pt, lab: { dir: 'assets/localization/portal', art: '03-movement-keys', pos: '30% 50%' } };
+  const ART = { coj: GAMES.coj, bm: GAMES.bm, pt: GAMES.pt, dlg: GAMES.dlg, lab: { dir: 'assets/localization/portal', art: '03-movement-keys', pos: '30% 50%' } };
   const WALLET = 'TG1EXDoQEfXFA1Nt4NNkf1Qg1cPUFSBN9j', WA = '218930989795';
-  const ITEMS = ['coj', 'bm', 'pt', 'lab', 'ask'];
+  const ITEMS = ['coj', 'bm', 'pt', 'dlg', 'lab', 'ask'];
 
   const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
