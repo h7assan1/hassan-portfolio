@@ -2727,6 +2727,7 @@
     },
     {
       "id": "rihla-travel-68",
+      "v": 2,
       "category": "ads",
       "year": 2026,
       "format": "1080 × 1350 · Instagram Portrait",
@@ -2735,8 +2736,8 @@
         "ar": "RIHLA — إعلان وكالة سفر"
       },
       "desc": {
-        "en": "Concept for a fictional brand: a travel ad that gathers every service in one card beside the luggage.",
-        "ar": "تصميم تجريبي (Concept) لعلامة افتراضية: إعلان سفر يجمع كل الخدمات في بطاقة واحدة بجانب الحقائب."
+        "en": "Concept project for a fictional brand: a travel ad with one promise, the luggage, and a single line that sums up the services.",
+        "ar": "مشروع تجريبي لعلامة افتراضية: إعلان سفر بوعد واحد، ثم الحقائب، ثم سطر واحد يلخص الخدمات."
       },
       "case": {
         "problem": {
@@ -2744,8 +2745,8 @@
           "ar": "وكالات السفر تقدّم خدمات كثيرة، فتتحول إعلاناتها إلى قوائم مزدحمة."
         },
         "idea": {
-          "en": "One glass card holds all five services, next to the suitcases and the boarding pass.",
-          "ar": "بطاقة زجاجية واحدة تضم الخدمات الخمس، بجانب الحقائب وبطاقة الصعود."
+          "en": "One short promise above the suitcases, one line for the services, then the booking button, read from top to bottom.",
+          "ar": "وعد قصير فوق الحقائب، وسطر واحد للخدمات، ثم زر الحجز، وتُقرأ من الأعلى إلى الأسفل."
         }
       },
       "image": {
