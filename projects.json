@@ -276,6 +276,8 @@
   "ignoredExports": [
     "04_Exports/Ad_Mukaab_IceIceWater_2026-12-29_HD.png",
     "04_Exports_EN/Ad_Mukaab_IceIceWater_2026-12-29_EN_HD.png",
+    "04_Exports/Ad_Lamha_SunOff_2026-12-29_HD.png",
+    "04_Exports_EN/Ad_Lamha_SunOff_2026-12-29_EN_HD.png",
     "04_Exports/Ad_Tabaqat_LastPiece_2026-12-29_HD.png",
     "04_Exports_EN/Ad_Tabaqat_LastPiece_2026-12-29_EN_HD.png",
     "04_Exports/Post_PhotoToAd_2026-12-28.png",
@@ -3173,6 +3175,38 @@
         "assets/images/mukaab-ice-water-80-en.png": "04_Exports_EN/Ad_Mukaab_IceIceWater_2026-12-29_EN.png"
       },
       "v": 2
+    },
+    {
+      "id": "lamha-sun-off-81",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "Lamha: Switch Off the Sun",
+        "ar": "لمحة: أطفئ الشمس"
+      },
+      "desc": {
+        "en": "Concept project for a fictional eyewear shop: a paper sun turns dark behind the lenses. The sunglasses are a 3D design, not a photo.",
+        "ar": "مشروع تجريبي لعلامة افتراضية: شمس من الورق تعتم خلف العدستين. النظارة تصميم ثلاثي الأبعاد وليست صورة."
+      },
+      "case": {
+        "problem": {
+          "en": "Sunglasses are advertised as a summer item, so eyewear shops go quiet in winter.",
+          "ar": "تُعلَن النظارات الشمسية كمنتج صيفي، فتهدأ محلات النظارات في الشتاء."
+        },
+        "idea": {
+          "en": "Show what the product does: the sun is bright outside the lens and switched off behind it, with one line that gives a reason to buy now.",
+          "ar": "أظهر ما يفعله المنتج: الشمس ساطعة خارج العدسة ومطفأة خلفها، مع جملة واحدة تعطي سبباً للشراء الآن."
+        }
+      },
+      "image": {
+        "en": "assets/images/lamha-sun-off-81-en.png",
+        "ar": "assets/images/lamha-sun-off-81-ar.png"
+      },
+      "source": {
+        "assets/images/lamha-sun-off-81-ar.png": "04_Exports/Ad_Lamha_SunOff_2026-12-29.png",
+        "assets/images/lamha-sun-off-81-en.png": "04_Exports_EN/Ad_Lamha_SunOff_2026-12-29_EN.png"
+      }
     }
   ]
 }
