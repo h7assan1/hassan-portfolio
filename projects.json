@@ -744,8 +744,8 @@
         "ar": "ZEST — مشروب ليمون ونعناع"
       },
       "desc": {
-        "en": "Fresh beverage ad: one short headline, the can with a custom wrap label that follows its curvature, then the price and the order button.",
-        "ar": "إعلان مشروب منعش: عنوان قصير، ثم العلبة بملصق مخصص يتبع انحناءها، ثم السعر وزر الطلب."
+        "en": "Concept project for a fictional brand: fresh beverage ad: one short headline, the can with a custom wrap label that follows its curvature, then the price and the order button.",
+        "ar": "مشروع تجريبي لعلامة افتراضية: إعلان مشروب منعش: عنوان قصير، ثم العلبة بملصق مخصص يتبع انحناءها، ثم السعر وزر الطلب."
       },
       "image": {
         "en": "assets/images/drink-zest-12-en.png",
@@ -761,8 +761,8 @@
           "ar": "علبة فارغة من بنك صور يجب أن تتحول إلى منتج حقيقي مقنع."
         },
         "idea": {
-          "en": "An eye-level can with a custom label that follows its curvature, on lemon yellow, read in one line from top to bottom.",
-          "ar": "علبة بزاوية مستوى النظر وملصق مخصص يتبع انحناءها، على أصفر ليموني، تُقرأ من الأعلى إلى الأسفل."
+          "en": "A tilted can with a custom label that follows its curvature, on lemon yellow, read in one line from top to bottom.",
+          "ar": "علبة مائلة وملصق مخصص يتبع انحناءها، على أصفر ليموني، تُقرأ من الأعلى إلى الأسفل."
         }
       },
       "featured": 11
