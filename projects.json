@@ -338,7 +338,9 @@
     "04_Exports/Ad_Zest_LemonCan_2026-12-29_HD.png",
     "04_Exports_EN/Ad_Zest_LemonCan_2026-12-29_EN_HD.png",
     "04_Exports/Ad_Rihla_PoolCase_2026-12-29_HD.png",
-    "04_Exports_EN/Ad_Rihla_PoolCase_2026-12-29_EN_HD.png"
+    "04_Exports_EN/Ad_Rihla_PoolCase_2026-12-29_EN_HD.png",
+    "04_Exports/Ad_Moving_HermitBox_2026-12-30_HD.png",
+    "04_Exports_EN/Ad_Moving_HermitBox_2026-12-30_EN_HD.png"
   ],
   "categories": [
     {
@@ -3206,6 +3208,38 @@
       "source": {
         "assets/images/lamha-sun-off-81-ar.png": "04_Exports/Ad_Lamha_SunOff_2026-12-29.png",
         "assets/images/lamha-sun-off-81-en.png": "04_Exports_EN/Ad_Lamha_SunOff_2026-12-29_EN.png"
+      }
+    },
+    {
+      "id": "shayyal-moving-82",
+      "category": "ads",
+      "year": 2026,
+      "format": "1080 × 1350 · Instagram Portrait",
+      "title": {
+        "en": "Shayyal: Don't Carry Your Home Alone",
+        "ar": "شيّال: لا تحمل بيتك وحدك"
+      },
+      "desc": {
+        "en": "Concept project for a fictional brand: a hermit crab carries moving boxes instead of its shell. The crab is a real photo; the boxes and furniture are 3D.",
+        "ar": "مشروع تجريبي لعلامة افتراضية: سلطعون ناسك يحمل صناديق النقل بدل صدفته. السلطعون صورة حقيقية، والصناديق والأثاث تصميم ثلاثي الأبعاد."
+      },
+      "case": {
+        "problem": {
+          "en": "Moving company ads often show the same truck and workers, so they are easy to scroll past.",
+          "ar": "كثير من إعلانات نقل الأثاث تعرض الشاحنة والعمال أنفسهم، فيسهل تجاوزها."
+        },
+        "idea": {
+          "en": "Show the weight of moving in one picture: an animal that carries its home, piled with boxes, an armchair and a lamp, next to one line and one button.",
+          "ar": "أظهر ثقل الانتقال في صورة واحدة: حيوان يحمل بيته، وفوقه صناديق وكرسي ومصباح، مع جملة واحدة وزر واحد."
+        }
+      },
+      "image": {
+        "en": "assets/images/shayyal-moving-82-en.png",
+        "ar": "assets/images/shayyal-moving-82-ar.png"
+      },
+      "source": {
+        "assets/images/shayyal-moving-82-ar.png": "04_Exports/Ad_Moving_HermitBox_2026-12-30.png",
+        "assets/images/shayyal-moving-82-en.png": "04_Exports_EN/Ad_Moving_HermitBox_2026-12-30_EN.png"
       }
     }
   ]
